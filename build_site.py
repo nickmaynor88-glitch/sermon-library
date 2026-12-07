@@ -28,8 +28,8 @@ DEFAULT_SOURCE = r"C:\Users\Admin\Desktop\TempNotes"
 # ---------------------------------------------------------------- config ---
 SITE_NAME = "Sermon Library"
 SITE_DESCRIPTION = "A searchable library of sermon and meeting notes."
-SITE_URL = ""  # set after deploy, e.g. "https://USER.github.io/sermon-library"
-REPO_URL = ""  # set after deploy, e.g. "https://github.com/USER/sermon-library"
+SITE_URL = "https://nickmaynor88-glitch.github.io/sermon-library"
+REPO_URL = "https://github.com/nickmaynor88-glitch/sermon-library"
 
 # Editorial merges for series names (keys are lowercase, parentheses stripped).
 # Adjust or add entries here if two series should be one.

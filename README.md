@@ -65,12 +65,21 @@ status: draft
 
 ## Publishing
 
-See the deploy section in the chat history, or run:
+**Live site:** https://nickmaynor88-glitch.github.io/sermon-library/
+**Repository:** https://github.com/nickmaynor88-glitch/sermon-library (public)
+
+The site is served by GitHub Pages from the `gh-pages` branch. To republish
+after rebuilding:
 
 ```
 python build_site.py
-python -m mkdocs gh-deploy
 ```
 
-(after the GitHub repo has been created and connected — this pushes the built
-site to the `gh-pages` branch, which GitHub Pages serves).
+then push `site/` to the `gh-pages` branch. In this environment,
+`mkdocs gh-deploy` fails (the sandboxed Python cannot spawn `git`), so the
+working procedure is a manual git push of the `site/` contents to `gh-pages`
+— ask the Hermes agent to do it, or run these steps from a normal shell:
+
+```
+mkdocs gh-deploy   # works on a normal machine; pushes site/ to gh-pages
+```
