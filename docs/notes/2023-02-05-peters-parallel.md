@@ -46,6 +46,8 @@ source_file: Peter's Parallel.md
 - **2 Corinthians 3:18** — Alluded to in the prayer: "being changed from glory to glory" (not cited).
 - **1 John 3:2** — Alluded to in the prayer: "one day being exactly like your Son" (not cited).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -134,6 +136,8 @@ source_file: Peter's Parallel.md
   - Israel's redemption ended in failure; ours is being changed from glory to glory (allusion), with the eternal hope of one day being exactly like His Son and being in a garden again — free at last from the messages [bonds?] of sin.
   - Requests: faithfulness, love and unity among the brethren, walking in the Spirit, sweet times with husbands/families, fellowship, displaying Christ in the workplace (e.g., at Walmart), prayer for the sick and kind acts for neighbors.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -144,6 +148,8 @@ source_file: Peter's Parallel.md
 - **The old man vs. newborn babies** — "Old man" (echoing Romans language) is the self that grew sick and disgusting in Egypt; believers are to be like newborn babies, longing for the pure milk of the word and growing towards salvation.
 - **The kindness of the Lord (1 Peter 2:3)** — "His salvation from the slavery of sin... His power to change who we were into who He wants us to be." Tasting it is the caveat attached to the command to grow.
 - **Pure milk of the word (1 Peter 2:2)** — The word of God, longed for by newborn babies, by which believers "grow in respect to salvation."
+
+///
 
 /// details | Practical Application
 
@@ -156,6 +162,8 @@ source_file: Peter's Parallel.md
 - Self-examination: do you still feel the tinge of the whip of sin? Still anger when wronged? Still deceit when caught red-handed? Do you lie?
 - For those who have not tasted the Lord's kindness: God still offers redemption, salvation, and heavenly hope — "do not delay, for today is the day of salvation."
 - Live it out daily (from the closing prayer): love and be one with one another, display Christ at work and in ordinary errands, pray for the sick, perform kind acts and deeds for neighbors, and enjoy fellowship.
+
+///
 
 /// details | Memorable Quotes
 

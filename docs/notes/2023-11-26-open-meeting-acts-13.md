@@ -41,6 +41,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - **Hebrews 4:12** (alluded to, not cited) — "the word of God… is a double edged sword, it's piercing us, and God is stripping away all the evil in us."
 - **Genesis** (general mention) — the speaker notes Paul covers "the whole scope of all of scripture… from Genesis all the way down."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -107,6 +109,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
   - Keep sharing even through rejection: "even if they shake their fists at you or they turn away with indifference, continue to share the word of God, because there will be some who will believe, and they will inherit eternal life."
   - Closing image: "those chains that bind them will fall loose, just like for Peter in that cell."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -115,6 +119,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - **The double-edged word (allusion to Hebrews 4:12)** — the speaker's imagery: the word of God "is piercing us, and God is stripping away all the evil in us."
 - **Gifts for building up the body (Ephesians 4:11-13)** — apostles, prophets, evangelists, pastors, and teachers given "for the equipping of the saints, for the work of service, to the building up of the body of Christ." The speaker's stated view: only evangelists, pastors, and teachers remain today; apostles and prophets do not.
 - **Filled with joy and the Holy Spirit (Acts 13:52)** — the disciples' condition even after expulsion, presented not as a reward for success but as a companion to the mission.
+
+///
 
 /// details | Practical Application
 
@@ -125,6 +131,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - Don't chase the adrenaline or the "thrill" — the reasons are the command ("we're commanded to share these things") and the freeing power of the word.
 - Look people in the eye and remember: what you share "can be the difference between heaven and hell"; let your heart break for them and tell them the good news.
 - Share boldly regardless of persecution — and keep sharing even through indifference or rejection, "because there will be some who will believe, and they will inherit eternal life."
+
+///
 
 /// details | Memorable Quotes
 

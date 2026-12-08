@@ -40,6 +40,8 @@ Notes on this transcript:
 - **Psalm (number not given)** — the psalm read that morning; David "picked up" on the fact that our Lord would entrust himself to him who judges justly (cf. 1 Peter 2:23). The speaker does not identify which psalm.
 - **Allusion (no citation given)** — Jesus' words "It is finished" on the cross, used to explain that positional holiness is "done" in heaven at the moment of genuine belief.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -90,6 +92,8 @@ Notes on this transcript:
   - Personal testimony: it took him a long time to stop "an awful disaster, a tremendous horrendous sin against God and one of his children" (the sin is not specified in the transcript)
   - Levi dancing in the church hallway (personal illustration): Levi has "probably done some dying over the past three or odd years" — dying produces joy; "be encouraged, brothers and sisters"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -101,6 +105,8 @@ Notes on this transcript:
 - **Practical sanctification** — the daily, ongoing killing of self in real situations (conflict, pride, sin); "this is a true picture of sanctification, practical sanctification."
 - **Agonizomai** — the Greek word behind "strive" (Luke 13); "one letter short of agony" — agonize your way through the narrow door.
 - **Entrusting himself to him who judges justly** — 1 Peter 2:23; the posture of faith when Scott and Jesus compete for the throne.
+
+///
 
 /// details | Practical Application
 
@@ -114,6 +120,8 @@ Notes on this transcript:
 - Strive (agonize) to enter through the narrow door — "many will seek to enter and will not be able."
 - Those young in the faith: "learn to kill yourself, learn to do it now."
 - Expect joy on the other side of dying: "you will never taste life until you come to some semblance of getting somewhat comfortable with killing yourself."
+
+///
 
 /// details | Memorable Quotes
 

@@ -57,6 +57,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - **Ephesians 1 (chapter only)** — Paul's prayer that we would know "the power of the resurrection"; no verse cited.
 - **"The light of the world"** — Applied to Jesus' life and person during the introduction; no reference given.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -149,6 +151,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
     - Next Sunday: more glorious music as they celebrate the season of Easter.
     - Scott will close in prayer.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -161,6 +165,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - **The power of the resurrection** — The reality Paul prayed (Ephesians 1) believers would know; the speaker wants it to "throb in your souls."
 - **"Under the blood"** — The speaker's phrase for covered by Christ's work: "if it's not under the blood, it's going to be revealed" (Luke 12).
 
+///
+
 /// details | Practical Application
 
 
@@ -172,6 +178,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - If you cannot feast with thankfulness and joy with the brothers and sisters, treat it as a heart issue to get right.
 - Respond to the Passion Week: receive the emailed biblical readings, gather Friday night, and join the celebration of the resurrection.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -180,6 +188,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - "We'll never become holy until we learn to hate sin and hate darkness. And hate walking in it."
 - "Godly people are feasting people."
 - "The eternity of my soul depends upon the reality of these two holidays."
+
+///
 
 /// details | Transcript Notes
 

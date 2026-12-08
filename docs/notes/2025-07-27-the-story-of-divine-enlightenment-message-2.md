@@ -58,6 +58,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 
 *Allusions without explicit citation:* "light of the world" (Jesus first, then believers); "poor, wretched, blind, and naked" (a hymn the congregation sang that morning — not a Scripture quotation); "conceived in sin, born in iniquity" (the speaker's own description of the human condition).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -149,6 +151,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
   - Closing prayer: thankfulness for the glorious light of the gospel; "you brought us face to face with the cross of Calvary… dying for our sins; you brought us face to face with our own sins"; "unless we look at him, unless we believe in him, we shall surely die in our sins"; a plea that those who have not looked to the Savior would look now and be gloriously saved.
   - Final aspiration (from the special music): "Oh that we might see him as King, that we might see him as Lord — surrender our lives to him, that we might go where he would send us and do what he would command us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -161,6 +165,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 - **Radiance of his glory / exact representation of his nature** — titles of the Son from Hebrews 1:3, presented as the crowning point: God now speaking to us through the person and work of Christ.
 - **The iron curtain (illustration)** — Churchill's phrase for the post-WWII divide, used by the speaker as an analogy for the gulf between Genesis 1 (garden, God's light) and Genesis 3 (sin-infested world, Satan's darkness).
 
+///
+
 /// details | Practical Application
 
 
@@ -172,6 +178,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 - **Look to the Savior now** — the closing plea: those who have not looked to the Savior should "look now and be gloriously saved"; unless we look at him and believe in him, we shall surely die in our sins.
 - **Live as lights of the world** — as Paul was commissioned to open eyes, every believer carries a divine commission: people are to have their eyes opened to the person and work of Christ through us.
 - **Surrender daily** — "surrender our lives to him, that we might go where he would send us and do what he would command us."
+
+///
 
 /// details | Memorable Quotes
 

@@ -45,6 +45,8 @@ source_file: Baptism Sunday.md
 - **The Lord's Supper words** — "This is my body" over the bread; the cup (wine) as the symbol of His blood — quoted during the interactive lesson on symbols.
 - **"Go into all the world and make disciples"** — The Great Commission paraphrased when the speaker delights that the disciples being baptized are "our very own children and grandchildren."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -144,6 +146,8 @@ source_file: Baptism Sunday.md
     - "Be with us now as we celebrate this beautiful, beautiful rite of baptism. We pray in Jesus' name. Amen."
   - The transcript ends with a long run of repeated "Amen" (likely transcription padding).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -160,6 +164,8 @@ source_file: Baptism Sunday.md
 - **Believer's baptism only** — "There's no scripture that supports us baptizing babies or unbelievers"; immersion, not sprinkling; not secured by joining a church.
 - **Re-baptism** — The speaker's term for baptizing again a believer who was never baptized as a believer (and, jokingly, anyone who got the doctrine of the symbol wrong).
 
+///
+
 /// details | Practical Application
 
 
@@ -173,6 +179,8 @@ source_file: Baptism Sunday.md
 - Make more of baptism in the church's life — treat baptismal days as sacred days and celebrate them.
 - Remember your baptismal day for the rest of your life.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -181,6 +189,8 @@ source_file: Baptism Sunday.md
 - "If you're not saved right now, getting into that water over there won't do a single thing for you… It's just a symbol."
 - "There's no scripture that supports us baptizing babies or unbelievers."
 - "The Lord's Supper, we're celebrating Christ's death for us. In baptism, we're celebrating our death for Christ."
+
+///
 
 /// details | Transcript Notes
 

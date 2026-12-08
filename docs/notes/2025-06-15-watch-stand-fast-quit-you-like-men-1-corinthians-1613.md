@@ -45,6 +45,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - "Those who honor me I will honor" — 1 Samuel 2:30, paired with the saying "God is no man's debtor" (a proverbial saying, not cited).
 - "The years that the locusts have eaten" — Joel 2:25, in the closing prayer for restoration.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -134,6 +136,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
     - Petition for restoration: "the years that the locusts have eaten" (Joel 2:25 imagery); fathers and sons reconciled after many years; the hearts of sons restored to their fathers
     - "It's not one day a year when we are called upon to be fathers, but it's every day of the year"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -146,6 +150,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - **Headship** — The husband is head of his wife and his family: "protector and guardian, provider for his children"; every husband is the "head master" of his home's curriculum.
 - **Covenant** — Vows made before God (marriage); the weight of such covenants exposes a man's inadequacy and drives him to desperate dependence on God for help.
 
+///
+
 /// details | Practical Application
 
 
@@ -156,6 +162,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - Face the chaos of life in faith: when you don't know what to say or do, ask God for wisdom, cry out to Him, and then "in faith you move and you speak" — don't let life paralyze or silence you.
 - Lead the home spiritually: minister the word of God in the home; teach your children the word of God yourself — the one part of the curriculum a father "cannot commit to another."
 - Reassess daily, not only on Father's Day: when you deviate (by 10 o'clock, by noon), make corrections; "now's a good time to repent" and recommit to what God calls men, husbands, and fathers to be.
+
+///
 
 /// details | Memorable Quotes
 

@@ -81,6 +81,8 @@ source_file: The Wedding Clothes.md
 - **Galatians 5:16-17** (alluded to) — "Am I facing life in the energy of the Spirit of God or in the flesh?"
 - **John 1:29** (alluded to, in the closing prayer) — "That Lamb of God that came down to take away our sins."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -177,6 +179,8 @@ source_file: The Wedding Clothes.md
   - "That's what sanctification is all about: day by day growing — putting off the old, putting on the new; putting off these besetting sins, laying them down, and putting on the character of Christ."
   - The speaker's closing prayer: thanksgiving for the person of Christ, the Son of God, the Lamb of God who came to take away our sins (John 1:29, alluded to); for the work done for us on the cross and the work done to us on the cross — becoming new creatures, being filled with the Holy Spirit, having all the power of the resurrection available "so that we might walk in a way that is worthy"; that these truths would help us identify who we are in Christ and help us live out who we are in Christ.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -189,6 +193,8 @@ source_file: The Wedding Clothes.md
 - **Divine enabling** — the indwelling Holy Spirit's resurrection power (Romans 8:11) — "the same cataclysmic power that raised Jesus from the dead" — without which we cannot stand against sin.
 - **Position vs. condition/practice** — in Christ our position never changes ("safe and secure"); our daily condition and walk are in direct proportion to whether we live out the truths of our position or yield to the lust of the flesh.
 - **The spiritual wardrobe** — things in our spiritual wardrobes we can't get rid of but don't have to wear; we put them off and put on the new self (Colossians 3; 1 Peter 5:5).
+
+///
 
 /// details | Practical Application
 
@@ -203,6 +209,8 @@ source_file: The Wedding Clothes.md
 - When the Lord brings you to your senses, go back to the father and confess, "I've sinned" — he takes off the filthy rags and puts the wedding clothes on you again.
 - Make "All to Jesus I Surrender" your own prayer — ask how far you have gone in your surrender, and whether you are holding back.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -213,6 +221,8 @@ source_file: The Wedding Clothes.md
 - "He loved me. He paid the cost for my life. He bought me lock, stock and barrel. And I'm his."
 - "Every failure we have with sin is an opportunity for us to face ourselves in the mirror."
 - "Good theology does not separate faith from obedience. Good theology does not separate justification from sanctification."
+
+///
 
 /// details | Transcript & Source Notes
 

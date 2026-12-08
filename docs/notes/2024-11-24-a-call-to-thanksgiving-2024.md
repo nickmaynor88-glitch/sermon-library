@@ -60,6 +60,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - **John 14:26** — "I'm going to send you a helper… he will teach you all things" (the Holy Spirit as teacher).
 - **Ezekiel 18:4** — "the soul that sins must die" (quoted without citation; cf. Ezekiel 18:4) in the discussion of substitution.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -144,6 +146,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
   - Service: Scott prays, then Matt; the congregation stands and sings "Great Is Thy Faithfulness"
   - The transcript breaks off here; the remaining lines are garbled and yield no further content (see Notes on the Transcript)
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -156,6 +160,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - **Assurance of salvation** — the believer's certainty of eternal security grounded in God's promise rather than feeling: nothing can separate us from his love (Romans 8); believers are sealed "not just for life, but for eternity"; described as "one of the greatest benefits that we have."
 - **Unthankfulness as sin** — not merely a temperament or bad habit but sin requiring confession and forgiveness — and simultaneously a "disease" (and "one of the most terrible diseases we can have") that Christ is able to heal.
 - **The benefits of Psalm 103:3-5** — pardoning of all iniquities (substitution: "one that took our place"); healing of all diseases (of the soul); redemption of life from the pit; crowning with lovingkindness and compassion (not dealing with us according to our sins); satisfying one's years with good things.
+
+///
 
 /// details | Practical Application
 
@@ -172,6 +178,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - The speaker's civic note: anything good in the world is lifted from the Word of God — laws consistent with it (e.g., "thou shalt not kill") are good; he contrasts this with legislation permitting abortion.
 - Trust him with the worst circumstances: as with Joseph and with the speaker's own testimony, "the very thing that I thought was going to kill me" has become "the greatest blessing I've ever known."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -180,6 +188,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - "If we are guilty of being unthankful, we need to confess that as sin. It is sin."
 - "Stay in the book. Stay in prayer. And be thankful."
 - "Giving thanks will make us happy… it won't change our circumstances but it will change us."
+
+///
 
 /// details | Notes on the Transcript
 

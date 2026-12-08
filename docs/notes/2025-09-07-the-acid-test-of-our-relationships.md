@@ -54,6 +54,8 @@ Alluded to or quoted without citation:
 - **Moses; Paul and Barnabas; Peter in relation to Jesus; Paul in relation to Timothy** — Named as notable relationships to study; no specific passages given.
 - **Revelation 3 (Laodicea)** — Referenced from the previous week's sermon ("the Laodicean spirit"): an appeal to the church about willingness to see how poor they are.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -146,6 +148,8 @@ Alluded to or quoted without citation:
   - Special music; benediction: "Live and move as the Spirit leads. As you go, go with God, go in peace."
   - Closing prayer themes: where there is divine exhortation there is divine enabling; marriages that need a second look at what is offered in relationship; parents, children, and fellow members of the church; broken relationships outside the church; consecrating themselves afresh; thanksgiving for "the death of your son, the cross, the blood" — without which none of this would be possible.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -157,6 +161,8 @@ Alluded to or quoted without citation:
 - **Divine enlightening / awakening** — "Divine enlightenments where we see ourselves as others see us, as God sees us"; brief moments of conviction that "we should take those opportunities."
 - **Godly vs. good relationships** — "Good relationships can be far, far from godly relationships"; most believers lack godly models to imitate and must biblically learn, mostly for the first time, what godly relationships take.
 - **Open rebuke** — "Better is open rebuke than hidden love. Faithful are the wounds of a friend" — when our love is too weak to speak truth, the faithful wounds are missing; the exhortation is to speak the truth in love.
+
+///
 
 /// details | Practical Application
 
@@ -173,6 +179,8 @@ Alluded to or quoted without citation:
 - Pursue godly relationships, not merely good ones; find godly models to imitate.
 - Read Gene Edwards' book on Saul and David ("The Tell of Two Kings" as transcribed; copies available); study Ruth and Naomi.
 - (Church logistics) Attend the 3:00 planning session; volunteer for the team to shampoo the chairs before the wedding.
+
+///
 
 /// details | Memorable Quotes
 

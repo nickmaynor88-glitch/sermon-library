@@ -56,6 +56,8 @@ source_file: The Crisis of Authority.md
 - **"God is in control"** — a song quoted ("very, very true song"); not Scripture.
 - **"Power corrupts"** — "that old adage," applied to David and Solomon; not Scripture.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -149,6 +151,8 @@ source_file: The Crisis of Authority.md
     - "You've placed a forage [transcript unclear; probably 'fork'] in our lives to turn us from the perverted passion that consumed Adonijah's life."
     - Doxology: "that we might glorify Your Son, that He might be king... the wonderful king... able to forgive us our sins and give us eternal life." Amen.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -161,6 +165,8 @@ source_file: The Crisis of Authority.md
 - **A form of godliness without its power** — a profession of faith ("I profess to be saved, I come to church") that does not affect daily living ("your life on Saturday night").
 - **Mitigating circumstances** — Adonijah's unchecked passion ("his father had never crossed him"); the speaker concedes this may be true of some listeners, but insists the personal questions remain the same.
 
+///
+
 /// details | Practical Application
 
 
@@ -170,6 +176,8 @@ source_file: The Crisis of Authority.md
 - For parents: stand in your child's way; do not always please; help the child "grieve" the "I will be king" heart rather than feed it ("you can be anything you want" is, in the speaker's view, the wrong message).
 - Put "your life on the altar as a slave of Jesus Christ" — the stated remedy for kingship over one's own life.
 - At the table: "based upon the loaf and the cup, I don't want to be king; I want Him to be king of my life."
+
+///
 
 /// details | Memorable Quotes
 

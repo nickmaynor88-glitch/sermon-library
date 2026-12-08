@@ -40,6 +40,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - **Ephesians 5:25 ("Husbands, love your wives")** — Alluded to (not cited by name); repeated twice in the sermon as a standing command for every believer.
 - **Children, obey your parents** — Alluded to (not cited by name; cf. Ephesians 6:1-3; Colossians 3:20): obedience is offered as one way young believers (some professed faith at ages four to ten) can bear fruit.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -106,6 +108,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
   - Asking to abide in Christ, to learn His heart (as a husband, a mother, a child), to be changed into His likeness, and to bear fruit for Him
   - "Let that be our ambition. Our calling. Our passion."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -118,6 +122,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - **Diligence (2 Peter 1:5)** — Applying all diligence to the connection with the Lord; pursuing excellence in everything ("the way you cook a scrambled egg, in the way you put up a two-by-four, in the way you cut the grass, in the way you clean the auditorium").
 - **Increase vs. stasis (2 Peter 1:8)** — Spiritual qualities must be increasing; where there is stasis there is diminishment. "If these qualities are yours and are increasing, they render you neither useless nor unfruitful."
 - **Propitiation** — Used in the closing prayer: the Father gave His Son "to be the propitiation for our sins."
+
+///
 
 /// details | Practical Application
 
@@ -135,6 +141,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - Young people: "you've got decades in front of you. What do you want to do with your life?"
 - Let your home be a sweet aroma: ordinary marriages, children, and households that visitors "sense something" about.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -143,6 +151,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - "This is not meant to be rocket science. Just abide in me."
 - "Careless, indifferent people that don't give a hoot about the way they do things will never be godly. Never. Not in a hundred years."
 - "We're just ordinary people. And we're given the privilege of living extraordinary lives by bearing fruit for the Lord Jesus Christ."
+
+///
 
 /// details | Transcript Notes (flagged gaps)
 

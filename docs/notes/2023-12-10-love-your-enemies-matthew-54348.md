@@ -35,6 +35,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - **Matthew 5:39** (alluded; same Sermon on the Mount context) — "Will you give him the other cheek?" — asked rhetorically of someone who slaps you in the face: "that's not an easy thing to do."
 - **Philippians 3:8** (alluded; speaker says "what Paul would say" without citing the book) — "all these things I count as lost" — applied to the Japanese pilot renouncing his celebrity status and warrior code.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -77,6 +79,8 @@ Christ commands His followers to love their enemies and pray for those who perse
   - "It all started with him being intrigued by people loving their enemies, simply fulfilling what the Lord had asked them to do."
   - Closing petition: "may the Lord help us to love our enemies, to pray for them."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -85,6 +89,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - **Equality in sin (the gospel equalizer)** — Every person, enemy included, is under sin ("all have sinned and fall short of the glory of God," Romans 3:23); seeing the enemy "on the same level" as a sinner in need of a Savior "is the moment we can love them."
 - **Warrior code vs. calling** — The Pearl Harbor pilot "renounced his warrior code… and exchanged it for a calling" — the speaker's illustration of Paul's "all these things I count as lost" (Philippians 3:8, alluded).
 - **Perfect as the Father is perfect** — Read from Matthew 5:48 as the passage's standard; the transcript does not further explain it.
+
+///
 
 /// details | Practical Application
 
@@ -97,6 +103,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - Show active kindness ("a glass of water") to enemies instead of hatred.
 - Before loving an enemy, remember your own standing: a sinner saved by the same Savior — "That man is just like me. He's a sinner in need of a Savior."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -105,6 +113,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - "At that point, how are we any different than him? We're not."
 - "God puts us in those situations to be a light."
 - "It all started with him being intrigued by people loving their enemies, simply fulfilling what the Lord had asked them to do."
+
+///
 
 /// details | Transcript Notes
 

@@ -43,6 +43,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - **1 Thessalonians 2:11** — "Exhorting and encouraging and imploring each one of you as a father would his own children."
 - Allusions (language used without citing the reference): Ephesians 6:4 / Colossians 3:21 ("I can't provoke this child to anger"); Revelation 21 ("the New Jerusalem"); the heart-words principle of Matthew 12:34 / Luke 6:45 ("what's in a man… determines what comes out of him").
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -108,6 +110,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
   - Petition: a heart like Paul's — "the gentleness of a mother, the wisdom of a man"; only the Son can make this a reality; "he laid the foundation on the cross when he died for our sins."
   - Closing determination: to pull up in the areas needed, so that not only fathers but children can have a happy Father's Day.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -117,6 +121,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - **Spiritual fatherhood** — every father is meant to be a spiritual father; Paul is the example (gentleness, strength, responsibility for souls). "The vast majority of fathers never attained spiritual fatherhood."
 - **Pull up** — to alter one's flight path when conscience or Scripture warns of a crash: repent, confess, change direction as husband and father.
 - **Letter of Christ (2 Corinthians 3)** — believers as "a letter… written in our hearts, known and read by all men"; spiritual children are the father's legacy and testimony, and he takes responsibility for their lives.
+
+///
 
 /// details | Practical Application
 
@@ -132,6 +138,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - Confess failure with humility: ask God where you need to pull up; the goal is every man raising his hand — "yes, there's something I need to change about being a father, something I need to change about being a husband."
 - Invest in the church: be gathered among the Lord's people and grow with other fathers, mothers, and children; godly fathers are "the only thing that's making a difference in our nation."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -140,6 +148,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - "No child will ever respect a father that is not in love with their mother."
 - "I can't tell you how much sin just my conscience saved me from."
 - "God says, listen, I'll take care of the finances. And if you'll give me your heart, if you'll fall in love with me again, and build your life around me, I'll give you a good family. I'll give you a future. That's a good deal."
+
+///
 
 /// details | Notes on the Transcript
 

@@ -72,6 +72,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - **Mark 12:30–31 (concept)** — Loving God with heart, soul, mind, strength and loving neighbor (inside the Ryle passage).
 - **Psalm 39:6 (as cited)** — Called "one of my favorite verses," with the phrase "In thy light we see light" quoted. *Note: that phrase appears in Psalm 36:9; the citation is garbled in the transcript and cannot be resolved with certainty.*
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -175,6 +177,8 @@ The transcript appears complete (it opens with an introduction and closes with a
   - "That's where we'll start next time: the marks of justification."
   - Closing prayer: thanks for these searching truths; it took "the death of Your Son" to move a sinner from the bonds of fallen Adam into the glorious light of the gospel; the Spirit is still at work; prayer that the truths search the congregation, burn afresh on their souls, create new zeal in the justified, and bow the unsaved "in submission at the foot of the cross." "In Jesus' name, amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -188,6 +192,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - **Regeneration / born again (John 3:3–6)** — Being born of water and the Spirit; the Spirit of God seizing dead, hard hearts and infusing spiritual life. "That which is born of the flesh is flesh, and that which is born of the Spirit is spirit."
 - **Strive / agonize (Luke 13:24)** — "Strive" to enter the narrow door; the speaker derives "agonize" from the Greek behind it: entry into the kingdom involves agony, effort, cost-counting.
 - **The regenerate man (via J.C. Ryle)** — The one born again, moved from condemnation to justification, evidenced by: a reality of holiness, a new interest in God's will, love for righteousness despite stumbling, continual looking to Christ as Savior and friend, humility over sin, and renewed assurance through Word and table.
+
+///
 
 /// details | Practical Application
 
@@ -203,6 +209,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - For the justified: stay on the altar — "staying on that altar is the most difficult thing that we'll ever do"; expect agony, expect stumbling, yet look to Christ, feed on Word and table, and watch for the marks of justification on your soul (next message).
 - Lives shaped by the Word "day by day, moment by moment, more and more like Jesus" — the song's petition, taken as the goal of the Christian life.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -211,6 +219,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - "Do you have to believe? Yes. Is that all you have to do?"
 - "A sinner must hear the voice of God through the word of God, having been convicted by the Spirit of God, to believe in the Son of God and confess Jesus Christ as Lord."
 - "I'm not what I ought to be… but I'm not what I used to be. By the grace of God I am what I am."
+
+///
 
 /// details | Transcript Notes & Flags
 

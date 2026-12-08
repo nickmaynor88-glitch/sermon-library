@@ -36,6 +36,8 @@ source_file: Developing a Thirst for the Sacred.md
 - The transcript is heavily fragmented (many single-word lines) with some garbled spots (e.g., "verse 23, 7, 8, and 8" where Romans 3:23 is meant; "loof" for "loaf"). Quotes below are reassembled from consecutive fragments of the speaker's own words; ellipses mark breaks in delivery.
 - A person referred to in the transcript as "little Wednesday" is mentioned as having said, during the break, "I want to be baptized."
 
+///
+
 /// details | Key Scripture References
 
 
@@ -53,6 +55,8 @@ source_file: Developing a Thirst for the Sacred.md
 - **Romans 8:2** — "For the law of the Spirit of life in Christ Jesus has set you free from the law of sin and death" — the speaker's operative word is "set you free"; sanctification is learning to walk by the enabling of the Spirit.
 - **Hebrews 12 (as cited; the statement matches Hebrews 12:14)** — "without sanctification… no one will see the Lord."
 - **2 Samuel 11 (alluded to; reference not stated)** — David's passion for God displaced at one time by a passion for Bathsheba — used to show that thirst for God is not a constant state, yet it can grow.
+
+///
 
 /// details | Main Outline
     open: true
@@ -130,6 +134,8 @@ source_file: Developing a Thirst for the Sacred.md
   - "We were born again for the sacred. For holiness. That's our calling." The reason for going there is saved for the next message ("we'll burn up too much more than the clock").
   - Closing prayer: the Father opens our eyes to His glory and to the beauty of His Son — a glory we knew nothing of because we sinned and fell short; the emblems (loaf and cup) draw us to that beauty every week; the hymn line "more about Jesus… more of His likeness to others show"; the first fruits — that we have tasted, and that the taste may grow, consume us, and draw us more and more to the cross, where we feast our eyes upon Christ and are transformed into His likeness.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -142,6 +148,8 @@ source_file: Developing a Thirst for the Sacred.md
 - **Holy man** — "a man that has been set apart for God… a man who's saved"; God calls His people saints and holy ones, positionally holy in Christ. Such a man develops a taste for purity/righteousness/the holy and loathes what is impure/unrighteous/the profane.
 - **Holy discontent** — a discontent in the soul with where I am, a desire to be more like Jesus; the reality found in Romans 7.
 - **The enabling of the Spirit** — the power by which the sanctified walk; self-effort ("I see what I need to do" alone) ends in failure, and the fix is calling upon the name of the Lord for help.
+
+///
 
 /// details | Practical Application
 
@@ -159,6 +167,8 @@ source_file: Developing a Thirst for the Sacred.md
 - Let "wretched man that I am" resonate honestly — this humble starting point, not an exalted state, is where the quest for sanctification begins.
 - Examine yourself: is there justification in my life that I know? Is there a psalmist-like thirst for God? Is there a holy discontent — "I want to be more like Jesus"?
 - Aim for chapter 8: set your mind on victorious living in Christ — the fruits of the flesh diminishing, the fruits of the Spirit increasing.
+
+///
 
 /// details | Memorable Quotes
 

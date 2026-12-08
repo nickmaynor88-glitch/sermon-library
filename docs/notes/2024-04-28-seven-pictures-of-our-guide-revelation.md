@@ -61,6 +61,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - "Eye has not seen or ear heard, nor has it entered into the heart of man, the things that God has prepared for those who love him."
 - "If you're a Christian, your citizenship is in heaven."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -154,6 +156,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
   - Thanksgiving for Revelation as the culmination of the Old and New Testaments, revealing the Lord Jesus in all His glories
   - Petition: help us keep our eyes on the Guide when things get worse around us — not run away in fear, but stay close to Jesus
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -169,6 +173,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - **Jericho point two** — The speaker's characterization of the trumpet judgments: as at Jericho, victory comes not by military might but by a priest blowing trumpets; Jesus controls even what Satan may do.
 - **New Jerusalem / "Jesus Town"** — A city built by God, not by men, coming down out of heaven; the speaker believes it will be a new planet (his stated dimensions: 1,500 miles cubed) in which we live, not merely on which we live; Christ is its dwelling place (John 1:14), and it is a dwelling place where God and man live together in harmony.
 
+///
+
 /// details | Practical Application
 
 
@@ -181,6 +187,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - Certainty of hope: believers will be with the Lord forever; the closing prayer asks to keep eyes on the Guide "when things get worse around us… not get lost, not run away in fear, but to stay close to Jesus."
 - Urgency of salvation: "Dear friend, if you're not saved, make sure you get saved today" — ask the Lord to save you; He died on the cross to pay for your sins so you could have eternal life and share heaven with Him.
 - Identity: if you are a Christian, your citizenship is in heaven — you are already a member of "Jesus Town," and when the Lord comes you will have a place there; without Christ, one will be outside the walls in eternal darkness.
+
+///
 
 /// details | Memorable Quotes
 

@@ -60,6 +60,8 @@ source_file: Shamar & Ezer — Part 3.md
 - **Book of Ruth — Ruth, Naomi, Boaz (alluded in prayer)** — "there are Ruth's with no godly men in their lives. And yet she had her mother-in-law and she sought the God of Israel and you brought her… to a Boaz." God either removes (as with Nabal) or provides (as with Boaz).
 - **Priscilla (alluded, no reference given)** — listed with Abigail and Sapphira as one who "should have" come out from headship when the oracles of God are usurped.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -137,6 +139,8 @@ source_file: Shamar & Ezer — Part 3.md
     - Women stuck in hard marriages (1 Peter 3) — "there's a God in heaven pleading her case… you will set the boundary for [the] godless man in her life. And he won't be able to cross over it."
     - "Impress these things upon our minds, give us understanding, to comprehend them. We know that they take time and effort."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -150,6 +154,8 @@ source_file: Shamar & Ezer — Part 3.md
 - **Loss and distortion** — the speaker's diagnosis of pursuing roles not clearly elaborated in Scripture: first "loss… something wonderful and precious," then "distortion… femininity… diminished," then "all kinds of bizarre stuff."
 - **Role by default** — when men default as keepers, women assume roles "they were never meant to occupy" (Deborah); they "do the best that they can. But they'd like to shift the responsibility to where the responsibility lies."
 
+///
+
 /// details | Practical Application
 
 
@@ -162,6 +168,8 @@ source_file: Shamar & Ezer — Part 3.md
 - Women in hard marriages or without godly men: God sets boundaries the enemy cannot cross (1 Peter 3); He either removes the situation "like you did with Nabal" or provides "like you did for Ruth with a Boaz." Seek Him "knowing that you will bring them through this period of their life."
 - Every woman: "sit down with her Bible, with the word of God" and ask the Lord to draw her "closer and closer… to the role that you have for me." These roles "take time and effort."
 - The church's goal: to be "a church that understands what it means to be a male and a female" — men and women living in the roles God has designed.
+
+///
 
 /// details | Memorable Quotes
 

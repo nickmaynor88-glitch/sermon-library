@@ -59,6 +59,8 @@ Notes from the opening:
 - **1 Peter 4:8** — "Love covers a multitude of sins" (alluded within the description of growth in sanctification).
 - **Communion language (John 6 imagery)** — "those who have eaten the flesh of Jesus Christ… have drunk his blood," united with him "in that mysterious way."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -135,6 +137,8 @@ Notes from the opening:
   - Thanks for being called "to be a part in each other's lives of this great drama of sanctification."
   - Thankful for the Holy Spirit: "when we feel so hopeless and helpless… that's when we're strong… you come along and pick us up."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -147,6 +151,8 @@ Notes from the opening:
 - **Cancer of silence / cancer of paralysis** — Ron's image for the stalled, unresponsive man's soul that "needs to begin moving."
 - **Log and speck** — scripture's remedy for spouse-focused judgment: each deals with his or her own sin rather than trying to fix the wife or husband.
 - **Cat-and-dog marriage** — Ron's image for retaliatory marriages (wife foul → husband becomes a dog; husband a dog → wife becomes a cat): "elementary" and tragic.
+
+///
 
 /// details | Practical Application
 
@@ -161,6 +167,8 @@ Notes from the opening:
 - Ask whether your marriage is being built up — are you both growing and bearing the image together? (Ron references Larry Crabb's marriage-building book; the exact title is uncertain from the transcript.)
 - Remember the source: this godly masculinity and femininity is not available to the world — only to those united with Christ at the cross (eaten his flesh, drunk his blood).
 - Expect repeated awakenings: divine awakenings and hemorrhages of the soul must recur in a marriage; when you feel hopeless and helpless, "that's when we're strong" — the Holy Spirit picks you up.
+
+///
 
 /// details | Memorable Quotes
 

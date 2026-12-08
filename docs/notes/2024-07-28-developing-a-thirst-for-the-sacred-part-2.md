@@ -53,6 +53,8 @@ source_file: Developing a Thirst for the Sacred — Part 2.md
 
 Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung just before the message) and the hymn "All to Jesus I surrender."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -131,6 +133,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
   - "Holiness is a process of cleansing from the pollution of sin… a moral renovation of our natures whereby we are made more and more like Christ."
   - Closing prayer: confession that "we are not what we need to be… we're not what we should be"; "fan these flames" — that the Spirit of God work afresh in their hearts, and that the songs they sing become reality in heart and life.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -145,6 +149,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
 - **Worldly pleasures vs. pleasures of this world** — Pleasures of this world (a good glass of wine, a meal, a steak) are not sinful — 1 Timothy 6 has us enjoy many of them; "worldly pleasures" must be understood as sinful pleasures.
 - **The litmus test** — Desire for the loaf and the cup measures the state of one's sanctification: "when sanctification is low in our lives, our desire for this loaf and this cup will be low as well."
 
+///
+
 /// details | Practical Application
 
 
@@ -156,6 +162,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
 - Watch the indicators: if sanctification is running low, desire for the loaf and the cup will be low too — treat that as a wake-up call, not a reason for indifference.
 - "Make no mistake about it" — do not allow yourself to become indifferent about sanctification; it really does matter.
 - Spur one another on toward a revival where hearts are stirred and we hunger and thirst for righteousness — the speaker wants this to be a reality in his own life first.
+
+///
 
 /// details | Memorable Quotes
 

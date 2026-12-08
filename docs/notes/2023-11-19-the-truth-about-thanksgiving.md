@@ -42,6 +42,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - **Romans 10:13** — "Whosoever shall call upon the name of the Lord shall be saved"; the speaker's favorite verse and the text of his own conversion.
 - **Philippians 4:8** — "whatever is true, honorable, right, pure, lovely, of good repute… anything of excellence or worthy of praise, dwell on these things"; used as the call to get the mind right.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -133,6 +135,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
     - Thankfulness for the cross and the gift of sins forgiven
     - Let the holiday season be one of thanksgiving: display it by sending gifts to one another, calling and inviting each other over, and doing good for a neighbor — perhaps someone down the road who is sick or has no family or friends
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -141,6 +145,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - **The adverbs of Ephesians 5:20** — "always" and "for all things." The speaker first calls them superlatives, then corrects himself that they are adverbs — the scope of the command to thanksgiving.
 - **Unthankful = ungodly** — The speaker's equation: "You simply can't be godly and unthankful"; unthankful people are ungodly people. Ingratitude, joylessness, murmuring, discontent, and worry are ungodly dispositions coming out of an unthankful heart.
 - **Forgetting as the root problem** — We are not commanded to be thankful because we are thankful, but because we forget; thanksgiving is a call to remember.
+
+///
 
 /// details | Practical Application
 
@@ -151,6 +157,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - In seasons of shadow, sorrow, or sickness, let the truth of God's Word undergird you, trusting that He will cause even the cloud to be a blessing.
 - Use the days before Thanksgiving Day to allow the Word of God to reshape your thinking, so that what you experience on Thanksgiving Day shapes your life for the next 365 days.
 - Display thanksgiving practically through the holiday season: sending gifts, calling and inviting one another, and doing good for a neighbor — especially the sick and those with no family or friends.
+
+///
 
 /// details | Memorable Quotes
 

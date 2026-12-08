@@ -55,6 +55,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - **Romans 12:1–2** *(cited as "chapter 12 verses 1 and 2" in Romans context)* — "Do not be conformed to this world, but be transformed by the renewing of your mind."
 - **Matthew 18:3** *(alluded to, not named)* — "You got to become like a little child" — applied to the children being baptized today.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -130,6 +132,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
   - The children being baptized: "God has already accomplished justification in their lives… the work of sanctification is just beginning in their little hearts and lives."
   - Prayer: open minds and hearts to receive and act upon the pure milk of the Word; for the little ones just beginning their walk; and for one another's sanctification.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -141,6 +145,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - **The pure milk of the Word** — 1 Peter 2:2; the starting point both of growth in sanctification and of victory over sin. The speaker calls it "a very complex phrase, theological" (his quoted translation rendering — "mental milk" — is garbled in the transcript).
 - **Calvinism** *(as described and rejected by the speaker)* — "Automatic salvation: if you're one of the elect, no matter what happens you're going to get saved." The speaker's explicit response: "We don't teach that here at PM" — salvation requires the Word received, believed, acted upon, and obeyed.
 - **Divine enabling** — "Without Me you can't do anything… you can't change, you can't live the Christian life" (John 15:5 allusion). Holiness and victory over sin are impossible "humanly speaking"; "it takes a divine power."
+
+///
 
 /// details | Practical Application
 
@@ -155,6 +161,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - Walk in the Spirit and set your mind on spiritual things — "to the degree that we do that… we'll grow."
 - Receive the Word as authenticated and true: "receive it as the Word of God… believe it… act upon it."
 - Celebrate and pray for new believers: the children baptized today have justification accomplished and sanctification just begun — "we need to pray for them as well as for one another."
+
+///
 
 /// details | Memorable Quotes
 

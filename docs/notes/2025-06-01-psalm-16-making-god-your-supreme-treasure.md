@@ -47,6 +47,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - **Cities of refuge** (alluded to, no reference given) — Israel's cities where one who killed accidentally could flee; used as a type of Christ, our refuge.
 - **Paul's conversion** (alluded to, no reference given) — "Lord… I am Jesus whom you are persecuting"; used to contrast knowing *about* Christ with *knowing* Christ.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -106,6 +108,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
   - "My acquaintance will be with Your children, my brethren. I will be satisfied in this world."
   - Closing prayer: to understand His word and live according to it in obedience, "so that we will have joy in our life."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - **Supreme treasure / the choice** — making the Almighty God the supreme treasure brings everything needed and full satisfaction; it is the means to "supreme joy, pleasure."
 - **The life apart from Christ** — described via James 4 as "the lust of life": sadness, helplessness, fear, uncertainties, calamities — a mist that vanishes.
 
+///
+
 /// details | Practical Application
 
 
@@ -130,6 +136,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - Remember life is a mist (James 4) — do not build on the world's pleasures, which end in sorrow.
 - Pursue intimate knowledge of Christ, not just knowledge about Him — Paul's standard: count everything loss for the surpassing value of knowing Christ.
 - When problems "kill our joy," take refuge in God rather than yourself (v. 1: "Preserve me… for in You I take refuge").
+
+///
 
 /// details | Memorable Quotes
 

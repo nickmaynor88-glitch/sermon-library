@@ -29,6 +29,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - **Matthew 5** — Alluded to in the personal illustration: the seminary dean's logical case on divorce "question[ed] the situation of Matthew 5."
 - **"Thou shalt not commit adultery"** — Quoted in the closing prayer as "a stabilizing truth" for families (the commandment itself is cited in the transcript without an Old Testament reference).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -86,6 +88,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
   - The Lord's Day: rest, enjoy fellowship, set aside the responsibilities of this world
   - (Portions of the prayer transcript are garbled/unclear — e.g., phrases about "flood," "taxes," "China," and "precious fruit" — and are reported here only as they appear.)
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -99,6 +103,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - **Logos** — The logical appeal; Gordon links logic to philosophy ("don't be held captive through philosophy and logic").
 - **Appeal to emotions** — The "final appeal," most potent with personal feelings; emotions are "soft and cuddly and vulnerable" and can be hinged by a persuasive argument to say yes to the world. (Gordon describes this appeal but does not use a Greek term for it in the transcript.)
 
+///
+
 /// details | Practical Application
 
 
@@ -109,6 +115,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - Men: act as men — make spiritual decisions, give spiritual direction to wives, children, and grandchildren, and build a wall around the family (from the closing prayer).
 - Keep the Lord's Day: rest, enjoy fellowship with one another, and set aside the responsibilities of this world.
 - Let knowledge change the walk: being brought into the knowledge of Christ and his Word should visibly change how one walks — "in light of the word of God, let us walk... in truth and love."
+
+///
 
 /// details | Memorable Quotes
 

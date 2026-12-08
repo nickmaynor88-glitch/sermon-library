@@ -44,6 +44,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - **Ephesians 2:6** — Quoted: "And raised us up with him and seated us with him in the heavenly places."
 - **Unconfirmed allusion** — The closing prayer (garbled in the transcript) appears to allude to Proverbs ("the mind of man plans… the Lord directs"; committing the week to the Lord), but the wording is too degraded to confirm a specific reference.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -170,6 +172,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
   - Prayer for "those under the harm plan" and "those who bear arms" (wording unclear in transcript).
   - Committing the coming week to the Lord; "the mind of man plans… as we direct you from Lord to him" (apparent Proverbs allusion, not confirmable from the garbled text).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -180,6 +184,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - **Correct humility** — Seeing ourselves in God's eyes as Mephibosheth saw himself: deserving nothing, with no ground to complain, and not demanding our rights even when slandered.
 - **Typology (David → Christ)** — David pictures Christ, the greater king, who seeks the helpless for his covenant love. The speaker explicitly flags the limit: in 2 Samuel 16, David is *not* a picture of Christ, because "God does not despair like David."
 
+///
+
 /// details | Practical Application
 
 
@@ -189,6 +195,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - Self-examination: if this is not yet your story, recognize that you are spiritually crippled, in a barren place, a child of the enemy — salvation is by grace alone through faith, not by your own good works.
 - Imitate Mephibosheth's thankfulness — rejoice that the king (the Lord) has come safely home, even when you have been wronged.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -197,6 +205,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - "God does not despair like David. He is always just, whereas we, if we compare ourselves with David, we're liable to fits of insanity because of our circumstances."
 - "Our condition, our person, and our heritage make us the least desirable for God's love. Therefore, it makes us the most indebted to God's grace."
 - "Once fallen, now found. Once lame, now lifted. Once far off, now seated at the table with Christ."
+
+///
 
 /// details | Transcript Notes
 

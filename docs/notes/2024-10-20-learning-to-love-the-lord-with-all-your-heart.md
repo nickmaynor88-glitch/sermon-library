@@ -48,6 +48,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - **Gethsemane (alluded to)** — "Not My will, but Thine be done" — the grown will of the believer.
 - **Jonathan Edwards, "Sinners in the Hands of an Angry God"** — Not Scripture; referenced as a picture of what life would be like under God's holiness with heaven silent.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -103,6 +105,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
   - Illustration (personal): Wendy's 80-year-old sister — "the most awful news that we could ever give would be… that she had died without Christ, without any hope, and gone to a godless eternity in hell." The congregation is urged to call her and speak to her.
   - Closing prayer: thanksgiving for salvation "so rich, so free"; the goal — knowing God, loving Him, serving Him. "What greater joy can there be this side of heaven?"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -113,6 +117,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - **Filial love** — The brotherly/sincere love a believer has for Christ by grace: "by the grace of God, I can say, Lord… I've got a filial love for You."
 - **The third-tithe feast** — The speaker's tentative identification of the Deuteronomy 14 feast: "I think this was the third tithe. Every three years, I think this feast was held."
 - **The diagrams** — Teaching aids used in the sanctification series; limited, useful only "for the purpose of trying to peer into these… doctrines of salvation, and justification, and sanctification a little bit better."
+
+///
 
 /// details | Practical Application
 
@@ -128,6 +134,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - To the unsaved: "you don't know God. It's just that simple. You have to be born again." You may know facts about God or quote verses, but you do not know Him.
 - Reach out to the unsaved: the speaker urged the congregation to call Wendy's 80-year-old sister and speak to her about her soul.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -138,6 +146,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - "We love him because he first loved us… He started this whole thing."
 - "When we said Lord, we were putting our lives on the altar and giving our wills to him."
 - "What greater joy can there be this side of heaven?"
+
+///
 
 /// details | Transcript Notes
 

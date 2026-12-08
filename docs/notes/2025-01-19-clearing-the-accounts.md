@@ -46,6 +46,8 @@ Alluded to (references not stated by the speaker):
 - **The Lord's Prayer (Luke 11:2–4 / Matthew 6:12)** — "Forgive me my sins as I forgive those who sin against me," quoted from the parable's application.
 - **The cup of the new covenant (Luke 22:20 / Matthew 26:28)** — "That cup of a new covenant… for the forgiveness of sins."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -95,6 +97,8 @@ Alluded to (references not stated by the speaker):
     - Doing so, "we'll catch the meaning of the cross of Calvary, the shedding of the blood for the forgiveness of sins."
     - Closing prayer thanks God for the stories of forgiveness, asks to celebrate and "invite others to the feast," and echoes Paul's exhortation to be kind, tenderhearted, and forgiving as God for Christ's sake forgave us (Ephesians 4:32, alluded).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -104,6 +108,8 @@ Alluded to (references not stated by the speaker):
 - **Coming to our senses** — The God-wrought realization of one's own sin (the prodigal, the tax collector). "It takes God a divine encounter to bring us to our senses… any divine awakening is a mercy of God." Sin otherwise "puts us into a deep, deep sleep."
 - **Justification (in the Luke 18 context)** — "I justified him. I cleared his account." The believer's sins — "not in part but the whole" — are nailed to the cross; God sees them no more, and the enemy's accusations are answered with "that account has been settled."
 - **A kingdom founded on forgiveness (Matthew 18)** — No standing before God except as a repentant sinner who is washed, cleansed, and forgiven; therefore an unforgiving heart disqualifies one from the kingdom ("not my kingdom").
+
+///
 
 /// details | Practical Application
 
@@ -115,6 +121,8 @@ Alluded to (references not stated by the speaker):
 - When sinned against, refuse to brood; aim to let the offender experience from you what you have experienced at the feet of Christ.
 - Let every story of forgiveness end where Luke 7 ends: broken and undone at Jesus' feet, worshipping — "that's where every single one of these stories should take us."
 - Pray for those overcome by sin — that God would bring them to their senses before it's too late — holding it as "no promises" but still praying it.
+
+///
 
 /// details | Memorable Quotes
 

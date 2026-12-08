@@ -32,6 +32,8 @@ A call to view relationships through the eyes of Christ—recognizing that our c
 - **1 Samuel 18:1** — Jonathan's soul knit to David's soul; an example of deep spiritual connection beyond physical or shared-interest bonds.
 - **1 Samuel 25** — Nabal and Abigail; a sad example of a broken relationship where Abigail had to take a different path to save her household.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -79,12 +81,16 @@ A call to view relationships through the eyes of Christ—recognizing that our c
   - We are to invest ourselves in others and love them as Christ loved us
   - Christ gives us eye salve to see, covering for our nakedness, and teaches us to bind hearts together
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 - **Relationship** — Not mere human interaction (which animals also have), but a divine, spiritual, moral, and purposeful connection rooted in God's design and Word.
 - **Spiritual connection** — A soul-level bond (like Jonathan and David) that transcends physical or circumstantial ties.
 - **The "even as" principle** — Love patterned after Christ's love for us; the standard and measure for all Christian relationships.
 - **Wealth-blindness** — The Laodicean condition of being materially rich while spiritually poor, blind, and naked.
+
+///
 
 /// details | Practical Application
 
@@ -96,6 +102,8 @@ A call to view relationships through the eyes of Christ—recognizing that our c
 - Fathers and husbands: set a spiritual direction that draws your family's souls together in knitunity with Christ.
 - If you are disillusioned by relationships, recognize it as ignorance of your own soul, not naivety about others.
 - Withdrawal from relationships (stopping calls, visits, invitations) reveals emptiness—address it.
+
+///
 
 /// details | Memorable Quotes
 

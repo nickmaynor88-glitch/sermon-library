@@ -43,6 +43,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - "Wearing the robes of righteousness" — in the closing prayer.
 - The breaking of bread / loaf and cup — the Lord's Table, repeatedly referenced as the place where the congregation hears "Your sins are forgiven" and "Your faith has saved you."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -131,6 +133,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
   - "Let us hear afresh what you said to her: Your sins are forgiven… Go in peace."
   - Going out with sins forgiven, peace with the holy God, changed, "wearing the robes of righteousness," taking our place amongst the redeemed, bringing glory and honor, and being like this woman day after day — bowing at His feet and worshiping Him.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -140,6 +144,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - **Forgiven much → loves much** — The measure of one's sense of forgiveness directly determines the measure of one's love (Luke 7:47); it "will play out over and over again" in marriage, parenting, and brotherly love.
 - **Contempt / disdain** — Looking down on others' sin while being blind to one's own; the symptom of distorted eyes about one's own sin ("when my eyes are filled with your sin… I'm blind to who I am and what I am").
 - **The breaking of bread** — Designed to warm hearts and draw believers close to the Lord; at the table He says to us, "Your sins are forgiven" and "Your faith has saved you."
+
+///
 
 /// details | Practical Application
 
@@ -154,6 +160,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - Go in peace: live life to the fullest, bring glory to God, and let others see your beauty so that they may be captivated and come to Christ to be transformed.
 - (Announcement) Young People's Meeting to be rescheduled; date TBA.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -162,6 +170,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - "How we think of ourselves as sinners, how we think of our sin determines how we think of our Lord Jesus Christ."
 - "People who are richly forgiven — they see the enormity of their sin and they realize that they have been richly forgiven — will become rich worshipers."
 - "When my eyes are filled with your sin, make no mistake about it, I'm blind to who I am and what I am."
+
+///
 
 /// details | Transcript Notes (fidelity flags)
 

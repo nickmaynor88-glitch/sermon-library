@@ -36,6 +36,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - **Unspecified allusion** — "Forgiving each other just as I have forgiven you" (the speaker's rendering of the Lord's teaching in this context; he gives no citation, so none is supplied here).
 - **Emblems / the Lord's Supper (alluded to, not a citation)** — "Every single Sunday morning when we gather around the emblems" is where the congregation is reminded of its sin and the cost of salvation.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -84,6 +86,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
   - "(personal reflection)" Thinking back on all the times he corrected his children: "I'm dealing with something that, in them, that I haven't truly dealt with in my own life."
   - Closing plea: "So may the Lord have mercy on us. May he help us to be foresters for him. That we truly see the logs in our own eyes. And we deal with them, but we deal with them before we try and attempt to deal with the specks in other people's eyes."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -93,6 +97,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - **The filter** — One's own sin, properly weighed, is "the filter in which we look at other people's sin"; every conversation about sin is to be filtered through forgiveness received.
 - **Daily inventory at the mirror** — An honest, daily accounting of one's own sin, not merely the periodic reminder at the emblems (the Lord's Supper).
 - **Two-directional mercy** — Toward our own sin: "no mercy … no mercy at all." Toward others' sin: "mercy, grace, compassion."
+
+///
 
 /// details | Practical Application
 
@@ -105,6 +111,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - Never call a brother a "log" — reserve that word for yourself.
 - For fathers and parents specifically: watch for the tendency to correct in your children the very things they learned from you; examine yourself first.
 - Be no mercy at all toward your own sin, but full of mercy, grace, and compassion toward the sin of others.
+
+///
 
 /// details | Memorable Quotes
 

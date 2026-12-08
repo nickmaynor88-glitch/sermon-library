@@ -42,6 +42,8 @@ source_file: Spiritual Gifts.md
 - **Alluded to but not cited**: the "living stone" imagery ("You are a living stone in my church") — cf. 1 Peter 2; the speaker never names the reference, so none is asserted here.
 - The opening line "First reading 12" is unclear in the transcript and is not treated as a citation.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -79,6 +81,8 @@ source_file: Spiritual Gifts.md
   - "We're not supposed to go through this world scratching our head… 'What am I supposed to be in God's church?' We just read that God doesn't want you and I to be ignorant of that. He wants you and I to find one of those places."
   - Final refrain: "Gifts, ministries, activities, all being directed by one Lord and one Spirit."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -88,6 +92,8 @@ source_file: Spiritual Gifts.md
 - **Testing the spirits (1 John 4)** — The doctrinal test: every spirit that confesses Jesus Christ in the flesh is from God; every spirit that does not confess Jesus is not from God. The speaker's added emphasis: the test is not only a verbal confession but the observed life — "you didn't look at a person's life… our lives should be saying Jesus is Lord."
 - **Overcoming** — "We are to be overcomers," grounded in "he who is in you is greater than he who is in the world" (1 John 4).
 - **One Lord, one Spirit** — The unifying reality behind the variety: "there are varieties of gifts… it's the same Spirit… varieties of service… the same Lord… varieties of activities." Diversity of function, unity of source.
+
+///
 
 /// details | Practical Application
 
@@ -101,6 +107,8 @@ source_file: Spiritual Gifts.md
 - Test teachings and teachers by two things: the confession (Jesus is Lord / come in the flesh) and the life ("the nitty-gritty of life"), not words alone.
 - Notice and honor the variety of God's movement around you — services and activities at PFF, including what the young people have done.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -109,6 +117,8 @@ source_file: Spiritual Gifts.md
 - "God is on the move… He's not tame. He's not a tame lion."
 - "We're not against each other. We're for each other."
 - "Gifts, ministries, activities, all being directed by one Lord and one Spirit."
+
+///
 
 /// details | Transcript Quality Notes
 

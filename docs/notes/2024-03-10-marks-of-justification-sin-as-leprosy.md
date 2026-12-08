@@ -41,6 +41,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - **"Simon the leper"** — A man the speaker says Jesus changed; "the check to sin came and Jesus provided the cleansing blood" (cf. the Simon the leper of Matthew 26:6; the speaker's wording is loose).
 - **2 Peter 3:18-type language** — "Grow in grace and truth... day by day, week by week, month by month."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -118,6 +120,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
   - Growth: "grow in grace and truth... day by day, week by week, month by month... grow into a holy temple," putting away "every defilement of the flesh" and growing in the understanding of sin and the putting away of it.
   - Prayer for the Lord's Day, the privileges thus far, standing before the throne of grace, the meal and fellowship, and the rest of the day's activities — "in Jesus' name, amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -128,6 +132,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - **Cleansing / forgiveness** — only Jesus can declare a leper clean and a sinner forgiven; "sin too can be cleansed by the blood of Jesus Christ."
 - **Unconfessed sin ("unconfessed leprosy")** — destructive not only to the individual but "for wives, our children, the testimony of Christ, in the church."
 - **Growth** — "growing in grace and truth" into "a holy temple," putting away every defilement of the flesh.
+
+///
 
 /// details | Practical Application
 
@@ -140,6 +146,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - Be ruthless with your own sin but tender and gentle with a brother's — "faithful on the wounds of a friend."
 - Examine yourself under the scrutiny of the Holy Spirit and pray, "Search me, O God, and see if there's some leprous spot in me."
 - Work to win your brother back — from sin, from destroying his life, and from destroying the community.
+
+///
 
 /// details | Memorable Quotes
 

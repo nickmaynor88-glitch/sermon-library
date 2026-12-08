@@ -53,6 +53,8 @@ Notes on source and completeness:
 - **The Lord's Supper (alluded, no verse cited)** — "When I look at this loaf and this cup" — the emblems used to recall "but now... the difference that Christ has made," and the place where the truth of belonging to Christ "should come home to us."
 - **Song (alluded, no verse cited)** — The opening quotes song lyrics: "Lord, speak to me. I need to hear your voice... I've got battles to fight. I've got burdens to bear... Say something to me this morning that'll help me down the road."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -116,6 +118,8 @@ Notes on source and completeness:
   - 2 Chronicles 16:9 — "the eyes of the Lord run to and fro throughout the entire earth to show himself strong on behalf of those whose heart is perfect towards him"; his paraphrase: the Lord "will come to our side and help us" if pleasing Him is the passion of our hearts
   - Closing prayer: God "is looking for people... who have this passion to be pleasing to you, and you've promised us that you'll come"; the final line about lives being "a sweet-smelling Savior on high" is garbled in the transcript (likely intended "sweet-smelling savor"; noted as unclear, not filled in)
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -128,6 +132,8 @@ Notes on source and completeness:
 - **A submissive people = a serving people** — From the review of Ephesians 5:21: submission means the attitude "Is there anything I can do to be a blessing to you?... I want to make you more important than me."
 - **Sealed / bought with a price** — At faith, the Holy Spirit seals the believer declaring "you belong to me"; the believer "sold" his life to Christ, who "paid the price" — hence "you're not your own" (1 Corinthians 6:19-20).
 - **Reasonable service** — Romans 12:1-2: presenting the body as "a living, a holy sacrifice acceptable to God" is "the only reasonable thing to do" and "your acceptable means of service"; the mind is renewed so as to prove God's will — "good and acceptable and perfect."
+
+///
 
 /// details | Practical Application
 
@@ -142,6 +148,8 @@ Notes on source and completeness:
 - Repent and turn: "Lord, that was sin, and I don't want to walk in sin... Lord, give me a fresh vision of you. Then you've got to start walking. It's just that simple."
 - Remember the Lord's Supper (loaf and cup) as the place where "you're not your own; you have been bought with a price" comes home.
 - Claim 2 Chronicles 16:9: if pleasing Him is the passion of your heart, "the Lord will come... to our side and help us" — turn away from evil, turn wholeheartedly to what is good.
+
+///
 
 /// details | Memorable Quotes
 

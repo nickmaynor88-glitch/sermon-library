@@ -43,6 +43,8 @@ Deviating from the congregation's regular series, the message takes its title an
 - **The Tenth Commandment, "thou shalt not covet"** — The sin under discussion; the speaker identifies it as one of the Ten Commandments but gives no book/chapter citation.
 - **The emblems (the Lord's Supper)** — Alluded to, not quoted: the Sunday emblems "speak to us… reminding us, you are not your own; you've been bought with a price."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -107,6 +109,8 @@ Deviating from the congregation's regular series, the message takes its title an
   - "Steve Jobs never carried anything over on the other side. And you and I won't either. Life presents us with the opportunity to send it over — to invest in the eternal future."
 - **Closing prayer** — "Help us to be on guard for this most insidious sin of greed… the things of this world have a way of distracting us and possessing us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ Deviating from the congregation's regular series, the message takes its title an
 - **Rich toward God** — the alternative to storing treasure for oneself: treasuring and investing in what endures beyond the grave.
 - **Money-belts which do not wear out / unfailing treasure in heaven** — the Lord's closing advice: sell possessions, give to charity, invest with Him; treasure safe "not just for time, but… for all eternity."
 - **Stewardship** — "if you'll be my stewards… you're rich": holding riches loosely, doing business for God, using money for legitimate needs and the mission.
+
+///
 
 /// details | Practical Application
 
@@ -134,6 +140,8 @@ Deviating from the congregation's regular series, the message takes its title an
 - Make plans that include God and reach beyond the grave: "how many of my plans go beyond the grave?"
 - Remember interruptions: death, sickness, and markets do not wait; "Steve Jobs never carried anything over on the other side. And you and I won't either."
 - Be a steward: "do business for me… and you'll have an eternal future."
+
+///
 
 /// details | Memorable Quotes
 

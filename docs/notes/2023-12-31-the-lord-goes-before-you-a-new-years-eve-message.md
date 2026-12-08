@@ -71,6 +71,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Mark 8:35 / Matthew 16:25–26** — within the C.T. Studd poem he recites: "if you try to keep it, you'll lose it; if you give it to me, you'll save your life."
 - **Deuteronomy 31:6** (echo) — "Do not be afraid... don't be discouraged," quoted within his treatment of the Deuteronomy 31:8 text.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -131,6 +133,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
   - "For as often as you break this loaf and drink this cup, you proclaim the Lord's death until he comes" (1 Corinthians 11:26 alluded) — "that's what my life is all about... me being with him, me being changed into his likeness... until he does come"
   - Closing prayer: that God would call His children to remember "their failures, their sins, and what it cost you," to consecrate themselves anew, and to go into the future "with great expectations" — "first of all for your glory... for our blessing"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -142,6 +146,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Bread from heaven** — the soul's need beyond physical sustenance: "we can't live just on bread alone" (opening prayer)
 - **The judgment seat of Christ** — the future account for "what we've done in the flesh... what we've spent our life on" (drawn from the *Schindler's List* illustration)
 - **God's plan vs. our plans** — "What I want to do is not... worth a hill of beans. It will end in disaster"; the desire for God's plan, found by consecration, replaces self-directed planning
+
+///
 
 /// details | Practical Application
 
@@ -156,6 +162,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - Consecrate your life afresh to Christ — "before this day is finished"
 - Live proclaiming the Lord's death until He comes, desiring "to be changed into his likeness"
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -164,6 +172,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - "We repent, and those tombstones become stepping stones in our lives."
 - "There's no way to come to the cross... and meet the Lord Jesus Christ as Lord and Savior and have our sins forgiven... and not come out different on the other side. No way."
 - "Only one life will soon be past; only what's done for Christ will last." (C.T. Studd, quoted by the speaker)
+
+///
 
 /// details | Source Notes
 

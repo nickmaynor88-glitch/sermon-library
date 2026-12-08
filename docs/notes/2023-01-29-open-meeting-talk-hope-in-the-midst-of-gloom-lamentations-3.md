@@ -34,6 +34,8 @@ Note on completeness: this is a short, partial transcript. The speaker states at
 - **"In Him there is no shifting shadow" (phrase quoted, no reference cited)** — The speaker says he loves "the verse that talks about, in Him there is no shifting shadow," but does not cite the reference in the transcript. He uses it to teach God's consistency against shifting shadows.
 - **Songs referenced (not Scripture, but tied to it)** — An unnamed opening song drawn from Lamentations 3; and "Sometimes He Comes in the Clouds," whose chorus the speaker quotes at length.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -65,6 +67,8 @@ Note on completeness: this is a short, partial transcript. The speaker states at
   - "But now with the Lord, there's no shifting shadow. He's the same today. He's the same tomorrow."
 - Closing: a second reading of Lamentations 3:22–24, then handing off to another speaker.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -72,6 +76,8 @@ Note on completeness: this is a short, partial transcript. The speaker states at
 - **Hope by remembrance** — Hope is not felt in the moment of grief; it is reclaimed by consciously recalling ("this I recall to my mind") the Lord's lovingkindness and faithfulness.
 - **No shifting shadow** — The Lord's unchanging consistency, contrasted with physical shadows that shift with the sun and the seasons; God is "the same today… the same tomorrow."
 - **Mercies that are new every morning** — God's compassions are not stale stock but fresh each sunrise ("When the sun rises, they're new").
+
+///
 
 /// details | Practical Application
 
@@ -81,6 +87,8 @@ Note on completeness: this is a short, partial transcript. The speaker states at
 - Trust that when you cannot see, the Lord is still present; faith often grows in the dark, and its reality is confirmed in retrospect ("when we look back, we can see that the Lord was there the whole time").
 - Wait for the Lord and seek Him, with the promise that "The Lord is good to those who wait for Him."
 - Anchor consistency in God, not in changing circumstances — unlike shadows that must be chased in summer and avoided in winter.
+
+///
 
 /// details | Memorable Quotes
 

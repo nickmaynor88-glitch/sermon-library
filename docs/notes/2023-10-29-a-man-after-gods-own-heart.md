@@ -48,6 +48,8 @@ source_file: A Man After God's Own Heart.md
 - **Psalm 121:2 (alluded to in closing prayer)** — "Our help comes from the Lord."
 - **Song lyrics echoing the Psalms** — Kevin reads a song titled "A Man After Your Own Heart" and notes it weaves in phrases from the Psalms: "deep calls to deep over water" (cf. Psalm 42:7), "lead me by the still waters" (cf. Psalm 23:2), "just as a deer runs to water, so does my soul to You" (cf. Psalm 42:1-2). These are lyric echoes, not citations the speaker made.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -99,6 +101,8 @@ source_file: A Man After God's Own Heart.md
   - Learn "the valley" of confessing sin: sorrow, being broken, humbling ourselves before the God who washes and cleanses.
   - "Let us walk in David's ways… the way of Your Son" (Jesus) — men, women, young people, children — "that You might look down upon us and smile."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -107,6 +111,8 @@ source_file: A Man After God's Own Heart.md
 - **Repentance** — The right response when confronted with sin: broken, repentant, cryin… "Be gracious to me, O God… blot out my transgressions" (Psalm 51, as read by the speaker).
 - **Perspective** — David saw Goliath not as a giant but as "this mortal" taunting the armies of the most high God; Saul's and David's clouded perspective (rooftop, not battle) preceded the fall; Uriah had the right perspective.
 - **"Wisdom makes knowledge acceptable"** — Quoted by the speaker (without a citation) in the context of Nathan's confrontation of David.
+
+///
 
 /// details | Practical Application
 
@@ -120,6 +126,8 @@ source_file: A Man After God's Own Heart.md
 - This week: walk in absolute dependence upon God's word, knowing His promises and the power released through the word and Spirit are true; keep a song in your mouth (worship).
 - Learn the valley of confessing sin — sorrow, brokenness, humility — calling on the God who is able to wash and cleanse.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -128,6 +136,8 @@ source_file: A Man After God's Own Heart.md
 - "When no one else was around, he was meditating on his God, day and night."
 - "He's repentant. And he's broken. And that's the response that we should have when we're confronted with our sin."
 - "May God be able to say the same about all of us, that we are a people after His own heart."
+
+///
 
 /// details | Transcript Notes
 

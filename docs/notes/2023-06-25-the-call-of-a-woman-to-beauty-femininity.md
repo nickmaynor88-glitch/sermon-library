@@ -40,6 +40,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - **1 Samuel 25: Nabal and Abigail (alluded to)** — Abigail, "that beautiful woman," offered "the beauty waters of her hearts" and invited Nabal; he would not come, and "God killed him."
 - **Closing prayer allusion** — "that one who loved us and gave himself for us" echoes Christ's self-giving love (cf. Ephesians 5:25; Galatians 2:20) — no citation given.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -130,6 +132,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
   - Center conviction: "We'll never be the men and the women that you call us to be until we've spent time at the feet of Jesus, until we've come to the cross and dealt with the issue of sin in our lives, until we spend time in your book and we hunger and thirst for this righteousness that is reflected in masculinity and femininity."
   - Prayer to bear the image God wants us to bear as men and women — in Jesus' name, Amen.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -143,6 +147,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - **Anger and its expression** — A man's anger is expressed in silence and paralysis; a woman's anger is expressed in loudness.
 - **Readiness for marriage** — A heart "saturated with the love of God"; the ability to "live without the love of a husband" (from Proverbs 30's "unloved woman").
 - **Rest** — The woman's strength: to rest in and trust God, like Mary at the Lord's feet — "this is where beauty begins."
+
+///
 
 /// details | Practical Application
 
@@ -158,6 +164,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - Married women: aim to be used of God to bring calm to the stormy waters of your marriage.
 - Husbands: don't let the frustration of home and marriage control you or embitter you toward your wife (Colossians 3, as cited); live with your wives in an understanding way (1 Peter 3:7).
 - Every woman will face abuse in some form (the speaker's claim): respond by coming to the Lord — never by losing beauty or offering immodesty.
+
+///
 
 /// details | Memorable Quotes
 

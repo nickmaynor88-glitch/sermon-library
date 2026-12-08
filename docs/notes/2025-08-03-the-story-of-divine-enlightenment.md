@@ -59,6 +59,8 @@ Alluded to:
 - **Ecclesiastes 3:11** (alluded to without naming) — "God has said eternity in our hearts."
 - **Closing-prayer stories** — Moses and the burning bush, David and the lion, Elijah and the great prophets, the Son born in a manger, John the Baptist — all "pointing us to the one that is the star of it all, the Lord Jesus Christ."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -101,6 +103,8 @@ Alluded to:
   - Thankfulness for revelation: creation, our consciences, the word of God, and the Old Testament stories (Moses, David, Elijah, the prophets, the manger, John the Baptist) — all pointing to Christ, "the star of it all."
   - Petition: to respond to the light "in a magnificent way, just as Abraham believed God and it was counted to him for righteousness"; that our stories of divine enlightenment "go on and on, and may they become greater and greater, that thy son might be glorified."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -110,6 +114,8 @@ Alluded to:
 - **Objective vs. subjective** — Revelation is objective and given ("the things revealed"); enlightenment is the subjective reception of it — experiencing "divine truth… in your mind and your soul… that enables you to see spiritually."
 - **Faith and obedience** — the two responses God demands wherever there is divine revelation and divine enlightenment; where both are present there is salvation, and without them there is no salvation.
 - **Important negatives** — divine revelation is not synonymous with salvation (Pharaoh rejected it to his eternal loss); divine enlightenment is not synonymous with salvation either (Hebrews 6 and John 8 — deferred to a future message).
+
+///
 
 /// details | Practical Application
 
@@ -123,6 +129,8 @@ Alluded to:
 - Do not suppress the enlightenment you have (the Romans 1 pattern); respond to it with faith and obedience instead.
 - Guard your listening: resist the pull of devices that carry your mind and heart away even during the reading and preaching of the word.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -131,6 +139,8 @@ Alluded to:
 - "Divine enlightenment requires divine enablement."
 - "Enlightenment is an inward work of the Holy Spirit that enables us to see and comprehend revelation. It's the opening of our minds and our hearts and souls to see and understand what God has revealed."
 - "My ministry, my preaching has one goal and that is to bring about the obedience of the faith."
+
+///
 
 /// details | Transcript Notes
 

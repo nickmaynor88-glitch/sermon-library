@@ -53,6 +53,8 @@ source_file: Easter Sunday.md
 - Jesus' lament over Jerusalem — "O Jerusalem… I would have gathered you as a hen gathers her chicks, but you would not" (alludes to Matthew 23:37 / Luke 13:34).
 - The old sacrifices and justification — "those goats, those bulls… it never dealt with sin" and "no one was ever justified by the works of the law" (alludes to the Levitical sacrificial system and justification apart from the law; no verses cited).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -111,6 +113,8 @@ source_file: Easter Sunday.md
   - "It's our privilege to lay our lives down for him and acknowledge him as our King, as our Lord and as our Savior, and to worship him"
   - Closing prayer: thanksgiving for "that lowly one who for a moment of time proclaimed himself as King, fulfilling the prophets," now King, who "will soon rise"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -129,6 +133,8 @@ source_file: Easter Sunday.md
 - **"The Lord has need of them"** (Matthew 21:3) — the Lord always has his people in place for his purposes; by extension, every believer "has something the Lord needs" and should give it to him.
 - **Righteousness apart from the law** — Daniel 9:24's "everlasting righteousness" required a "highway of righteousness," because no one was ever justified by the works of the law, and the sacrifices ("those goats, those bulls") never dealt with sin.
 
+///
+
 /// details | Practical Application
 
 
@@ -138,6 +144,8 @@ source_file: Easter Sunday.md
 - Receive him now, before the coming display of his kingship: he "gave 2,000 years for us to make peace with him" — put your faith in him to be part of his kingdom.
 - Cherish separate fellowship: love being "separate" from "the junk that's out there," and enjoy gathering as a family in the name of the Lord Jesus Christ.
 - See Easter's true meaning beyond the customs (new clothes, spring flowers): "Easter means a whole lot more than the flowers… I didn't know the true meaning of Easter back then, but I do now."
+
+///
 
 /// details | Memorable Quotes
 

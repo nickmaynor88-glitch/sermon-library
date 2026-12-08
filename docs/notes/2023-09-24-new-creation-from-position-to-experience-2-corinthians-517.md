@@ -49,6 +49,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - **Joel 2:32 / Romans 10:13 (alluded to, unnamed)** — "Whosoever shall call upon the name of the Lord" — used in the invitation to call upon Jesus.
 - **Romans 12:2 (alluded to, unnamed)** — "Don't be conformed to this world, but be transformed by the renewing of your mind" — attributed to Paul's exhortation.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -110,6 +112,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
   - Verse 17 is "cataclysmic… powerful": it took the death of Christ on the cross to make it possible, and bowing at the foot of the cross to make it a reality
   - Closing prayer: that positional truths become practical truths lived day by day; prayer for all who are not yet in Christ
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - **Justification** — Being declared righteous "as a gift by his grace through the redemption that is in Christ Jesus" (Romans 3:24); courtroom imagery: snatched out from under condemnation, declared holy and innocent — "My Son takes your punishment."
 - **Sanctification (positional)** — "By one offering he has perfected for all time those who are sanctified" (Hebrews 10:14); complete before God, yet daily confession and cleansing are still needed because our experience is often unholy.
 - **New creature / new creation** — "A new entity, a new being" created when the Holy Spirit enters; "the old things passed away; behold, new things have come."
+
+///
 
 /// details | Practical Application
 
@@ -130,6 +136,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - Be transformed by the renewing of your mind; do not be conformed to this world.
 - Expect gradual growth — "Little by little, he's changing me" — letting the positional truth become a practical truth day by day.
 - Live with the ambition to be pleasing to Him: words as "a fragrance of Christ," "seasoned with grace"; "make me a blessing."
+
+///
 
 /// details | Memorable Quotes
 

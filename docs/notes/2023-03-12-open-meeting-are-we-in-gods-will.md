@@ -45,6 +45,8 @@ Source notes:
 
 Note: the quoted wording ("bondservant," "attaining of all steadfastness and patience," "qualified us to share in the inheritance") matches an NASB-style translation.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -119,6 +121,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
   - "Giving thanks, being joyful… There is nothing that should give us… that we should give thanks more and be more joyful about than knowing that we are accomplishing God's will in our lives."
   - The transcript ends mid-thought and garbled (lines 403–409, apparently garbling the "inheritance of the saints in light" phrase); the closing is incomplete.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -128,6 +132,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - **Increasing** — Growth; the speaker's chosen focus word from the passage (Colossians 1:6, 10).
 - **Types of Paul's letters** (speaker's framing) — general (Ephesians, Philippians), personal (Timothy, Titus, Philemon), specific (Colossians, written for a particular reason).
 - **Stamp of approval** — Whom we endorse and surround ourselves with shapes us: "the more we spend time with them, the more we become like them."
+
+///
 
 /// details | Practical Application
 
@@ -141,6 +147,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - Examine your influences: if an environment leaves you spiritually stagnant, remove yourself (as the speaker did at 21); surround yourself with believers so you can be a better light to your family.
 - Give thanks and be joyful — above all, for knowing you are accomplishing God's will.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -149,6 +157,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - "The more we spend time with them, the more we become like them."
 - "I want to enter into a relationship with this person, not so I can get something from them, but so I could be a light to them."
 - "There is nothing that should give us, that we should give thanks more and be more joyful about than knowing that we are accomplishing God's will in our lives."
+
+///
 
 /// details | Transcript Notes (Completeness & Fidelity)
 

@@ -40,6 +40,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - **Psalm 139:2** (alluded to) — Closing prayer: "You know our thoughts from afar" echoes Psalm 139; no reference stated.
 - **Galatians 2:20 / Ephesians 5:25** (alluded to) — Closing prayer: "who loved us and gave himself for us"; no reference stated.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -134,6 +136,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
     - Do not grieve the Spirit; avail ourselves of "the tremendous power that is at work" in our hearts to put off the old man and put on the new
     - Praying in the name of the Lord Jesus Christ, "who loved us and gave himself for us"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -149,6 +153,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - **Root of bitterness** — An unhealed offense that manifests as frustration, indifference, and impatience; it must be dealt with at the altar and put away with all malice.
 - **Life verse** — A Scripture that governs a believer's life; the speaker hopes each believer holds several (2–5) that constantly speak into their life.
 - **Forgiveness structured through the Lord's Supper** — God's design: weekly breaking of bread and drinking of the cup as a divinely orchestrated reminder of Christ's substitutionary suffering and forgiveness, governing how believers forgive one another.
+
+///
 
 /// details | Practical Application
 
@@ -170,6 +176,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - When hurt, remember the weekly, structured reminder of the cross (the Lord's Supper) and forgive accordingly.
 - Cultivate life verses — two to three (or more) Scriptures that govern your life and constantly speak into it.
 - When you "can't," remember "I can do all things through Christ who strengthens me," and avail yourself of the Spirit's power to put off the old man and put on the new.
+
+///
 
 /// details | Memorable Quotes
 

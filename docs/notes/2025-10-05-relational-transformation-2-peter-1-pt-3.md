@@ -43,6 +43,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - **James (exhortation, reference not given)** — "James' exhortation" about being slow to speak; the transcript garbles it as "don't be so slow to speak" (the wording most closely matches James 1:19, though the transcript does not state it).
 - **The Lord's Supper (allusion, no citation)** — "break the loaf and drink the cup," "this cup" — the weekly means by which believers are to be overcome with the love of God again.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -133,6 +135,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
   - Closing: renew the commitment "to being transformed in every single one of our relationships"; this book changes my relationship with God and with others.
   - Closing prayer: thankfulness for the love poured out so that we might become children of God; a plea that this love be applied to our hearts "in such a way that it's played out in every relationship that we have."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -143,6 +147,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - **Short-sightedness / amnesia** — the speaker's description (2 Peter 1:9) of the one who lacks these qualities: blind to spiritual realities, "eyes on earthly things instead of heavenly things," forgetting the purification of past sins (he uses the word "anamnesia" [amnesia]).
 - **Sacrificial love** — "my type of love… a sacrificial love… a love that bleeds" — the love believers are to pass on to others (the love test).
 - **"A broken spirit"** — the transcript is garbled here ("the word there is a broken spirit. It's just a bad spirit."); the intended reference cannot be confirmed from the transcript and is not asserted.
+
+///
 
 /// details | Practical Application
 
@@ -159,6 +165,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - Pass on the love poured into you (Romans 5:5): "Just give them what I have given you."
 - Renew your commitment "to being transformed in every single one of our relationships."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -167,6 +175,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - "The greatest testimony is relational transformation — what God is doing in my own heart."
 - "You cannot love without believing, and you can't believe without loving, and you can't separate these two things."
 - "Unbelievers are self-centered, believers are cross-centered."
+
+///
 
 /// details | Transcript Notes
 

@@ -44,6 +44,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - **Hebrews 13:4 (alluded to)** — "Fornication and adulterers God will judge" (speaker: "I know the scripture").
 - **Acts 9 (alluded to)** — The Apostle Paul on the Damascus Road, "where the scales dropped from my eyes," used as an image of the speaker's own conversion moment.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -110,6 +112,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
   - Burdens for children, grandchildren, neighbors, coworkers; pleas to be sober-minded and ambassadors for Christ in a dark and sinful world.
   - Hymn lines offered as prayer: "Thank you, Jesus, for saving my soul; thank you, Jesus, for making me whole; thank you, Lord, for giving to me Thy great salvation so rich, so free."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - **Marks of justification** — Observable evidence in a believer's life that they are justified (a promised future sermon); absence of such marks is a serious warning sign, e.g. fruit vs. "by their fruits you shall know them."
 - **Terror of God** — A right fear of facing a holy God; the speaker treats its total disappearance from the soul as a dire spiritual state.
 - **"Love quotient"** — (personal illustration, not doctrine) A self-test imagining 1 Corinthians 13:4-8 as an exam with a passing score of 70.
+
+///
 
 /// details | Practical Application
 
@@ -132,6 +138,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - Keep a prayer list of unsaved people and weep for their eternal destiny — starting with your own household (the speaker's three grandsons).
 - If you are unsaved and still feel the terror of God: flee the wrath to come today — do not wait.
 - Grow in appreciation of what Christ suffered for you and the treasures you have in Christ; study Romans 5:12 through 8 systematically ("slug through" the hard chapters).
+
+///
 
 /// details | Memorable Quotes
 

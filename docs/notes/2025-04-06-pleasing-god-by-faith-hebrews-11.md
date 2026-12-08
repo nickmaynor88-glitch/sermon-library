@@ -57,6 +57,8 @@ source_file: Pleasing God by Faith (Hebrews 11).md
 - **Ephesians 6:1–3 / Colossians 3:20 (implied)** — "Children, obey your parents… it pleases the Lord," quoted without citation.
 - **The future supper (uncited)** — Closing image of "a table spread so huge, so wide" that we haven't seen Him yet but will.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -108,6 +110,8 @@ source_file: Pleasing God by Faith (Hebrews 11).md
   - Encouragement: "He has made us. He's provided us the faith to do it" (Ephesians 2) — "you don't have to climb mountains unless he tells you to climb a mountain… dig a ditch unless he tells you to."
   - The Lord's Table every Sunday: sat around "because we believe there is a conviction in our souls… that we know there's going to be a table spread so huge, so wide" — "we still haven't seen him. But we're going to."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ source_file: Pleasing God by Faith (Hebrews 11).md
 - **Reward** — God "rewards those who seek him"; Moses looked to the reward rather than Egypt's treasures. Note: the speaker says this does not preclude believers having houses or money.
 - **Living by faith vs. by sight** — The distinguishing mark between a child of God and the world: "God wants you and I living by what we believe… and not what we see."
 
+///
+
 /// details | Practical Application
 
 
@@ -129,6 +135,8 @@ source_file: Pleasing God by Faith (Hebrews 11).md
 - Don't be discouraged: God has made you and provided the faith; don't undertake mountains or ditches He hasn't assigned you.
 - Treat the Lord's Table as weekly confirmation of the coming great supper — hope in the One "we still haven't seen… but we're going to [see him]."
 - Record steps of faith for the next generation — the speaker writes down clear times of faith "for my children and my grandchildren."
+
+///
 
 /// details | Memorable Quotes
 

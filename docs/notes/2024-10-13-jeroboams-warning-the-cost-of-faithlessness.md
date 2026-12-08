@@ -52,6 +52,8 @@ Alluded to without a citation given (flagged so the omission is visible):
 - **Matthew 6:33–34** — Quoted without citation: "Seek first his kingdom and his righteousness and all of these things will be added unto you… so do not worry about tomorrow, for tomorrow will care for itself, each day has enough trouble of its own."
 - **Joseph's dreams** — Joseph as "the foil of Jeroboam": he never received a prophet's token, his two dreams "seemed to tell him the opposite of what was happening" (slave and prisoner in Egypt), yet he remained faithful (no citation given).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -116,6 +118,8 @@ Alluded to without a citation given (flagged so the omission is visible):
   - "Believe God, do not call him a liar. It has disastrous results"
   - "Believe God and obey him, and all of those blessings — all the blessings that Jeroboam lost, those blessings of obedience to God — are available to all of us if we believe and are faithful"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -126,6 +130,8 @@ Alluded to without a citation given (flagged so the omission is visible):
 - **The two promises** — Promise 1 (give): unconditional — ten tribes, fulfilled in a mostly bloodless coup. Promise 2 (establish): conditional on obedience like David — "I will be with you and build you an enduring house"; never fulfilled because Jeroboam chose not to obey.
 - **Calling God a liar** — The heart-posture behind both sins: disbelieving His word ("God, you're a liar" / "I cannot believe you on your second promise").
 - **Forgetfulness is no defense** — If Jeroboam is excused for forgetting, "then we have no defense"; the story warns us never to forget God's word and promises (Joshua 1:8 as the remedy).
+
+///
 
 /// details | Practical Application
 
@@ -138,6 +144,8 @@ Alluded to without a citation given (flagged so the omission is visible):
 - Do not fear being alone or seen as weird: "where two or three are gathered in my name, there am I with you"; the narrow road has room for two or three, and Jesus said "there I am with you, you're not alone."
 - If you are not a Christian: come to Him now — "there is no way for you to be rejected by God if you come to him now"; believe the trustworthy statement that Christ Jesus came into the world to save sinners, of whom Paul (and the speaker) is the foremost.
 - Believe God at His word and obey Him — the blessings Jeroboam lost through obedience are available to all who believe and are faithful.
+
+///
 
 /// details | Memorable Quotes
 

@@ -63,6 +63,8 @@ Notes on the transcript:
 
 Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) and "When I Survey the Wondrous Cross" (lyrics garbled in transcript). John Wesley and the early Methodists are mentioned regarding the erroneous idea of sinless perfection.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -145,6 +147,8 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
   - Means: apply the Word, spend more time in the Word, lay lives on the altar, yield to the Spirit.
   - Closing prayer: for humble eyes to see sin to confess and forsake, putting off the old man, and for greater obedience to the Word of God.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -161,6 +165,8 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
 - **Degrees of fruitfulness** — believers marked by 30, 60, 100 (alluding to the fruit-bearing parable); the marks vary in degree but must be present.
 - **Sinless perfection (rejected)** — attributed to John Wesley and the early Methodists as erroneous teaching: the idea one could reach a point of being sinless (though not sinning).
 
+///
+
 /// details | Practical Application
 
 
@@ -173,6 +179,8 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
 - Renounce the "God at my beck and call" relationship: submit to God on the throne — "Thy will be done. I'm finished with my will."
 - Ask for growth: refuse to be a "thirty believer"; bear more fruit; let the marks grow deeper — by spending more time in the Word, laying lives on the altar, and yielding to the Spirit.
 - Remember the stakes of disobedience: love for Christ is proved by obedience; walking disobediently means we are not in love with Jesus Christ.
+
+///
 
 /// details | Memorable Quotes
 

@@ -39,6 +39,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - **Romans 8:38–39 (alluded to, not named)** — "I will never, never be separated from the love of God, which is in Christ Jesus my Lord."
 - **Hymn (not Scripture): "I'd Rather Have Jesus"** — Sung in the congregation's memory and central to the King George VI story.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -103,6 +105,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
   - Invitation: "the Lord comes to give you joy… you've got to trust in Jesus, because he's the joy giver."
   - Closing prayer: joy as remembrance of the cross, present communion, and anticipation of the Lord's coming.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -114,6 +118,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - **The Joy-Giver** — Jesus, who "wants to fill your life with joy" and give happiness forever; apart from him, joy ends in sorrow forever.
 - **God as an emotional God** — The speaker's teaching that God genuinely has feelings: love, compassion, jealousy, sorrow, anger, and joy (Ephesians 4:30 cited for the Spirit's sorrow).
 
+///
+
 /// details | Practical Application
 
 
@@ -124,6 +130,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - Guard and direct your tongue: praise God every day, not just Sundays; positive speech schools the heart toward joy, negative speech drags it down.
 - Don't postpone joy until heaven: "You will fill me with joy in your presence" is present tense — joy is available today.
 - Examine whether you have only natural joy or also supernatural joy through knowing Jesus; trust in Jesus as the Joy-Giver.
+
+///
 
 /// details | Memorable Quotes
 

@@ -54,6 +54,8 @@ source_file: The Marks of Justification.md
 - **2 Samuel 12:23** (alluded to) — David's words when God took his son: "I will go to him" — claimed as a reality for the speaker and his late brother.
 - **Matthew 7:22–23** (alluded to) — "In that day… Lord, Lord… I don't know you" — stopped at the door; the closing warning about family members.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -159,6 +161,8 @@ source_file: The Marks of Justification.md
   - Final question: "Do I bear the marks of justification?"
   - Closing prayer: thankfulness for the Word and the Spirit who convicts; "search us… and let us turn to Christ"; that the marks of Christ be reproduced in us, "maybe ever so slowly, but there they are"; committing the extended families — brothers, sisters, wives, children — "how it pains us to think of a circle being broken."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -172,6 +176,8 @@ source_file: The Marks of Justification.md
 - **A faith that does not save** — Mere belief or infatuation with Christ's teaching without love for the Lord Himself and without transformative power (John 8:30–44); "they were not saved."
 - **True disciple** — "A true disciple is a slave of Jesus Christ. Nothing less."
 - **Transformation** — The word of God, quick and powerful, doing transformative work through the Holy Spirit; being transformed by submission to the word and Spirit rather than conformed (Rom. 12:2).
+
+///
 
 /// details | Practical Application
 
@@ -188,6 +194,8 @@ source_file: The Marks of Justification.md
 - Study the closing chapters of Romans, Ephesians, and Colossians (the speaker's stated plan for the messages to come).
 - Read William MacDonald's *True Discipleship* (the speaker has distributed copies).
 - Carry the burden for family: examine yourself so that the family circle is not "unbroken"; pray for extended families — brothers, sisters, wives, children.
+
+///
 
 /// details | Memorable Quotes
 

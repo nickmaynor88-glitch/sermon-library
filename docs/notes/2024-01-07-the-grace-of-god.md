@@ -36,6 +36,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - **The Law of Moses (Exodus through Deuteronomy)** — Alluded to as "the law" by which Israel, and all who joined Israel, were to live from the Exodus onward.
 - **The Lord's Supper ("the emblems," "the bread and the wine")** — Alluded to in the closing reflection; no institution passage cited.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -105,6 +107,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
   - It ought also to invoke "a sense of our unworthiness" and the need to forsake the world and live self-controlled, upright, and godly lives, looking for Him to appear and to purify a people zealous for good works.
 - Close: "So I hope that's helpful. Start thinking about the subject of grace."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -117,6 +121,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - **Self-controlled** — taking control of the impulses of the flesh.
 - **Spirit of Grace** — the speaker's designation for the Holy Spirit: the Helper promised in John 14 who teaches all things and empowers sanctification.
 
+///
+
 /// details | Practical Application
 
 
@@ -127,6 +133,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - Keep the blessed hope in view: the goal is to become like Christ; serve Him well so that when He calls you up it is "not with shame, but with joy."
 - Reflect on grace at the Lord's Supper: let the emblems invoke thanksgiving and wonder — and also a sense of unworthiness and a commitment to forsake the world and live godly while looking for His appearing.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -135,6 +143,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - "We have to learn to call our failures sin."
 - "Our lives should be in contrast to this world. Not an imitation of this world."
 - "He's coming to call his own. We want to be like him. That should be the goal."
+
+///
 
 /// details | Transcript Notes & Gaps
 

@@ -51,6 +51,8 @@ Transcript completeness and quality notes:
 - **"King of kings and lords of lords"** — allusive title for Christ in the judgment-seat imagery; no citation given.
 - **The unforgiveness warning — "he who does not forgive… my Father in heaven will not forgive him"** — paraphrase of "that very daunting passage that kevin shared" (cf. Matthew 6:14-15 / Mark 11:25; no citation given in this transcript).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -94,6 +96,8 @@ Transcript completeness and quality notes:
   - Request: growth in love and "discernment in what sins to cover and what sins to expose"
   - Prayer: "that this week… we will be better forgivers and lovers" — in Jesus' name, amen
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -102,6 +106,8 @@ Transcript completeness and quality notes:
 - **The business of forgiveness** (phrase the speaker attributes to "Jim rennie," as transcribed) — forgiveness is not always warm feelings or tears; it is often "a humbling of ourselves, acknowledging truth that I have sinned against a person" and asking that person for forgiveness.
 - **Confession** — the remedy for sin is a person, not a process: "the doctor is Jesus"; "He is faithful and just to forgive my sins and to cleanse me from unrighteousness" (1 John 1:9, quoted without citation).
 - **Wrestling with sin** — the speaker's image of Jacob wrestling with the Lord: taking every thought captive to the obedience of Christ; "it's a real battle, you never arrive."
+
+///
 
 /// details | Practical Application
 
@@ -113,6 +119,8 @@ Transcript completeness and quality notes:
 - When someone sins out of character, love covers rather than exposing or attacking — then ask the Lord whether a conversation is needed ("I got to set them down; this is out of the ordinary").
 - Ask God for discernment: "what sins to cover and what sins to expose."
 - The stated aim for the week (the speaker's own as well as the congregation's): "that we will be better forgivers and lovers."
+
+///
 
 /// details | Memorable Quotes
 

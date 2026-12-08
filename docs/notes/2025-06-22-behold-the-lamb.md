@@ -51,6 +51,8 @@ Quoted or alluded to:
 - **Seven "I am" sayings in John** — John 6:48 (bread of life); John 8:12 (light of the world); John 10 (the door — preacher cited verse 9; the good shepherd); John 11 (the resurrection and the life); John 14:6 (the way, the truth, and the life); John 15 (the true vine, the Father the vinedresser). Some verse numbers given loosely by the preacher.
 - **Quoted without a reference given**: "God made him who knew no sin to be sin for us" (wording corresponds to 2 Corinthians 5:21); "all creation is groaning, we read"; Peter's description of this world destroyed "with intense heat" and a new heaven and new earth (2 Peter 3, reference not stated); "Hebrews reminds us to fix our eyes on him"; Peter, James, and John's glimpse of Christ glorified (the transfiguration, reference not stated); the opening of John 1 (the Word) — "we read it this morning."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -109,6 +111,8 @@ Quoted or alluded to:
   - Reference to the breaking of bread (communion) earlier that morning.
   - Closing prayer: the Lamb as "our Lord, our Savior … our coming King"; "all will bow down before him and confess his name to the glory of God the Father"; giving thanks to enjoy this "the rest of the day … the rest of this week … and … for all eternity."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -123,6 +127,8 @@ Quoted or alluded to:
 - **Continual offering / presence** — God meets with and dwells among his people ("I will dwell among the sons of Israel") only through the lamb offered morning and evening (Exodus 29).
 - **The eternal state** — The Lamb on the throne; the river of water of life from "the throne of God and of the Lamb"; seeing his face; his name on our foreheads; no more curse.
 
+///
+
 /// details | Practical Application
 
 
@@ -134,6 +140,8 @@ Quoted or alluded to:
 - Fix your eyes on him (Hebrews, alluded): behold the Lamb — submissive, gentle, caring.
 - Magnify the name of the Lord Jesus Christ: "let us do it the rest of the day and the rest of this week and enjoy doing it for all eternity."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -142,6 +150,8 @@ Quoted or alluded to:
 - "What a wonderful thing it is when there's a lamb for each household. The whole household comes under the lamb."
 - "He had to take our sin upon himself. And then he took them away. That takes away the sin of the world."
 - "Do I know the Lamb? Does the Lamb know me? And do I know beyond any shadow of a doubt that the Lamb has taken away my sin?"
+
+///
 
 /// details | Transcript Quality Notes
 

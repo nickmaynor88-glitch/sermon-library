@@ -38,6 +38,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - **Nathan's assurance to David** (alluded to in the closing prayer, reference not stated) — "the prophet was able to tell him, God has forgiven you your sin."
 - **The throne of grace / Christ at the Father's right hand** (alluded to in the closing prayer, references not stated) — forgiveness at the throne of grace; the one seated at God's right hand "who loved us… shed his precious blood" by which we can be cleansed.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -120,6 +122,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
   - The message's scope: what the Lord did for John Newton, what he has done for millions and millions of others, what he can do for us — "he can wash us and cleanse us from our sins"
   - Closing prayer: thanksgiving that there is forgiveness at the throne of grace, and that one sits at the Father's right hand who loved us and shed his precious blood, by which we can be cleansed; thanks that God brought David to his senses and opened his eyes to see his sin, and the prophet was able to tell him "God has forgiven you your sin"; "the Spirit of God is able to say that same thing to us when we confess our sin, that we can know that our sin will [be forgiven]"; a call to renew devotion to the Lord, to go out having confessed our sin and bring more to his name by bearing the testimony of the Lord Jesus Christ; committing ourselves to his loving grace
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -134,6 +138,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - **Looking backward / looking forward** — The structure of Psalm 51 and of "Amazing Grace": backward toward sin with the certainty of pardon ("I once was lost, but now am found"), forward toward the clean heart, right sacrifice, and the glory to come ("ten thousand years… no less days to sing God's praise").
 - **The Spirit's assurance** — From the closing prayer: "The Spirit of God is able to say that same thing to us when we confess our sin, that we can know that our sin will [be forgiven]" — as Nathan was able to tell David, "God has forgiven you your sin."
 
+///
+
 /// details | Practical Application
 
 
@@ -146,6 +152,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - Be a good example rather than a bad one: "how can we change who we are so that we could be a good example… and even though the bones may be broken, we can still rejoice just as David did."
 - Use your testimony: like David and Newton, teach transgressors God's ways so that sinners be converted; "I am not ashamed of the gospel… I am a product of his grace, I cannot be quiet about it."
 - Sing it: be thankful for the amazing grace of God — "thank all of us can sing amazing grace, and there was a reality to that amazing grace."
+
+///
 
 /// details | Memorable Quotes
 

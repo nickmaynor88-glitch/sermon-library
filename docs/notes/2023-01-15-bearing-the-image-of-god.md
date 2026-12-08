@@ -59,6 +59,8 @@ source_file: Bearing the Image of God.md
   - "Husbands are to love our wives even as our own flesh" — wording of Ephesians 5:28.
   - "Your sins and iniquities I will remember no more" — wording of Jeremiah 31:34 / Hebrews 10:17.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -133,6 +135,8 @@ source_file: Bearing the Image of God.md
   - But in Christ Jesus "all that was lost, and even more, had been regained."
   - Petition: let these origins teach us and grow us; help us be men and women reflecting His glory.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -150,6 +154,8 @@ source_file: Bearing the Image of God.md
 - **The great drama of redemption** — Known and planned before the foundation of the world; the fall opened the door for it; in Christ all that was lost is regained, and even more.
 - **Standing in Christ** — The believer's standing does not depend on keeping an executive order; it is "in Christ," securing ultimate entry into a garden that will never be thrown out of.
 
+///
+
 /// details | Practical Application
 
 
@@ -162,6 +168,8 @@ source_file: Bearing the Image of God.md
 - Hope in perfected spiritual nakedness: nothing to hide, sins and iniquities remembered no more — pray and long for it.
 - Learn from these origins: let the stories of Genesis teach, grow, and bless you, and ask God to help you be a man or woman reflecting His glory (from the closing prayer).
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -170,6 +178,8 @@ source_file: Bearing the Image of God.md
 - "God is the living God, and he delights in what is living. He delights in man, and he delights in what multiplies. Nothing is stagnant with him."
 - "A man is created in the likeness and the image of God, by the hand of God, to know God, to enjoy God, to serve God, to reflect God."
 - "We are guardians, we are keepers, we bear the image and the likeness of God."
+
+///
 
 /// details | Transcript Notes
 

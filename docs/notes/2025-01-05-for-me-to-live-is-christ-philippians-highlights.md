@@ -63,6 +63,8 @@ Other quoted material (not Scripture):
 - "Two Broken Hearts" — the speaker says Roger Miller wrote it and Brooks & Dunn made it famous: "Two broken hearts… Two people each having so much pride inside that neither one forgives… Angry words spoken in haste, such a waste of two lives."
 - An unnamed lyric the speaker calls "the clincher": "It's my belief that pride is the chief cause in the decline… the number of husbands and wives."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -142,6 +144,8 @@ Other quoted material (not Scripture):
   - "Let us not be hearers only of the precious word of Christ. But let us be doers as well" (alluded: James 1:22).
   - Invitation: "If there is anyone here that is not in Christ… may their heart yearn and may their voice cry out, 'Oh Lord, be merciful to me, a sinner'" (alluded: Luke 18:13).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -153,6 +157,8 @@ Other quoted material (not Scripture):
 - **Pride** — "the chief cause" of broken relationships (husbands and wives, families, fathers and sons, brothers and sisters); God "is opposed to the proud," but gives grace to the humble (James 4:6).
 - **The four joys** — living for Christ (1:21), loving like Christ (2:2), losing for Christ (3:7), leaning on Christ (4:13); joy is lost when we lean on self.
 - **Joy** — the signature of the book ("18 times thoughts of joy and rejoicing," as stated); "when a believer loses their joy, it's a catastrophe."
+
+///
 
 /// details | Practical Application
 
@@ -169,6 +175,8 @@ Other quoted material (not Scripture):
 - Re-measure what you live for: houses, trucks, and bank accounts will burn or pass away; "only what's done for Christ will last."
 - Do the word, not just hear it: the closing plea is to be "doers as well" (James 1:22).
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -177,6 +185,8 @@ Other quoted material (not Scripture):
 - "There's nothing left of my life, but whatever is left, it belongs to you."
 - "Me in Christ is Christ. When he's on the throne… it's not me, it's him."
 - "Only one life will soon be passed, only what's done for Christ will last."
+
+///
 
 /// details | Transcript & Source Notes
 

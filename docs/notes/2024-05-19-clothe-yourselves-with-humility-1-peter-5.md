@@ -40,6 +40,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - **Sparrow teaching (alluded, not cited)** — Opened by referencing a previous message: "two sparrows sold for a cent, and God knows when they fall… you're more valuable than a sparrow" (the speaker gives no citation; cf. Matthew 10:29–30; Luke 12:6–7).
 - **Hannah (alluded, not cited)** — In the praying duke illustration: "just like Hannah… his lips were moving, but he wasn't saying anything" (cf. 1 Samuel 1; no citation given).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -98,6 +100,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
   - The speaker's closing irony: Peter — the man who once argued he was the greatest (Matthew 16:23) — was taught by Jesus, and now teaches us.
   - The charge: not to be the greatest, but to make it your ambition to elevate those around you and take the lower place, clothing yourselves with humility toward all whom you see. "Let's learn this lesson from Peter."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -112,6 +116,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - **The unfading crown of glory** — The reward promised to under-shepherds who tend the flock faithfully when the chief Shepherd appears.
 - **Active listening** — A term the speaker learned (he calls it "a buzzword"): asking substantive questions that elicit people to think, share, and be heard.
 
+///
+
 /// details | Practical Application
 
 
@@ -124,6 +130,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - Watch whose interests you are setting your mind on: man's interests align you with the prowling lion; God's interests mean placing others first.
 - Resist the devil, firm in faith, knowing the same sufferings are being accomplished by brethren in the world — and trust the God of all grace to perfect, confirm, strengthen, and establish you.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -134,6 +142,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - "Humility is how God uses us. And it's how we survive."
 - "The one who prays little, trusts little in God. If you pray often, your humility will increase."
 - "Not to be the greatest, but to make it your ambition to elevate those around you, and take the lower place by clothing yourselves with humility toward all those that you see around you."
+
+///
 
 /// details | Books & Other References Mentioned
 

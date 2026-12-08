@@ -71,6 +71,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - **Words of institution (alluded to, at the table)** — "This is my body that is broken for you" (cf. Luke 22:19; 1 Corinthians 11:24).
 - **Broad road (alluded to, in the closing prayer)** — "A world chock-a-block full still of sinners on the broad road of destruction" (cf. Matthew 7:13).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -141,6 +143,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
   - Eyes opened to the "wonderful apparel" laid out for us — all the fruits of the Spirit, to be dressed in, to walk in, to live in.
   - For the glory of the Son and testimony in a world "chock-a-block full still of sinners on the broad road of destruction" — that they might see these things in us and glorify God in heaven. (Transcript's final words are garbled: "to God to may start with.")
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -159,6 +163,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - **Unfolding beauty / the hidden person of the heart** — 1 Peter 3:3-4 (NIV); the wife's adornment is not external beauty but the imperishable inner quality that unfolds as a result of obedience to the word of God.
 - **Strength and beauty** — the two words the speaker "hung" on masculinity and femininity respectively.
 
+///
+
 /// details | Practical Application
 
 
@@ -175,6 +181,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - Books and self-help help only insofar as they illuminate the powerful work of the word of God through the Spirit of God in your life.
 - Take the loaf and the cup seriously week after week — let them tenderize your hearts.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -188,6 +196,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - "It's kindness when it all falls apart."
 - "He lavishes all of these graces. He lavishes them upon us."
 - "If this loaf and this cup does not tenderize our hearts week after week, there is no hope for us."
+
+///
 
 /// details | Transcript Notes
 

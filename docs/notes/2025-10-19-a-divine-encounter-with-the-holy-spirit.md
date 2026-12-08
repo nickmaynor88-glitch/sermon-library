@@ -85,6 +85,8 @@ source_file: A Divine Encounter with the Holy Spirit.md
 - **Bezalel and Oholiab filled with the Spirit** — the speaker does not cite the passage (the account is in Exodus 31:3; 35:30-31) — the first people told to be filled with the Spirit.
 - **"One who intercedes for us"** — Romans 8:26-27 / Hebrews 7:25 — in the opening invocation.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -187,6 +189,8 @@ source_file: A Divine Encounter with the Holy Spirit.md
 - Closing prayer: to be "spiritual men, spiritual women, spiritual children" who reflect the fact that we have encountered the Lord Jesus Christ through the Spirit of the living God; to be "changed and transformed"; to glorify the Savior; "we ourselves will be richly blessed."
 - Closed "in the name of Lord Jesus Christ."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -206,6 +210,8 @@ source_file: A Divine Encounter with the Holy Spirit.md
 - **Walking like mere men vs. walking as spiritual (1 Corinthians 3:3)** — the fleshly believer is indistinguishable from the unsaved; the indwelt believer should walk beyond natural ability ("super men / super women") by the indwelling power.
 - **Born again / the new birth** — a mystery, like the wind (John 3); the Spirit's renewing brings regeneration.
 
+///
+
 /// details | Practical Application
 
 
@@ -224,6 +230,8 @@ source_file: A Divine Encounter with the Holy Spirit.md
 - Let your life give testimony — so that people ask "are you a believer?" because of something Christ-like you said, did, or how you reacted.
 - Ask the searching question: "How am I walking? Like a spiritual person, or like a mere man?" — including in your marriage and family.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -232,6 +240,8 @@ source_file: A Divine Encounter with the Holy Spirit.md
 - "There's not a single verse in the Word of God to support any second experience with God."
 - "Greater is he who is in you than he who is in the world."
 - "I don't know why we call him third person of the Trinity, the Holy Spirit."
+
+///
 
 /// details | Source & Fidelity Notes
 

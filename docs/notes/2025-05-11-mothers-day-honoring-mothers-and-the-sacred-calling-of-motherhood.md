@@ -42,6 +42,8 @@ Context notes:
 - **Quoted but not named** — "Children, obey your mothers and your fathers… the first commandment with promise that it may be well with you and that you will live long on the earth" (words of the fifth commandment; cf. Ephesians 6:1-3).
 - **Alluded to, not named** — The wedding at Cana ("They've run out of wine, son"), where Jesus took his mother's request as an occasion to turn water into wine (cf. John 2).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -91,6 +93,8 @@ Context notes:
   - Charge: think of your mothers every single day, not only one day a year; be "like Hannah," "like Mary," like "great mothers of old who have brought up great children for God"
   - Closing prayer: thanks for the day and for mothers; that mothers would think of each child's destiny every day and moment of the year; that children would do all they can to make the day special
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -104,6 +108,8 @@ Context notes:
 - **"A society of orphans"** — The speaker's phrase for a world where many children are forsaken by father and mother, yet "the Lord will take me up" — there is one who will never forsake.
 - **Provision** — Concrete arrangements made for the care of aging parents, following Jesus' example at the cross (entrusting his mother to the beloved disciple).
 
+///
+
 /// details | Practical Application
 
 
@@ -116,6 +122,8 @@ Context notes:
 - Everyone: do not limit honor to Mother's Day — think about your mothers every single day of the year; mothers, think about your children's destiny every day and moment of the year.
 - Those whose mothers have died: the speaker's "too late" is a personal illustration meant to press present honor — not a doctrinal statement.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -124,6 +132,8 @@ Context notes:
 - "He's got time for mama. That's the bottom line."
 - "Jesus saw his mother, and he thought about her."
 - "I wish I thought more about what my mother did for me and the great debt that I owed her before she was gone. Too late for me." (personal illustration; lightly reassembled from the transcript's fragmented lines)
+
+///
 
 /// details | Transcript Notes (fidelity flags)
 

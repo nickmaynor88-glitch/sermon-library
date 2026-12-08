@@ -47,6 +47,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - **Ephesians 5:25 (alluded to, not named)** — "Husbands love your wives just like Christ loved the church."
 - **Romans 7 (alluded to, not named)** — The "law of sin" flowing "through our veins" in contrast to Christ's perfected body.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -150,6 +152,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
   - "I've got to be about my father's business" (the 12-year-old Christ, Luke 2:49, alluded to) — "Let us be about our Father's business."
   - The transcript ends mid-song ("We're going to have to be about…") — the closing is fragmentary and incomplete.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -162,6 +166,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - **Prepared / perfected body** — From Hebrews: Christ came with a body prepared (perfected) by God, unlike our bodies of sin with "a law of sin" flowing through us — enabling Him to be a sacrifice for sins and do the will of God.
 - **Joy vs. pleasures/happiness** — The speaker's personal distinction: "I'd known some pleasures and happiness in my life. But I'd never experienced joy" until the good news of salvation came to him.
 
+///
+
 /// details | Practical Application
 
 
@@ -173,6 +179,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - This week: "Go out and show people the life, the light, that was in Him, that is now in us" — for those indwelt by the Holy Spirit.
 - Be about the Father's business every day, as the 12-year-old Christ said, "I've got to be about my father's business."
 - Model character on Christ: be a man like the Lord (strong yet gentle, never sinning); be a husband like Christ loved the church; be a woman adorned with His beauty.
+
+///
 
 /// details | Memorable Quotes
 

@@ -43,6 +43,8 @@ source_file: Beholding the Glory of the Lord.md
 - **"Let this mind be in you that was in Christ Jesus"** and **"Set your mind on things above, not things below"** — Alluded to without citations (Philippians 2:5; Colossians 3:2 language).
 - **Calvary** — The Lamb "led to Calvary without a word, without a murmur," giving Himself in our place (Isaiah 53 / 1 Peter 2 language, alluded to in the prayer without citation).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -92,6 +94,8 @@ source_file: Beholding the Glory of the Lord.md
   - Charge to the congregation: husbands and wives — to be like the Lord Jesus Christ, with beautiful hearts; children — to be obedient as He was. "Let us all with unveiled face look upon the glory of the Lord and be transformed from glory to glory."
   - Closing prayer: thanks for the Son — the Lamb led to Calvary without a word, without a murmur, giving Himself in our place; His plea for us to put our lives on the altar; that the work He began at Calvary be completed in us as we become more and more like Himself.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -104,6 +108,8 @@ source_file: Beholding the Glory of the Lord.md
 - **Conformed vs. transformed** — The unsaved are shaped by "the god of this world" and its ideologies (Ephesians, chapter not cited); believers are told to stop being conformed and instead be transformed by beholding Christ.
 - **Judicial vs. practical salvation** — "What He has done for us, that salvation, that's judicial… He washes us and cleanses us completely on the inside"; the practical outworking is kindness, tender-heartedness, and forgiveness (Ephesians 4:32).
 - **The attributes of Christ** — Beautiful, loving, kind, long-suffering, merciful; referenced via the Grace Gems resource on "beautiful attributes of the Lord Jesus Christ" (speaker's author attribution unclear in the transcript).
+
+///
 
 /// details | Practical Application
 
@@ -119,6 +125,8 @@ source_file: Beholding the Glory of the Lord.md
 - If you professed faith as a child but have seen no fruit, consider a real encounter with the Lord and talk with the pastor about believers baptism (service likely in about two weeks).
 - Keep your eyes on the Lamb; don't lose sight of Him. Behold Him day by day and you will become like Him.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -127,6 +135,8 @@ source_file: Beholding the Glory of the Lord.md
 - "All good preaching will point you beyond the speaker to the Lord in all of His glory."
 - "The mundane competes with the glory of the Lord."
 - "He had become what he beheld."
+
+///
 
 /// details | Notes on the Transcript
 

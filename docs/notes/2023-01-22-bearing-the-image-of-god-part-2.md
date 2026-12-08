@@ -72,6 +72,8 @@ source_file: Bearing the Image of God — Part 2.md
 - **Genesis 3:19** — Alluded to: "Adam, you'll die."
 - **2 Corinthians 4:4** — Alluded to: the devil as "the God of this world."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -189,6 +191,8 @@ source_file: Bearing the Image of God — Part 2.md
 - Thanksgiving that God is restoring masculinity and femininity at Pembroke Family Fellowship.
 - Petition: help us recognize the devil's crafty voice, not be taken captive by the lust of the flesh, the lust of the eyes, and the boastful pride of life; show us these things so we might repent and turn to Him.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -201,6 +205,8 @@ source_file: Bearing the Image of God — Part 2.md
 - **The only cure for sin** — "The only solution for sin is God"; the ultimate cure was brought about through His Son on the cross of Calvary. Programs, psychiatry, and self-effort (fig leaves) cannot cure sin.
 - **Restoration in Christ** — Through His death and resurrection, Christ restores masculinity, femininity, and marriage to their proper order; in the church the wife is by the husband's side, honored as a fellow heir of the grace of life, not under his ruling or abuse.
 
+///
+
 /// details | Practical Application
 
 
@@ -212,6 +218,8 @@ source_file: Bearing the Image of God — Part 2.md
 - **Come** to Christ as a sinner who acknowledges his need before holy God; programs and human help cannot cure sin — "if the Son shall set you free, you shall be free indeed."
 - **The gospel invitation:** "If you confess with your mouth Jesus is Lord and believe in your heart that God has raised Him from the dead, you shall be saved" (Romans 10:9).
 - **Learn** from God's original plan and embrace the plans He has for you — for masculinity, femininity, marriage, and the family.
+
+///
 
 /// details | Memorable Quotes
 

@@ -35,6 +35,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - **Ephesians 4:14–16** — Quoted twice: no longer children tossed by waves and every wind of doctrine; speaking the truth in love, growing up into Christ the head; the whole body fitted and held together by what every joint supplies.
 - **The prodigal son** — Alluded to in the teaching on love ("Enduring love made the father rejoice even more when he saw the prodigal son returning"); the speaker does not cite the reference (the parable is in Luke 15).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -93,6 +95,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
   - "We have only a little time left, and after that we leave this world" — spend those precious few years, weeks, days, hours in prayer, loving one another, being hospitable to the saints, speaking the word of God to one another, serving, and, if we suffer, trusting our souls to God.
   - "With this, there is no reproach since we are doing what is right." Closing prayer.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -103,6 +107,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - **Utterances of God (1 Peter 4:11)** — Speaking as one uttering the very words of God; all believers can share the word of God.
 - **Fiery ordeal / testing (1 Peter 4:12)** — Expected suffering for believers, "not some strange thing"; guaranteed if you are living the applications of this chapter.
 - **Entrusting souls to a faithful Creator (1 Peter 4:19)** — The proper response to suffering according to God's will, while doing what is right.
+
+///
 
 /// details | Practical Application
 
@@ -115,6 +121,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - Ask "What has God given to me to do and to serve?" and seek counsel from mother, father, brothers, and sisters if you have no answer.
 - Serve in specific ways (your unique gifts, e.g., welding, counseling) and in general ways (sweeping, plates, coffee) — God supplies the strength.
 - When suffering comes: don't be surprised, rejoice, don't be ashamed, and entrust your soul to God while doing what is right.
+
+///
 
 /// details | Memorable Quotes
 

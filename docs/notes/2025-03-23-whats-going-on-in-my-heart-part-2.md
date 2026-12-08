@@ -82,6 +82,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - **Matthew 6:33** — Alluded to: "Seek ye first the kingdom of God and his righteousness."
 - **Malachi 3:10** — Alluded to ("if God opens the windows of heaven").
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -171,6 +173,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
   - "Let's get busy… whatever we need to do, whatever we need to undo."
   - Closing prayer: lay hearts on the table; "whatever you've laid your finger on this morning… purify, get rid of what needs to be gotten rid of, add whatever we need to add… that we might present to Thee a good heart, a pure heart."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -190,6 +194,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - **Spiritual insanity** — The natural state of the heart (Eccl 9:3); "every disobedience of the word of God is a symptom of insanity," cured only by the Word applied and obedience.
 - **"Flashing yellow lights"** — The speaker's label for the scriptural warnings ("be careful," "see to it," "take heed"), e.g., Hebrews 12:15 on bitterness.
 
+///
+
 /// details | Practical Application
 
 
@@ -206,6 +212,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - At work: "work at it with all of your heart, as working not for men but for God."
 - Toward one another: "fervently love one another from the heart" (1 Pet 1:22).
 - Develop a taste for the Word and imitate Christ — study Him, walk like Him, speak like Him; behold His glory and be transformed (2 Cor 3:18).
+
+///
 
 /// details | Memorable Quotes
 

@@ -44,6 +44,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Ephesians 4:11-12** — Quoted in the closing remarks: Christ gave apostles, prophets, evangelists, shepherds, and teachers "for the equipping of the saints… for the work of ministry."
 - **The Lamb of God / the incarnation (alluded to)** — Closing summary: "He came to us as a babe and grew into a man and became the Lamb of God and was sacrificed on our behalf."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -128,6 +130,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Exhortation**: never diminish the work God is doing in their midst; be thankful and notice the equipping ("our pair of pliers this morning"); enjoy Ron while he's here rather than pining over his passing — God will provide; if God's church is on earth, there will be men equipping "pliers and hammers, and handing out bags of flour, whatever is needed for the household of God."
 - **Closing prayer**: thanks for the word shared; acknowledgment that we tend to miss God's great works because our eyes are on something else — whether in the very midst of a miracle or the troubles of life, if we keep our eyes on the Lord, all is of His great goodness and grace.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -141,6 +145,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Sanctification (positional vs. progressive)** — Believers are sanctified in heaven by faith in Christ Jesus, but not completely sanctified in this life — "a work in progress," which is why equipping and reminding are needed.
 - **Compassion and mercy of Christ** — Seen first in healing the multitudes, then in coming to the straining disciples, then in entering the boat so the storm ended immediately.
 
+///
+
 /// details | Practical Application
 
 
@@ -153,6 +159,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - Enjoy the Lord's servants while they are here (Ron Locklear), trusting God will raise up shepherds and provide for the household of God.
 - Expand what "ministry" looks like: daily work (e.g., at Pembroke Hardware) offered to please the Lord is part of the equipped life.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -161,6 +169,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - "Let me suggest that Peter's eyes weren't fixed; if they were, he would have walked all the way to the Lord."
 - "PFF has not been a Ron Locklear work; it's been a work of God, and Ron Locklear has been a servant." (closing speaker)
 - "We are an equipped people. Are we a perfect people? Absolutely not." (closing speaker)
+
+///
 
 /// details | Transcript Notes
 

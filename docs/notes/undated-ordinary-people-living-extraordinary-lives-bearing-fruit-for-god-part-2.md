@@ -56,6 +56,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **Matthew 25 (quoted, not cited)** — "Well done, you good and faithful servant. Come on in."
 - **Christ's return as King (described, no citation given)** — Clothed as a king, riding a war horse, coming back to make war and reclaim a rebellious planet/kingdom.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -163,6 +165,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
   - "Let us hearken, and let us examine ourselves… what we're living for, and who we're living for, and what we hope to get out of this life."
   - (During the Lord's-table context the speaker mentions "Brian" bringing the king imagery to mind; the closing prayer's reference to "Steve" is garbled in the transcript.)
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -173,6 +177,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **The two types of branches** — Fruit-bearing and non-fruit-bearing branches, "both of these branches are in Christ." The severe consequences (v. 2: taken away; v. 6: thrown away) fall on the branch that bears no fruit — on the speaker's reading, the branch in Christ that *became* fruitless.
 - **The buffer zone** — The self-protective distance kept from Christ to retain cherished sin: "I want there to be a buffer zone because there's some things that I want to include in my life… they all go in that buffer zone and separate us from abiding in him."
 - **Bearing fruit as the Christian's calling** — "Bearing fruit is our calling… I'm going to suggest there's no other calling that we have in life." The phrase occurs six times in John 15 (per the speaker).
+
+///
 
 /// details | Practical Application
 
@@ -190,6 +196,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **Wash feet before the table** — "Before we broke that loaf this morning, before we drank that cup, we needed our feet washed" — continual cleansing through the word.
 - **Evaluate your life now** — "Let's take bearing fruit seriously… let us examine ourselves… what we're living for, and who we're living for, and what we hope to get out of this life." The goal: hearing "well done" rather than shedding tears of regret.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -198,6 +206,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - "Everything we're talking about here is sin. Bitterness is sin. Anger is sin. Impatience is sin. A lack of self-control is sin. And I can't make it anything else but sin. If I do, I'll never bear fruit."
 - "Bearing fruit is painfully slow. Day after day, week after week, stay in the course."
 - "It would be a terrifying thing not to be in Christ and your first encounter of him will be as King."
+
+///
 
 /// details | Transcript Notes
 

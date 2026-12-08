@@ -39,6 +39,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
   - **Ephesians 1:7 / Colossians 1:14** — "He redeemed us in Christ Jesus" (wording used; reference not given).
   - **Psalm 139** — the closing prayer's language ("The darkness cannot hide us… You know us wholly and completely") echoes Psalm 139; no citation given.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -99,6 +101,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
   - "Lord, with all of our failings, you have grace. You have forgiveness. You have patience."
   - Petitions: to learn from how God deals with us and deal with one another "considering how much we have been forgiven"; to forgive "considering how much grace we have been shown"; to handle brothers, sisters, children, mothers, and fathers "with grace and humility, lovingly, hoping to build up and not tear down"; to speak words that build up "the other children in Christ around us"; and to go forth "obedient to your scripture, obedient to your truth and loving to all those around us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -108,6 +112,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - **Redemption** — "He redeemed us in Christ Jesus… He brought us out of slavery. He made us free through his son."
 - **"Love covers a multitude of sins"** — a verse Scott studied; he notes it appears only one other time in Scripture (citations not given in the transcript).
 - **The garden / the expulsion** — Scott's reflection: a holy and loving God declaring "It is finished. We are done," expelling from the garden and posting a guard; the garden is gone ("The flood took care of that"), "But God put eternity in our hearts."
+
+///
 
 /// details | Practical Application
 
@@ -120,6 +126,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - Remember the Lord's Supper ("We remembered his son this morning") and let it shape how you treat others.
 - Forgive and love others as God in Christ has met and forgiven you — the thread running from the Bonhoeffer quotes through the closing prayer.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -128,6 +136,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - "The place where you and I find mercy was nailed to a cross. And it was his son."
 - "It wasn't enough for Jesus to be on the cross. His blood was the stamp."
 - "We have one another only through Christ. But through Christ, we do have one another." — Dietrich Bonhoeffer, *Life Together*, quoted by Scott
+
+///
 
 /// details | Transcript Notes (fidelity flags)
 

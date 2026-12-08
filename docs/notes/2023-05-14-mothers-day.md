@@ -54,6 +54,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - **Acts 9 (Tabitha/Dorcas)** — A disciple "doing good and helping the poor," who died, and after whom Peter was shown the robes and clothing she had made. Cited as an example of a working spiritual woman.
 - **The three Marys at the cross** — Alluded to without a verse citation. The speaker says at least two of them were mothers (one was the Lord's mother), and that they were different women — different mothers — when they left that cross.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -133,6 +135,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
   - Thanks for "the difference that the cross has made in our lives as men and women and fathers and mothers"; blessing on homes
   - Prayer that children who still have their mothers present "rise up and bless them for the role in our lives" — "Receive our thanks in Jesus' name. Amen"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -142,6 +146,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - **The cross** — Where "radical surgery" is done to the heart upon meeting the Lord Jesus Christ; it "made it possible for us to be something more than natural." The three Marys were different mothers when they left that cross.
 - **Passing it on (doctrine)** — The chain of teaching: the apostle's revelation to Titus, "and you've got to pass it on to them, and they've got to pass it on to one another." Sound doctrine yields "things fitting for sound doctrine" in daily life; when that is not the pattern of a life, "the word of God is dishonored."
 - **The mother's sphere** — The home as "a sphere that God appointed": the keeper and guardian of the home, worker at home, watching over household affairs, caring for household affairs.
+
+///
 
 /// details | Practical Application
 
@@ -155,6 +161,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - Older women: be reverent, not malicious gossips, not enslaved to much wine; teach what is good; encourage young women to love their husbands and children.
 - Do not be idle: work, keep the home and children clean, be "on duty" in the home — her labor plants "seeds of happiness."
 - Children: rise up and bless your mothers.
+
+///
 
 /// details | Memorable Quotes
 

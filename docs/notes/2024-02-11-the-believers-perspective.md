@@ -88,6 +88,8 @@ source_file: The Believer's Perspective.md
   - Closing questions to the congregation: Are we comforted by the rod of reproof? Are we straying? Do we long to hear his voice — the green grass, the quiet waters, his presence, his house?
   - (closing prayer — transcript heavily garbled in this section; only the general thrust is recoverable: prayer for courage amid difficult times — sickness, sorrow, disappointment — that the shepherd has not left us, gratitude for his protection and provision, and resting in the hope of the house of the Lord.)
 
+///
+
 /// details | Key Scripture References
 
 
@@ -116,6 +118,8 @@ source_file: The Believer's Perspective.md
 - **John 15:13** (alluded) — "Greater love hath no man than this, and he lay down his life for his friends."
 - **Unidentified morning reading** (unclear) — "We read this morning about one sheep that went astray"; the transcript does not identify the passage (possibly the lost-sheep parable, Luke 15).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -131,6 +135,8 @@ source_file: The Believer's Perspective.md
 - **Repentance (as explained in the illustration)** — Turning to God, confessing sin, and in doing so turning away from and forsaking it — the sheep's fleeing from a stranger's voice.
 - **The believer's name** — Not a last name: believers bear the name of Christ, so their walk must be a good testimony "for his name's sake."
 
+///
+
 /// details | Practical Application
 
 
@@ -144,6 +150,8 @@ source_file: The Believer's Perspective.md
 - Cultivate the sheep's longing: to hear his voice, to eat the green grass, to be beside quiet waters, to know that through the valley nothing can touch you because he is with you, and to long to dwell in his house all your days.
 - Meditate on Psalm 23 every day — and write life from a place of peace, not anxiety, as David did.
 - For those facing hard times (sickness, sorrow, disappointment — raised in the closing prayer): the shepherd has not left; he leads through those places, and each step brings us closer to the home.
+
+///
 
 /// details | Memorable Quotes
 

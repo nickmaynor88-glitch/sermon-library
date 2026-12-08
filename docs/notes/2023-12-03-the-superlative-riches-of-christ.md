@@ -53,6 +53,8 @@ source_file: The Superlative Riches of Christ.md
 - **2 Corinthians 8:9** (alluded in the closing prayer, not cited) — "He who was rich, for your sake became poor, so that you by His poverty might become rich." The speaker echoes this: Christ made poor so we might be made rich.
 - **"Third heaven"** (allusion to Paul's catch-up, cf. 2 Corinthians 12:2–4) — used metaphorically for being caught up in worship to behold Christ's riches.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -137,6 +139,8 @@ source_file: The Superlative Riches of Christ.md
   - Closing prayer: "You made Him poor so that You could make us rich… what can we say except thank You, Lord Jesus."
   - Doxology / amen. (Transcript ends with some garbled trailing lines — likely transcription noise.)
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -150,6 +154,8 @@ source_file: The Superlative Riches of Christ.md
 - **Growing in grace** — not by accumulation but by giving grace away ("give grace to someone else that's poor").
 - **The third heaven** (allusion) — used metaphorically for being caught up in worship to behold Christ's riches (cf. Paul's catch-up, 2 Corinthians 12).
 
+///
+
 /// details | Practical Application
 
 
@@ -161,6 +167,8 @@ source_file: The Superlative Riches of Christ.md
 - If rich in earthly things, don't be conceited or set hope on uncertain riches; be rich in good works, generous, ready to share (1 Timothy 6).
 - Forgive one another as Christ forgave you — "make your forgiveness overflow."
 - If you are still dead in trespasses, you are poor because you don't have Christ — believe in Him (John 3:16).
+
+///
 
 /// details | Memorable Quotes
 

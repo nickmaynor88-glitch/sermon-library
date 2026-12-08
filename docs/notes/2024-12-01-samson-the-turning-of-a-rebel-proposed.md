@@ -55,6 +55,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - **Galatians 6:7–8** — Cited by the speaker ("says this"), but the verse text is missing from the transcript. The surrounding commentary: what one sows, this one will also reap; faithfulness to God's calling determines the outcome.
 - **"Well done, good and faithful servant"** — Alluded to at the close as the believer's final hope (no citation given in the sermon).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -145,6 +147,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
   - Willful obedience to God and following his word results in a rich life — "that was not Samson's story."
   - Closing charge: may our lives be lived in contrast to Samson — not so that we are saved "as through fire," but willingly submitting to follow God's calling, fulfilling our calling, bringing glory to God, and enjoying his blessing until we hear "Well done, good and faithful servant."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -157,6 +161,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - **Blessing without sorrow (Proverbs 10:22)** — The Lord's blessing "makes rich and he adds no sorrow to it"; rebellion trades that blessing for sorrow and bitterness, though God can still use the sorrow to accomplish his purpose.
 - **Works burned up (1 Corinthians 3:15)** — Works not done for the glory of God are burned up at the judgment; the person is still saved, "but only as through fire."
 
+///
+
 /// details | Practical Application
 
 
@@ -168,6 +174,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - Be separate from the world and holy in all your conduct (2 Corinthians 6:17–18; 1 Peter 1:14–16).
 - Do your mighty deeds and daily service for the glory of God, not your own agenda — otherwise the work is burned up though you yourself are saved.
 - Submit willingly to God's calling now, while it is earth and life, so the outcome is joy rather than misery, and so you may hear "Well done, good and faithful servant."
+
+///
 
 /// details | Memorable Quotes
 

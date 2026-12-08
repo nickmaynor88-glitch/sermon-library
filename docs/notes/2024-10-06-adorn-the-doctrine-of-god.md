@@ -74,6 +74,8 @@ Alluded to (mentioned without a citation):
 - **1 Peter 2:12** — "Live such good lives amongst the pagans… even if they accuse you of doing wrong, they may see your good deeds and glorify your God" (attributed to Peter without chapter/verse).
 - **2 Corinthians 5:21** — in the closing prayer: "God made Him who knew no sin to be sin for us."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -165,6 +167,8 @@ Alluded to (mentioned without a citation):
   - "Only then does that wonderful transformation begin to take place in our lives… Only then will the beauty of the Lord Jesus Christ be upon us. May that be a reality for us this week."
   - Closing prayer: thanks for the Word and for "the glorious work of salvation, the dynamite that exploded… at Calvary… when God made Him who knew no sin to be sin for us" (2 Corinthians 5:21 allusion); thanks for the tremendous work God is doing today as we yield ourselves, as He breaks the power of sin and transforms us; the Spirit's finger putting things off and showing the glory of the Son, putting things on — "let the beauty of the Lord Jesus Christ be upon us all." Amen.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -179,6 +183,8 @@ Alluded to (mentioned without a citation):
 - **The mirror of the Word** (2 Corinthians 3:18 allusion) — Beholding the glory of the Lord with unveiled face, we take an honest look at ourselves, see what is unlike Christ, confess it as sin, repent, put it off, and are transformed into His likeness.
 - **Chosen race / royal priesthood / holy nation** (1 Peter 2:9) — The identity of every believer: set apart "to function and act on behalf of God," a holy nation because "God is saving men from every nation," with the mission to proclaim the excellences of the One who called us out of darkness.
 - **Sin against God** — The right grasp of confession, following David (Psalm 51) and the prodigal: sin is ultimately "against You, You alone, have I sinned" — not a glib "I've sinned" (Pharaoh, Saul) but a broken seeing of sin against a holy God.
+
+///
 
 /// details | Practical Application
 
@@ -196,6 +202,8 @@ Alluded to (mentioned without a citation):
 - Put your life on the altar: "Here am I. Lord, I'm putting my life on the altar for you… Do with me what You will. Change me into whatever You would have me to become."
 - Remember that reflecting God's glory "takes a mighty work… I can't do it myself" — cry out to God, "You've opened my eyes to see it," and yield.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -204,6 +212,8 @@ Alluded to (mentioned without a citation):
 - "What is in us is growing and manifesting itself in our character."
 - "The point is, how can I sin against God?"
 - "It takes a mighty work for us to reflect the glory of God, a mighty work. I can't do it myself."
+
+///
 
 /// details | Transcript Fidelity Notes
 

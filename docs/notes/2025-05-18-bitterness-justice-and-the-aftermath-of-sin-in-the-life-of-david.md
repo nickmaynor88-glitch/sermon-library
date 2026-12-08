@@ -46,6 +46,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - **2 Samuel 23** — David's craving for water from the well of Bethlehem; the three mighty men break through the Philistine camp to get it; David pours it out to the Lord — "Shall I drink the blood of the men who went in jeopardy of their lives?" Used as the great contrast to David's treatment of Uriah.
 - **Allusions:** Samson ("Just like Samson would say, I want that woman"); "a man after your own heart" (David, in the closing prayer); the loaf and the cup of communion ("that loaf and that cup that we sat around this morning").
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -115,6 +117,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
   - Look at one another's sin "not forgetting our own — that's what these men forgot. They put themselves above David even after this man confessed his sin and asked for forgiveness."
   - Communion remembrance: the loaf and the cup shared that morning.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -124,6 +128,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - **Bitterness loves company** — Beyond "birds of a feather flock together" and "misery loves company," the speaker suggests bitterness works the same way: a bitter person can pick out another bitter person, and they tend to share a common bond (Absalom knew Ahithophel would be bitter and sent for him).
 - **A weakened state from a bad choice** — Putting ourselves somewhere God does not want us to be (David staying in Jerusalem when kings go out to battle) leaves us already weakened and open to temptation.
 - **God's justice vs. our own justice system** — God's justice system is perfect and not up to us to question; bringing in our own justice system is where bitterness takes root (Ahithophel and Absalom both took matters into their own hands).
+
+///
 
 /// details | Practical Application
 
@@ -137,6 +143,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - Trust in God's judgment and never bring in your own justice system — His justice system is perfect and not up to us to question.
 - Pray that any root of bitterness will not take hold; bitterness ultimately costs everything (Ahithophel and Absalom both lost their lives).
 - Take these thoughts and ponder them through the coming week, remembering the loaf and the cup of communion.
+
+///
 
 /// details | Memorable Quotes
 

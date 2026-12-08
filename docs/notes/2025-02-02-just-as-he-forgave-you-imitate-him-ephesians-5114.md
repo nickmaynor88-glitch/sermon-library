@@ -37,6 +37,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - **The mount of Transfiguration** (alluded to, reference not stated) — The Son glowing in righteousness; "oh this is my son beloved."
 - **Hebrews 10:25** (alluded to, reference not stated) — "A command not to forsake the gathering ourselves together."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -116,6 +118,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
   - The goal: "until people will look at us and I say, look, there — he's just like Jesus"
   - Prayer for the unsaved present: that they call upon the name of the Lord now
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -126,6 +130,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - **Double life** — Outward godliness hiding integral, habitual sin; distinguished (via 1 John 3) from a believer's struggle with sin, in which the child of God still abhors and grieves over sin.
 - **Fruit of the light** — Ephesians 5:9: "all that is goodness and righteousness and truth" — the cleansing character of light versus the works of darkness.
 - **Assurance of salvation** — The speaker's teaching: believers will struggle with sin, but when the *practice* of sin characterizes who we are, "there can be absolutely no assurance of salvation."
+
+///
 
 /// details | Practical Application
 
@@ -142,6 +148,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - Be filled with the Spirit and be a singing people; constantly search for God's mind and will in the midst of life.
 - Submit to one another by serving — "I'm here to serve you."
 - Do not forsake the gathering together; the church will not shut down again.
+
+///
 
 /// details | Memorable Quotes
 

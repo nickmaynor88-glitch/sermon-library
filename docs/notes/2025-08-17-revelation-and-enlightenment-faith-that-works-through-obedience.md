@@ -59,6 +59,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **1 Corinthians 3:15** *(alluded to)* — "Saved as by fire," his life "totally burned up… nothing for Christ, only what's done for Christ will last."
 - **Romans 12:1-2** — "The only reasonable response" to divine revelation and enlightenment: put your life on the altar for Jesus Christ; be transformed, be not conformed.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -121,6 +123,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
   - Closing prayer: thanks for His word, its power and story; for Savior-stories that have thrilled their hearts; "revelation, enlightenment — let us respond appropriately."
   - The meeting ends moving to the baptism.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -132,6 +136,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **Regeneration / sons of the light** — "believe in the light so that you may become sons of the light — that's regeneration"; the speaker calls faith in Christ "the springboard for regeneration, being born again."
 - **The seared / clear conscience** — the "little monitor" inside the heart that sounds alarm at disobedience; Paul's striving to live with a clear conscience is the model.
 - **Believer's discipline** (1 Corinthians 11) — unworthy participation in the Lord's Table can bring weakness, sickness, even death ("a number sleep"); God chastises His children so they will not be condemned with the world; the disciplined believer is raised but "saved as by fire."
+
+///
 
 /// details | Practical Application
 
@@ -146,6 +152,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **Study the books of the Bible deliberately:** Ask why each book was written and what it tells you about God. (The speaker's own pattern: a 1977 discovery launched seven years in Romans; Galatians is his next study.)
 - **The goal of all enlightenment:** Put your life on the altar — "Lord, here I am; do with me what You will; send me where You would have me to go; my life belongs to You." Nothing short of that.
 - **For the unbelieving child / young believer (the baptism example):** A simple faith — "because I wanted to be saved" — is a wonderful thing to see; don't put off the obedience of baptism.
+
+///
 
 /// details | Memorable Quotes
 

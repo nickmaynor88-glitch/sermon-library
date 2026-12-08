@@ -58,6 +58,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - "Today is the day of salvation" — the closing appeal to unbelievers (2 Corinthians 6:2 is not cited by name).
 - Closing prayer: the Spirit of God moving over the face of the earth at creation (Genesis 1 alluded to), and believers being "light" to those around them.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -144,6 +146,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
   - Petitions: to be instruments used to take this light to a lost and dying world; to remember that we are light to those around us — at work, at Walmart, just walking down the streets — and that through us the lost world is to receive divine enlightenment; that the Lord would expand their minds and hearts in all these areas.
   - Closed in the name of the Lord Jesus Christ. Amen.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -155,6 +159,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - **Plymouth Brethren** — the groups (originating in Plymouth, England) who recovered the truth of gathering in the name of the Lord Jesus Christ alone: one church, no laity/clergy distinction, believers received upon profession of faith and life; the pattern this assembly follows.
 - **The 10/40 window** — a geographical square roughly between 10 and 40 degrees north latitude across North Africa, the Middle East, and Asia, containing the majority of the 17,400 unreached people groups.
 - **PFF** — the mission-support ministry referenced in the sermon (purpose: supporting missionaries carrying the word of God in the name of the Lord Jesus Christ); the acronym is not expanded in the transcript.
+
+///
 
 /// details | Practical Application
 
@@ -168,6 +174,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - Urgency in evangelism: "Today is the day of salvation. You'll never get saved tomorrow."
 - Recognize your privilege: roughly 42% of the world has never heard the gospel, while the church holds the whole counsel of God in a completed book.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -177,6 +185,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - "You know what, we need these words. They are words of light. We dwell in darkness." (the old chief's words, as reported by the speaker)
 - "When those are unbridled in any people, it is savagery, brethren, savagery."
 - "Today is the day of salvation. You'll never get saved tomorrow."
+
+///
 
 /// details | Transcript Notes
 

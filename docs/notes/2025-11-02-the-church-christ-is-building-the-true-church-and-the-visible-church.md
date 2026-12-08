@@ -58,6 +58,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - **Acts 15** — Paul and Barnabas: "they had a disagreement, they didn't divide a church."
 - **The incarnation** — "God who came down out of heaven was born in the womb of a virgin… God made flesh, living on this earth as a man."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -126,6 +128,8 @@ Christ builds His own church and the gates of hell will never prevail against it
   - What **may** justify parting: "deliberate teaching of doctrine that compromises the salvation of souls" — and even then, first seek correction: sit down with the leaders, "show me… let's look at the word of God."
   - "Paul and Barnabas never divided a church — they had a disagreement, they didn't divide a church" (Acts 15 alluded to).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -137,6 +141,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - **Christ likeness** — The goal/fruit of a healthy church: members "growing in Christ likeness."
 - **Primary vs. secondary** — Primary: doctrine that compromises the salvation of souls. Secondary: baptism mode, translation, head coverings, Sabbath, dress, music, liturgy — matters for which believers should be tolerant.
 - **The emblems (loaf and cup)** — Symbols of Christ's body and blood; "we know they're emblems, but we want there to be a reality behind those emblems," and the congregation works "not to lose sight of the reality."
+
+///
 
 /// details | Practical Application
 
@@ -150,6 +156,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - Keep secondary matters (baptism mode, music, style, translation) from becoming division-making issues; reserve separation for deliberate teaching that compromises the salvation of souls.
 - Remember that salvation is Christ's work: "our churches have absolutely nothing to do with the saving of the soul."
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -158,6 +166,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - "Those who love their dream of a Christian community more than they love the Christian community itself become destroyers of that Christian community." — Bonhoeffer, quoted by the speaker
 - "The one who loves the ideal more than the reality becomes a destroyer of reality." — the speaker's paraphrase of Bonhoeffer
 - "The best church is a church that exalts the person and the work of Christ through the teaching of and obedience to the word of God, dependent upon the Holy Spirit of God, that results in its members growing in Christ likeness." — a definition the speaker says he wrote that morning
+
+///
 
 /// details | Transcript & Source Notes
 

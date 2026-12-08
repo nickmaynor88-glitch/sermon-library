@@ -51,6 +51,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
   - **Saved "as it were, by fire" (1 Corinthians 3:15)** — referenced in the closing prayer ("when we don't take heed to ourselves… saved… as it were, by fire").
   - **The Lord's Supper** — referenced in the closing prayer: "We broke the bread this morning, we drank the cup, we pondered the beauty of the Lord."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -120,6 +122,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
   - Allusion: "saved… as it were, by fire" (1 Corinthians 3:15, not cited by name) — that every aspect of our lives not be burned up.
   - Reference to the Lord's Supper just observed: bread broken, cup drunk, pondering the beauty of the Lord; request that our lives not be burned up or slain as Samson's.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -130,6 +134,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
 - **Law as shadow (Hebrews 10:1)** — the law was good and purposeful but a shadow of the good things to come; its sacrifices covered sin and set aside judgment (atonement) but could never perfect or justify the offerer.
 - **Types of Israel's story** — Egypt = the world/kingdom of the devil; Passover lamb = Jesus; Moses = a picture of Christ; Red Sea = escape from death; Canaan/promised land = the church; Philistines = the world infiltrating God's people; nations not driven out = entangling sin left in the life.
 - **Vow** — a promise of devotion to God, often for a set period; in Scripture, individuals took them for a time of heightened devotion; today vows (wedding, military, immigration) bring accountability because they are made before witnesses.
+
+///
 
 /// details | Practical Application
 
@@ -142,6 +148,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
 - Humble yourselves before the Lord, and He will exalt you (James 4:10); cleanse your hands and purify your hearts (James 4:8).
 - Parents: teach your children the things of the Bible (speaker's aside to the congregation).
 - Do not judge Old Testament saints as harshly as we judge ourselves — we have the indwelling Spirit and the full gospel, and "to whom much is given, much is expected."
+
+///
 
 /// details | Memorable Quotes
 

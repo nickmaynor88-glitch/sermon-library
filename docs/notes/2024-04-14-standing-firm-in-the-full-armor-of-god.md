@@ -46,6 +46,8 @@ Core message: the Christian cannot "wing" life — we are at war with a real ene
 - "Love one another just as I have loved you" and "lay your life down" — the measure of Christ's love for us (matches John 13:34, John 15:13, Ephesians 5:25; references not stated).
 - "God does not tempt" — stated as heard that morning (matches James 1:13; reference not stated).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -109,6 +111,8 @@ Core message: the Christian cannot "wing" life — we are at war with a real ene
   - Final appeal: "Therefore, take up the full armor of God that you may be able to resist in the evil day, having done everything to stand firm" (Ephesians 6:13).
   - Closing charge: "Beloved, let us abide in him. Let us do everything to stand firm." Ask the Lord to help you with anything you struggle with, so that you can pray the psalmist's prayer: "Test me. Know my anxious thoughts. See if there's an unclean way in me, and lead me in the way everlasting."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -121,6 +125,8 @@ Core message: the Christian cannot "wing" life — we are at war with a real ene
 - **Unwholesome word** — Speech that is not seasoned with grace; defiling rather than edifying. It opens doors — not just for yourself but for those around you — and causes them to stumble.
 - **Temptation** — God does not tempt; we are tempted by the devil and when we are carried away by the lust of our flesh.
 - **Grieving the Holy Spirit** — The implication of Ephesians 4:30: failing to live out these commands grieves the Holy Spirit by whom believers were sealed for the day of redemption.
+
+///
 
 /// details | Practical Application
 
@@ -135,6 +141,8 @@ Core message: the Christian cannot "wing" life — we are at war with a real ene
 - Cover others' offenses; do not repeat personal matters in order to paint someone in a bad light.
 - Children obey parents in the Lord (Ephesians 6:1) — and the same standard applies in reverse: words from parents to children (and spouses to each other) must build up, not tear down.
 - When you struggle with any of these things, ask the Lord to help you, and pray Psalm 139:23-24 — "Search me… try me… see if there be any unclean way in me, and lead me in the way everlasting."
+
+///
 
 /// details | Memorable Quotes
 

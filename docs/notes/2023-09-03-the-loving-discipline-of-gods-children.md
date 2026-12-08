@@ -50,6 +50,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - **1 Thessalonians 5:9** — "God has not destined us for wrath, but for obtaining salvation through our Lord Jesus Christ."
 - **Proverbs** (alluded to; reference not cited by the speaker) — "He who loves his son disciplines him diligently" (wording matches Proverbs 13:24, but the transcript does not name the reference).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -109,6 +111,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
   - To take harsh remedial words to heart rather than being so hard-hearted that God must bring weakness, sickness, and death.
   - For fathers and mothers with "the sacred responsibility" of bringing up children in the fear and admonition of the Lord — that both parents and children may share the holiness of God.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - **Fencing the table** — Restricting the Lord's Supper to believers in good standing who walk worthy of their calling and are not living in overt sin.
 - **Discipline vs. judicial wrath** — God never brings judicial judgment on the believer's sin; He disciplines as a Father. Sinners face retributive wrath; sons face only the father's loving hand.
 - **Self-judging (1 Cor 11:31)** — Judging ourselves rightly so that we never come under the Lord's chastising judgment; "the best remedial correction is when we correct ourselves."
+
+///
 
 /// details | Practical Application
 
@@ -132,6 +138,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - Forgive from the heart — the hospital illustration shows unforgiveness binding a whole family in a vicious cycle.
 - When God's Word comes "ever so harsh," take it to heart rather than hardening; hear His voice in small things (the red-light illustration).
 - Fathers and mothers: learn from God's discipline of you, and bring up your children in the fear and admonition of the Lord.
+
+///
 
 /// details | Memorable Quotes
 

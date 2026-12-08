@@ -53,6 +53,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - **Psalm 19:1** — "All creation declares the glory of God" (alluded to, no citation given).
 - **The Gospels (Peter's denial)** — Alluded to without citation: Peter, after three years with the Lord, denies him when asked by a servant girl, "Weren't you a disciple of the Lord Jesus?" cursing and swearing, "I don't know this man."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -127,6 +129,8 @@ Alluded to (speaker does not give citations; references identified from his word
   - The study will be carried on, dovetailing back into Romans 5-8
   - Closing prayer: thanks to the Father, the Son, and the Holy Spirit for His presence to help, lead, guide, and empower; requests to be conscious of Him, to yield ourselves, and to "do nothing without knowing that we are moved by the spirit of God"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -140,6 +144,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - **Pentecost** — "The crowning day" toward which the whole of redemptive history (incarnation, life, death, resurrection, ascension) was preparatory; the coming of the divine presence to take up residence in believers' hearts.
 - **Triune God** — God the Father, God the Son, and God the Holy Spirit, each to be worshiped; the Spirit is "the forgotten member of the Godhead."
 
+///
+
 /// details | Practical Application
 
 
@@ -151,6 +157,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - Remember that without the Spirit you remain "poor, and helpless, and pitiful"; with Him, you receive power (Acts 1).
 - The speaker's own practice: he starts every day with a daily devotional meditation (transcribed as "Grace Jim," a daily writing resource he recommends).
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -159,6 +167,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - "Without the gift of the Holy Spirit, all the rest would be useless."
 - "The Son can do nothing of himself. He lived a Holy Spirit-dependent life. And we'll never live until we learn how to depend upon the Spirit of God the way He depended upon the Spirit of God."
 - "The book of Acts is a misnomer. It's not the acts of the apostles. It's the acts of the Holy Spirit."
+
+///
 
 /// details | Notes on the Transcript
 

@@ -73,6 +73,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - **The parable of the sower / rocky soil** — Alluded to in the Hebrews 3 discussion ("it's rocky soil… they believe for a while"); transcript garbles it as "the parable of the sword."
 - **Hymn lines quoted** (illustration, not doctrine): "All to Jesus I surrender… I surrender all"; "Love so amazing, so divine, demands my soul, my life, my all"; "Take my life, let it be consecrated, Lord, to Thee…"; "Then I shall be what I would be… what I should be."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -153,6 +155,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
   - "Let the Word of God… tear our lives to pieces. Let the Spirit of God search us" — so that we may know "without any doubt whatsoever that Jesus Christ is our Lord."
   - Closing prayer: thankfulness for the loaf and the cup; "the only response is to make Jesus Christ our Lord."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -168,6 +172,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - **Sanctification** — "Learning how to live there" — learning, day by day and moment by moment, to live out the surrender already made; it involves ongoing struggle with the flesh and constant repentance.
 - **Marks of a true believer** — "The marks of a true believer is Jesus Christ my Lord": a settled, reality-bearing lordship of Christ, not intellectual assent or ritual.
 
+///
+
 /// details | Practical Application
 
 
@@ -181,6 +187,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - Let the Spirit search you through the Word — "let them tear our lives to pieces" — so that you may know "without any doubt whatsoever that Jesus Christ is our Lord."
 - Do not be deceived by emotional experiences, aisle-walks, membership, baptism, or the sinner's prayer as such — none of these saves a person on their own.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -192,6 +200,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - "Our sanctification is learning how to live there."
 - "If that's not a reality in our lives, we're not saved."
 - "There must be a divine encounter… a sinner in front of the eyes of a God who knows and sees every single thing… filled with fear and trembling, and calls out to a holy God. But yes, a God who is merciful and gracious."
+
+///
 
 /// details | Transcript Completeness & Caveats
 

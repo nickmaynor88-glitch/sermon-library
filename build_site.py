@@ -302,6 +302,12 @@ def make_sections_collapsible(body: str) -> str:
         while out and not out[-1].strip():
             out.pop()
         out.append("")
+        if s > 0:
+            # close the previous section's block BEFORE the next start marker —
+            # an unclosed block swallows following same-type blocks as NESTED
+            # children (pymdownx.blocks nesting), instead of siblings
+            out.append("///")
+            out.append("")
         out.append(f"/// details | {heading}")
         if norm in DEFAULT_OPEN_SECTIONS:
             out.append("    open: true")

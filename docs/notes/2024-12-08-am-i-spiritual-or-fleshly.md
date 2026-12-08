@@ -52,6 +52,8 @@ source_file: Am I Spiritual or Fleshly.md
 - **2 Samuel 11** (alluded to) — David drifted: Bathsheba (adultery) and Uriah (murder).
 - **Romans 8** (general) — "The Spirit is mentioned 27 times in the book of Romans" (speaker's own statistic; the sentence is cut off mid-thought in the transcript — "and 14 of those times…"). The chapter was not covered and is deferred to a future message.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -124,6 +126,8 @@ source_file: Am I Spiritual or Fleshly.md
   - Romans 8 not yet touched: the Spirit is mentioned 27 times in Romans (speaker's statistic; sentence incomplete in the transcript) — a future message on the power of the Spirit to help us live above the sin and filth of this world.
   - Closing prayer: the Father's love, the Son's death, the Spirit's indwelling — "that we might become the spiritual men, women, boys, and girls that you call us to… that Thy Son be glorified."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -138,6 +142,8 @@ source_file: Am I Spiritual or Fleshly.md
 - **Sarkikos** — Greek for "fleshly"; the speaker links it mnemonically to "sardines" (personal illustration): the flesh has a stench that cannot be hidden.
 - **Sin consciousness** — One of the Holy Spirit's works: convicting the believer of sin ("I shouldn't have said that… I shouldn't have done that"), prompting restoration.
 
+///
+
 /// details | Practical Application
 
 
@@ -151,6 +157,8 @@ source_file: Am I Spiritual or Fleshly.md
 - Walk out every truth God brings: "live it out… step forth on it. practice it" — not esoteric visions but obedient hearing of the Word.
 - Stay in the means of grace: the apostles' doctrine, the breaking of bread, fellowship (Acts 2:42); neglecting the Word leaves you in the flesh.
 - Watch for drift — "Let him who thinks he stands, take heed"; the stench of the flesh will ultimately be found out.
+
+///
 
 /// details | Memorable Quotes
 

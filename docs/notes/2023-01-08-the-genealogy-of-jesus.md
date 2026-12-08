@@ -51,6 +51,8 @@ source_file: The Genealogy of Jesus.md
 - **1 Corinthians 15:45-49 (speaker cites 1 Corinthians 15, quoting v. 47)** — The first man Adam became a living being; the last Adam became a life-giving spirit; the first man was from the earth, a man of dust; the second man is from heaven.
 - **Malachi (alluded to)** — The last word of God to Israel through the prophets, ~400 years before Matthew's opening.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -125,6 +127,8 @@ source_file: The Genealogy of Jesus.md
   - He fulfills all the promises of old, from Adam to Abraham to David, and becomes the source of salvation for all who come to him.
   - "He's the son of man. He's the son of God. He's the Messiah. It's he who came to save his people from their sins. He's the object of our worship."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -141,6 +145,8 @@ source_file: The Genealogy of Jesus.md
 - **Incarnation / Emmanuel** — "God became a man… and he dwelt amongst us, yet he was without sin. He is God with us."
 - **Kingdom of heaven** — the kingdom Jesus brings, "entered into by faith" (Matthew's emphasis).
 
+///
+
 /// details | Practical Application
 
 
@@ -152,6 +158,8 @@ source_file: The Genealogy of Jesus.md
 - Christ saves from sin and death, not from temporary political enemies — a greater salvation than anyone conceived.
 - The genealogy's stories of disobedience paired with stories of grace and redemption point to the breaking of the curse of sin.
 - He is "the object of our worship."
+
+///
 
 /// details | Memorable Quotes
 

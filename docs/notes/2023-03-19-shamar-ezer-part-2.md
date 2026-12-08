@@ -55,6 +55,8 @@ source_file: Shamar & Ezer — Part 2.md
 - **Proverbs 31 (alluded)** — the Proverbs 31 woman listed among biblical women who are "all in relationship."
 - **Unreferenced verse quoted** — "my gentleness makes me great" (speaker says "I love this verse" but gives no reference; transcript does not identify it).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -110,6 +112,8 @@ source_file: Shamar & Ezer — Part 2.md
   - Warning: forsake the role — "be a wimp, be a coward, step backwards, let your wife step forward… and you will sign the death warrant for your marriage, for your family."
   - Prayer: courage and strength to step forward as men; marriages and children different from the world "unless we learn to be shamars, keepers."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -121,6 +125,8 @@ source_file: Shamar & Ezer — Part 2.md
 - **Equality vs. role distinction** — chapter 1 gives perfect equality in being and image; chapter 2 introduces distinction only in role. Roles do not diminish equality; perceiving them as diminishment is, per the speaker, ideological infection.
 - **Suppressing the truth (Romans 1)** — rejecting God's design for masculinity and femininity leads to God's giving-over and wrath; "it all goes back to creation."
 - **Dependence vs. independence** — God envisions Adam dependent on "every word that proceeds from the mouth of God," not an independent life doing as he pleases; likewise the helper role is relational, not autonomous.
+
+///
 
 /// details | Practical Application
 
@@ -134,6 +140,8 @@ source_file: Shamar & Ezer — Part 2.md
 - Live dependent on the wisdom and strength the Lord gives ("lord help me, I need you") — the task is hard with fallen people, but the oracles enable it.
 - Keepers protect the souls of wives, daughters, and sons; be sober and vigilant against spiritual danger (protection/provision treated as next steps).
 - Practice keeperhood deliberately: "let's practice and let's get good at it" — otherwise "you're never going to be able to be much profit in the church."
+
+///
 
 /// details | Memorable Quotes
 

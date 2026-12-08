@@ -40,6 +40,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - **1 Corinthians 11:3** — "Christ is the head of every man, the man is the head of the woman, and God is the head of Christ." Cited to show headship goes all the way back to creation.
 - **John 4 (allusion)** — The woman at the well: "the story of a woman in the well is every woman's story"; no citation given.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -100,6 +102,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
   - Petition: "so that men can be men and women can be women"
   - "That all the men will become shamars and all the women ezer as you designed this to be"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -108,6 +112,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - **Headship** — The 1 Corinthians 11:3 order: God is the head of Christ, the man is the head of the woman, Christ is the head of every man. The relationship between God and Christ is "the same relationship that exists between the husband and the wife."
 - **Worldly headship / perverted submission** — The post-fall distortion: headship becomes self-gratification, dominance, and inequality (Genesis 3:16, "he will rule over you"), and submission becomes perverted. Neither Hebrew term carries these connotations at creation.
 - **Sacrificial role** — In scripture both the shamar and ezer roles are sacrificial, and in light of the fall both require suffering; modeled by Christ, the great shamar, who gave himself up for his bride.
+
+///
 
 /// details | Practical Application
 
@@ -120,6 +126,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - Hope for the ruined: through the cross and divine enablement, a fallen man can love his own wife as himself (Ephesians 5:33) — "this is possible."
 - The closing vision: prayer that the image be restored "so that men can be men and women can be women," and that all men become shamar and all women ezer as designed.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -130,6 +138,8 @@ Quotes are taken from a rough auto-transcription; punctuation is lightly cleaned
 - "The story of a woman in the well is every woman's story."
 - "The role of shamar is sacrificial; the role of the ezer is sacrificial, and in light of the fall, both will require suffering."
 - "Christ loved the church — the great shamar, if you will, of our souls … he gave himself up for her."
+
+///
 
 /// details | Note on the Transcript
 

@@ -63,6 +63,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Bezalel and Ohaliab, the first people told of being filled with the Spirit — Exodus (Exodus 31:3 / 35:30), reference not stated.
 - Being kept from being thrown "into the lake of fire" — loose allusion to Revelation 20–21.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -134,6 +136,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Closing prayer
   - To be spiritual men, spiritual women, spiritual children reflecting that we have encountered the Lord Jesus Christ through the Spirit of the living God; being changed and transformed; glorifying the Savior; "richly blessed."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -153,6 +157,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - **Good vs. bad testimonies** — Testimonies rooted in the word of God (God's story of sin, forgiveness, repentance, and the finished work of Christ) are good; testimonies "that have nothing to do with the word of God" are bad.
 - **Second experience (rejected)** — The speaker's position that possession of the Spirit is not a second work of grace: "not a single verse in the Word of God to support any second experience with God."
 
+///
+
 /// details | Practical Application
 
 
@@ -170,6 +176,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Expect fruit to grow over time — love, joy, peace, patience, kindness; it takes time, like a crop, not a 200-pound watermelon overnight.
 - Live so people recognize "why we've been with Jesus," glorifying the Savior and being richly blessed.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -180,6 +188,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - "We're super men, we're super women… the power of the living God living inside of us is able to help us turn away from sin, rule over sin."
 - "He wants us to become students. He's the great teacher… He's constantly going to be teaching us day by day."
 - "People begin to look at us and they begin to recognize why we've been with Jesus."
+
+///
 
 /// details | Transcript Notes
 

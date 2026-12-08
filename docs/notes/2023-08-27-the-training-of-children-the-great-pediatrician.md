@@ -44,6 +44,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - **Ephesians 1:13** (alluded to) — "I've sealed you with the Holy Spirit" (reference not cited in the transcript).
 - **Psalm 24** (alluded to) — "the true king of glory" in the closing prayer (reference not cited in the transcript).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -119,6 +121,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - Thanks that believers are children of God, "in his school… learning to be holy."
 - Request: that parents pass the training down the line, so that all — "good mamas, good daddies, good grandmas, granddaddies" — might grow "in the holiness of God."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -132,6 +136,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - **The peaceful fruit of righteousness** — the yield produced by discipline in those "trained by it" who yield to it (Hebrews 12:11).
 - **The pediatrics of the soul** — the speaker's closing phrase for the whole area of soul care and divine training.
 
+///
+
 /// details | Practical Application
 
 
@@ -144,6 +150,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - Fathers: oversee the discipline in the home; mothers: discipline under the father's direction (the speaker's household instruction; the full teaching is promised for the next message).
 - Do not let your children "get away with" sin; discipline diligently, because that is what love does.
 - Let every decision about a child's education and training be governed by one question: does it further the holiness of God in their lives? Be willing to lose earnings to guard it — "never the other way around."
+
+///
 
 /// details | Memorable Quotes
 

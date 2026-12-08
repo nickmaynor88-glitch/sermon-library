@@ -71,6 +71,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - **Psalm 51 / Hebrews 10:17** — contrast drawn between David saying his sin was "ever before me" and God saying "I've forgotten him" of confessed sins.
 - **1 John 1:9** — "If we confess our sins, He's faithful and just to forgive us our sins and to cleanse us from all unrighteousness" — quoted near-verbatim as the closing verse.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -165,6 +167,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
   - Contrast: David said his sin was ever before him; God says of confessed sin, "I've forgotten him."
   - Final verse (1 John 1:9, quoted): "If we confess our sins, He's faithful and just to forgive us our sins and to cleanse us from all unrighteousness" — that is the work of the Spirit of God and the truth of God in our lives; "it will bring us back to Him over and over again."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -179,6 +183,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - **Conviction** — part of the Spirit's work is convicting the world of sin, righteousness, and judgment; without it no man would be saved (John 16:8, alluded; Acts 2:37).
 - **Confession and forgiveness** — the Spirit and truth bring confession; God is faithful to forgive and cleanse (1 John 1:9, quoted), and "it will bring us back to Him over and over again."
 
+///
+
 /// details | Practical Application
 
 
@@ -192,6 +198,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - Teach the simple verses to your children — the speaker's family habit: "He who knows the right thing to do and doesn't do it, sins," heard "a zillion times"; and regarding the family: "If you tell them, it'll happen."
 - Pursue the presence of God in ordinary places: your life, your marriage, your personal devotions.
 - Enter the Christmas season consciously: "It would be a shame if any of us did not feel the presence of God this Christmas."
+
+///
 
 /// details | Memorable Quotes
 

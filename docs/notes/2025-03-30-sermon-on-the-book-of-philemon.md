@@ -59,6 +59,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - **Ephesians 3:18-19** — Alluded to (reference not stated): being filled with the love that passes knowledge — knowing its breadth, length, depth, and height — so that love overflows and others are given "a cup of it."
 - **Romans 6** — Alluded to in the closing prayer: believers were "once slaves of sin, but set free," like Onesimus set free into the glorious grace of the Lord Jesus Christ.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -151,6 +153,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
   - Closing prayer: thankfulness for "this precious little book"; thankfulness for the Onesimuses — "we think of ourselves once slaves of sin, but set free" (cf. Romans 6), "and we're thankful that Onesimus was set free like us into the glorious grace of the Lord Jesus Christ"
   - Petitions: grow to be Philemons — those with a wonderful testimony for Christ, who refresh the hearts of the saints, who are willing not just to do what is required but "far, far more than that"; "let the grace of the Lord Jesus Christ be with every single one of our spirits"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -163,6 +167,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - **Compulsion vs. willingness** — "I didn't want to do anything without your consent, so that your goodness would not be as it were by compulsion, but by willingness" (Philemon 1:14). Even God's people are not to serve or give by compulsion: "don't put a dollar in the offering plate if you begrudge it… I love a cheerful giver" (2 Corinthians 8, as cited; cf. 2 Corinthians 9:7).
 - **Brotherhood in Christ** — "Christ in our relationships changes everything": the master-slave relationship is replaced by "no longer as a slave, but more than a slave, a beloved brother" (Philemon 1:15-16). Love binds believers together "in a wonderful and remarkable way," so that how Onesimus is treated is how Paul is treated.
 - **Grace** — "The grace of the Lord Jesus Christ be with your spirit" (Philemon 1:25) is "what produces everything that's of any value in us… nothing comes to us apart from this." Grace is the source and the closing word of the whole letter and sermon.
+
+///
 
 /// details | Practical Application
 
@@ -178,6 +184,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - Be filled with the love that passes knowledge (Ephesians 3:18-19 alluded to) so that it overflows and others are given "a cup of it."
 - End every conversation and effort with: "The grace of the Lord Jesus Christ be with your spirit" — for nothing of value comes apart from grace.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -188,6 +196,8 @@ Quotes are stitched from consecutive lines of the raw speech-to-text transcript;
 - "We can't pray for one another unless we think about one another."
 - "We will go low in service for one another." (In context: "the more we grow and learn about authority…")
 - "Christ in our relationships changes everything. It changes everything."
+
+///
 
 /// details | Transcript Completeness Notes
 

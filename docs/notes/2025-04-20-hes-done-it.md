@@ -61,6 +61,8 @@ source_file: He's Done It.md
 - The day of Pentecost: Peter preaches the gospel and 3,000 Jews come to Christ (cf. Acts 2).
 - The resurrection appearances — Ron's earlier message counted 14 references.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -151,6 +153,8 @@ source_file: He's Done It.md
   - "All we have to do is just come to the feast, because he's done it."
   - Closing prayer: thanksgiving to the Father for Jesus; "that Jesus has done it, it is finished, he has paid the price for our sins"; that every soul may know "they have a ticket for that feast, that they have a place at the table, because they have trusted in the Lord Jesus Christ."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -166,6 +170,8 @@ source_file: He's Done It.md
 - **Pericardial effusion / pleural effusion** — medical terms the speaker used: fluid gathering around the heart and lungs during great physical anguish; the "poured out like water" and the blood and water from the spear. (Transcript renders "pleural" as "plural.")
 - **The feast of the Lord** — the coming celebration of Christ's victory, to which the poor, the outcasts, and all nations are invited; missed only by unbelief.
 
+///
+
 /// details | Practical Application
 
 
@@ -176,6 +182,8 @@ source_file: He's Done It.md
 - Live as one with a ticket for that feast and a place at the table; extend welcome to the poor and outcasts, as the Lord does.
 - Do not let Christ be "just a sign passing on the highway of your life" — know Him.
 - Proclaim His righteousness "to a people yet unborn" (Psalm 22:31) — declare "He's done it."
+
+///
 
 /// details | Memorable Quotes
 

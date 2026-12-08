@@ -45,6 +45,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - **Luke 2:51 (with 2:52 paraphrased)** — "He went down with them to Nazareth and was submissive to them" — Jesus after the temple episode. The speaker also paraphrases the next verse: Jesus "grew… increased in wisdom and in stature and in favor with God and man," and asks how — answer: by this very submission to his mother and father.
 - **John 19:26-27** — Quoted in full: "Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, 'Woman, behold your son,' then he said to the disciple, 'Behold your mother,' and from that hour the disciple took her into his own home." Used as one of the very last things Jesus did before his death — honoring his mother by arranging her care even in the agony of the cross.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -130,6 +132,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
   - Thanksgiving for "the example that your Son gave us of how to honor, how to obey his mother."
   - Petition: "this week… help us to find opportunities to honor and to obey our parents… our physical parents and our spiritual parents as well."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -141,6 +145,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - **Mary's natural humanity** — Mary is honored by the Lord, yet the speaker stresses she is "not a holy Mary": "just a natural woman… a normal woman with all her shortcomings." Honor is due to her office, not to sinless perfection.
 - **Godly woman / godly mother (Proverbs 31)** — The composite portrait the speaker draws: precious above jewels; trustworthy; industrious; other-focused (family, then the poor and needy); prepared for the future; elegant; wise and kind in speech; a fearer of the Lord whose works praise her.
 - **Spiritual mothers (from the closing prayer)** — For those without godly biological mothers: godly women in the church who "come alongside… show tenderness… exemplify godly motherhood."
+
+///
 
 /// details | Practical Application
 
@@ -154,6 +160,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - Women: study Proverbs 31 as an aspirational model — "this is what I desire to be"; be industrious, kind in speech, wise, and a fearer of the Lord.
 - Everyone: this week, look for opportunities to honor and obey your physical parents and your spiritual parents (the closing petition of the prayer).
 - Those without godly mothers: give thanks for spiritual mothers God has placed in the church.
+
+///
 
 /// details | Memorable Quotes
 

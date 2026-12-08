@@ -60,6 +60,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - **Galatians 2:20** — "I have been crucified with Christ… it is no longer I who live, but Christ lives in me… the life I live I live by faith in the Son of God, who loved me and gave Himself for me."
 - **2 Timothy (chapter/verse not specified)** — Alluded to as describing the present culture: "lovers of self… consumed with vanity."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -117,6 +119,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
   - Victorious living: "the life that I'm going to go out there and live today, I'm going to live it by faith in the Son of God, who loved me and gave Himself for me"
   - Closing prayer: gratitude for these "tremendous truths," for grace and truth multiplied at PFF, for minds opened, for presenting our bodies as instruments of righteousness rather than of sin
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -128,6 +132,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - **Besetting sins** — Sins which "so easily entangle" (Hebrews 12:1); a universal condition for every believer that hinder Christian progress and must be laid aside and fought.
 - **Newness of life** — The purpose of being raised with Christ (Romans 6:4): "so that we might walk in newness of life" — demonstrated in the likeness of His resurrection (v. 5).
 - **Walking vessels of the Holy Spirit** — Every believer is filled with the Holy Spirit (Ephesians 1:13); the same Spirit that filled Jesus as a man fills believers.
+
+///
 
 /// details | Practical Application
 
@@ -143,6 +149,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - Live out the life already in you — God has put life, power, the Holy Spirit, and truth in you.
 - Live today by faith in the Son of God, who loved you and gave Himself for you.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -152,6 +160,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - "God says it's the truth. You're in Christ and His death is your death."
 - "Tell yourself the truth… whether you can figure it out or not, this is the truth of who you are and what you've become."
 - "God has put life in us… He's put power in us, He's put His Holy Spirit in us, He's put truth in us. Live it out."
+
+///
 
 /// details | Transcript Notes
 

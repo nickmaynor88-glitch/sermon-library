@@ -60,6 +60,8 @@ Transcript notes:
 - **Romans 5** — Referenced only as part of the "chain of verses" ("the highlights of Romans chapter 5, 6, 7, 8"); no specific verse from Romans 5 is read.
 - Allusions not cited by reference (noted for completeness, not quoted as sermons on these texts): "I've made you a new creature in Christ" (cf. 2 Corinthians 5:17); "I've sealed you with the spirit of God" (cf. Ephesians 1:13; 4:30). The speaker also notes the phrase "in Christ" is used thirteen times in Ephesians.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -120,6 +122,8 @@ Transcript notes:
   - For those present still in their sins, still slaves of sin, Christ not in them: "that even this day they will open their hearts to receive you as Lord and Savior"
   - For believers: let these truths grip the heart; glorify God in our bodies — "we need our feet to walk, our eyes to see, to have compassion upon others, to smile; our hands to do good; our minds to set our minds on things above… we need to claim them and glorify you with our bodies"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -133,6 +137,8 @@ Transcript notes:
 - **Identification (Ephesians 5:8)** — "I don't identify with who I used to be anymore; I identify with Christ, the light of the world, and I want to walk in the light."
 - **Sanctification** — The stated goal and result of this warfare: obeying sin less and Christ more "will be revolutionary… it will lead to our sanctification, and we'll become more and more holy unto God."
 
+///
+
 /// details | Practical Application
 
 
@@ -145,6 +151,8 @@ Transcript notes:
 - Glorify God in your bodies this week, specifically: feet to walk, eyes to see, have compassion, smile, hands to do good, minds set on things above.
 - Bible study habit (his own counsel for 1 Cor 9:27): look it up in your own Bible, make notes, underline it, call the verse to mind.
 - Pray for those still in sin — that "even this day" they open their hearts and receive Christ as Lord and Savior.
+
+///
 
 /// details | Memorable Quotes
 

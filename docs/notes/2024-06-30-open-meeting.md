@@ -58,6 +58,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
   - "Set our minds on things above" (cf. Colossians 3:2) — closing exhortation.
   - Daniel, Shadrach, Meshach, and Abednego in Babylon — mentioned only as background context for Jeremiah 27 (cf. Daniel 1).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -135,6 +137,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
   - (Context: the song sung that day — "Be a refuge amidst the slaughter"; the speaker's gloss: "sin is slaughtering," experienced in our lives, our homes, all around us.)
   - Final word: "May the Lord confirm the work of our hands, and may we set our minds on things above and know the joy that we are doing what he has sent us to do."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -148,6 +152,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 - **The purified bride** — The believer community as Christ's bride: the burden is "part of beautifying my bride… purifying my bride… burning off the dross."
 - **Purifying my bride** — God's stated purpose within trials: refining and beautifying His bride, with the sufferer invited to participate in what he cannot yet see.
 
+///
+
 /// details | Practical Application
 
 
@@ -160,6 +166,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 - Do the Father's work as your food: "My food is to do the will of him who sent me and to accomplish his work."
 - Set your minds on things above and find joy in knowing you are doing what He sent you to do.
 - Be a refuge amidst the slaughter — the song's theme, applied: sin is slaughtering, in our lives, our homes, and around us.
+
+///
 
 /// details | Memorable Quotes
 

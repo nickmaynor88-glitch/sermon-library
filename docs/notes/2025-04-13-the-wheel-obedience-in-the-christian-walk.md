@@ -40,6 +40,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - **Romans 12:1-2** — "Present your bodies as a living and holy sacrifice, acceptable to God… do not be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what the will of God is." We know the will of God by obeying Him.
 - **The Lord's Supper** (alluded to, no verse cited) — "Break the bread and drink the wine and enjoy the salvation that we've been given" — used to show that none of us would be here except someone witnessed to us.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -98,6 +100,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
   - The Wheel is not just a tool: being obedient to Christ is "the very heart of the walk with Christ" — it is how we show our love for Christ.
   - Final charge: live out this wheel, entrust these truths to others, and above all be obedient to His word, to His person, to His work — to Christ.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -108,6 +112,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - **Obedience** — The final and most important spoke. It is the requirement and evidence of love for God (John 14:21), the way we know the will of God (Romans 12:1-2), and the only way the center of Christ stretches out effectually in the world.
 - **Discipleship / Reproduction** — "We were born to reproduce" (Trotman's sermon title, quoted by Byrd): entrusting the things of the Word of God to faithful men and women who will teach others also (2 Timothy 2:2, alluded to).
 - **Versatility of the Wheel** — The design can be adapted: spokes rearranged or emphasized per audience. Byrd changed "fellowship" to "church" after studying that the verses quoted are about the church.
+
+///
 
 /// details | Practical Application
 
@@ -121,6 +127,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - Share your testimony and the gospel: be excited about it, let it come up in "weird conversations with strangers," and examine yourself when you stay silent — asking who you are actually obeying if you keep your mouth shut.
 - Present your bodies as a living and holy sacrifice: obey in every area — Word, prayer, church, witnessing — for your walk to be straight and right. You cannot move forward in Christ without obeying Him.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -129,6 +137,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - "Obedience is a requirement for us to love God. If you're not obedient to his commands, you are not in love with your Savior."
 - "Your walk in Christ does not move one inch forward without presenting your bodies as a living and holy sacrifice in obedience to Christ."
 - "Obey Christ and share the gospel. Don't obey the devil and keep your mouth shut."
+
+///
 
 /// details | Transcript Notes
 

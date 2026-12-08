@@ -38,6 +38,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - **Zephaniah 3** — cited by the speaker: "this Jacob that Zephaniah 3 says that he rejoices around" — used to show the God who rejoices over Jacob is the same God who showed mercy to the Gentiles through His Son.
 - **Romans 11:33–36** — the closing doxology ("O the depth of the riches…"), used to end the chapter and the message.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -92,6 +94,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
   - Prayer themes: confessing our ignorance ("what knowledge we would have… seems so shallow" that we could not brag about it); thanksgiving for the "lavishness of grace" poured out because of the unbelief of Israel, "the apple of Your eye"; the reminder that we have been grafted in and thrown into the same lot as God's chosen people; God will finish what He promised to us through our faith in the Lord Jesus Christ.
   - Benediction: "May we go out this morning aware. More aware. Than we were. Of how gracious You've been to us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -103,6 +107,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - **Kindness and severity (Rom. 11:22)** — severity toward those who fail; kindness toward believers, "provided if we continue in His kindness. Otherwise, you too will be cut off."
 - **"All Israel will be saved" (Rom. 11:26–27)** — the Deliverer comes from Zion, banishes ungodliness from Jacob, and this is God's covenant: "when I take away their sins."
 
+///
+
 /// details | Practical Application
 
 
@@ -113,6 +119,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - Portray the light of Christ, so that Israel "also may now receive mercy."
 - Remember you were not always a believer — it was God's mercy that grafted you in.
 - Go out "more aware… of how gracious You've been to us."
+
+///
 
 /// details | Memorable Quotes
 

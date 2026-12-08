@@ -48,6 +48,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Isaiah (passage not identified)** — "We read about that gift this morning in Isaiah. God coming to His own people." The speaker does not state the chapter/verse; the following words ("I've come down to bind your heart to mine. Receive me") read like hymn/chorus language rather than the Isaiah text itself, and the transcript is garbled here.
 - **"Come to me"** — appears in a broken passage ("his offer come come to me") amid the theme of a rejected gift; the intended citation is unclear and is not listed as a reference.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -103,6 +105,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
     - "Whoever loves the Father loves the child that is born of Him"
   - Closing charge: "Christmas is Christ Jesus coming into the world to save sinners, to save us" — continue in worship; the service ends with a closing Christmas carol
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -113,6 +117,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Justification as a gift** — cited to Romans 3:24; salvation is "not of yourselves... it is the gift."
 - **New birth** — Christ was born into the world "to enable us to be born again into the spiritual realm"; His birth is the catalyst for our regeneration and for the eternal Christmas (heaven).
 
+///
+
 /// details | Practical Application
 
 
@@ -122,6 +128,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - Love one another just as Christ loved us — Christmas is meant to provoke love, not mere sentiment.
 - Receive the gift rather than reject it; rejoice that by grace you have accepted it.
 - Value the gatherings, traditions, and cards that bring family and friends together — Christmas "has a way of bringing people together."
+
+///
 
 /// details | Memorable Quotes
 

@@ -61,6 +61,8 @@ Notes on source and completeness:
 - **2 Corinthians 5:7 (alluded, no verse given)** — "We walk by faith and not by sight."
 - **1 Timothy 6:12 / 2 Timothy 4:7 (alluded, no verse given)** — "Fight the good fight of faith," in the closing prayer.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -164,6 +166,8 @@ Notes on source and completeness:
   - The week's thought (transcript garbled; sense as given): consider "the wickedness of our own eyes" and "the gift that God has given us in spiritual eyes," and aim "to be a pleasure to the eyes of our God this week"
   - Closing prayer (largely garbled from "raise up our lungs" onward): thanks for "the enabling power of the Spirit of God"; "let us remember when we pray for our young people... the battle is strong with the lust of the eyes" (transcript garbled); "let us not be fools... let us flee... turn to Thee"; "bless Thee in the precious name of the Lord Jesus Christ, amen" — the final spoken line is unintelligible in the transcript
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -177,6 +181,8 @@ Notes on source and completeness:
 - **The Nazarite vow / the true source of strength** — Samson's strength "wasn't his hair"; the secret was covenant relationship with the Lord — "the Lord had left him... the Lord was His strength. The Lord is our strength."
 - **Sowing and reaping** — Galatians 6:7: "whatever one sows, that will he also reap... the one who sows to his flesh will from the flesh reap corruption." Samson "is about to reap what he has sown."
 
+///
+
 /// details | Practical Application
 
 
@@ -189,6 +195,8 @@ Notes on source and completeness:
 - Remember "when we pray for our young people" — "the battle is strong with the lust of the eyes" (transcript garbled; sense as given). Even older believers can "make fools of themselves."
 - Do not be deceived: "God is not mocked. Whatever one sows, that will he also reap."
 - Close as the prayer closes: "let us not be fools... let us learn, let us remember, let us flee, let us turn to Thee" — walking by faith and not by sight, "setting our minds on the Spirit of God, living righteously."
+
+///
 
 /// details | Memorable Quotes
 

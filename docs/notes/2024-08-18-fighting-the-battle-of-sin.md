@@ -62,6 +62,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - Self-righteousness "like filthy rags" attributed to Isaiah — likely Isaiah 64:6.
 - Life "burned up… saved as by fire" at the judgment seat of Christ — likely 1 Corinthians 3:15.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -135,6 +137,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
   - The ask: commit "to engage in the battle in the way that we've never engaged before" — "May the Lord bind our hearts together to fight this battle together."
   - Closing prayer: for open eyes and ears, for the church to grow and mature.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -150,6 +154,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - **Reviler (speaker's definition)** — "Someone just tears someone down… even if it's the truth."
 - **Freed from sin** — The phrase Paul uses three times in Romans 6; the teaching's goal is to get believers "out of jail" — no longer prisoners of lust, tongue, or indifference.
 
+///
+
 /// details | Practical Application
 
 
@@ -164,6 +170,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - Make the Romans 7 commitment: "Lord, I want to deal with the sin that is dwelling in me" — unthankfulness, unkindness, uncontrolled eyes and tongue, sins of omission.
 - If justified, want what this teaching offers: transformation, bearing Christ's image, becoming the good spouse/parent/friend you want to be — and commit to fight "the way we've never engaged before," together with the church.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -172,6 +180,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - "The truth is useless, useless, useless unless we do something with it."
 - "Justification saves us from sin… sanctification is the battle that saves us from self."
 - "Justification is the doorway to sanctification. And if you don't go through that second door, you haven't been through the first door either."
+
+///
 
 /// details | Transcript Notes
 

@@ -58,6 +58,8 @@ source_file: The Crisis of Authority pt. 1.md
 - **The Lord's table emblems** — In the closing prayer: "this loop [loaf] and this cup remind us that in your holiness you've made a way for us to come through the blood of your son."
 - **An "elsewhere" teaching on praying at all times** — The transcript here is garbled ("we aren't always to pray… taking that literally… praying at all times"); likely a reference to praying without ceasing, but the speaker does not cite it clearly.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -151,6 +153,8 @@ source_file: The Crisis of Authority pt. 1.md
     - Renewed mention of abortion and the trafficking of human lives: "give us a passion to fight this evil."
     - "In Jesus' name, amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -163,6 +167,8 @@ source_file: The Crisis of Authority pt. 1.md
 - **First-fruit giving (vs. tithing)** — The church does not teach tithing because "the law has been superseded." Instead: set aside and save as one prosperes on the first day of the week (1 Cor 16:2); take the Lord's part first of all gains; give according to prosperity, purposed in the heart, cheerfully (2 Cor 9:6-8).
 - **Stewardship** — Seeing ourselves as stewards who live dependently upon the Lord; giving must never be grudging, under compulsion, or by pressure — "God loves a cheerful giver."
 - **The evil one / the evil system** — "The whole world lies under the power of the evil one" (1 John); believers are under attack from evil and an evil system, so deliverance from evil ("the evil one") is a priority of prayer, coupled with active opposition — tearing down the high places that exalt themselves against God's holiness.
+
+///
 
 /// details | Practical Application
 
@@ -178,6 +184,8 @@ source_file: The Crisis of Authority pt. 1.md
 - Shut off media, internet, TV, and music that encroach with evil, and devote the attention gained to tearing down high places.
 - Support missionaries: pray for and financially partner with Jacob Johns' ministry bringing comfort and the gospel to the dying in India.
 - Pray for speakers and teachers: sensitivity to the Holy Spirit, and that the Lord would bring the passages and words His people need.
+
+///
 
 /// details | Memorable Quotes
 

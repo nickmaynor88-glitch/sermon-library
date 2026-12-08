@@ -61,6 +61,8 @@ source_file: Easter Sunday Sermon.md
 - **The Lord's Supper** — "We were able to break this loaf and drink this cup" (alludes to the ordinance, 1 Corinthians 11 / Luke 22; no citation given).
 - **Revelation 11:15** — The closing hymn: "The kingdom of this world is become the kingdom of the Lord and of His Christ... King of kings."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -134,6 +136,8 @@ source_file: Easter Sunday Sermon.md
   - The salvation call — "confess with my mouth Jesus as Lord and believe in your heart that God raised him from the dead; thou shalt be saved" (Romans 10:9 alluded to).
   - Closing hymns — "Low in the grave he lay... he arose a victor"; "I serve a risen Savior"; "Alleluia, the kingdom of this world is become the kingdom of the Lord and of His Christ... King of kings." Ends "Alleluia. Amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -144,6 +148,8 @@ source_file: Easter Sunday Sermon.md
 - **The power of the resurrection directed toward you (Ephesians 1)** — Paul's prayer that believers know resurrection power available "24-7," empowering the Christian life.
 - **Resurrection victory** — The risen Christ appears to remove specific human states: despair (Mary Magdalene), confusion (Emmaus), fear (the locked room), doubt (Thomas), and failure (Peter).
 - **The bodily resurrection** — A future perfect resurrected body in which present scars are gone (1 Thessalonians 4; 1 Corinthians 15).
+
+///
 
 /// details | Practical Application
 
@@ -156,6 +162,8 @@ source_file: Easter Sunday Sermon.md
 - Your failures are not final — "I'm greater than your failures"; the work Christ started in you he will finish.
 - Be saved: "confess with my mouth Jesus as Lord and believe in your heart that God raised him from the dead."
 - End where John ended — falling at his feet.
+
+///
 
 /// details | Memorable Quotes
 

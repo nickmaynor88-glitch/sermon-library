@@ -46,6 +46,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **Daniel, Ezra, Nehemiah** — Named as men who "saw themselves as sinners amongst sinful people even though God had called them."
 - **Non-scriptural references mentioned:** Roe v. Wade; Griswold v. Connecticut; "Righteous among the nations" (Holocaust honor); PFF (the local congregation); Pembroke Hardware; "Uncle Brian"; Kevin (construction); 585 Pine Lake Park.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -121,6 +123,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **Closing**
   - The transcript ends abruptly mid-sentence ("I got to save them to les d") — the conclusion is incomplete.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -130,6 +134,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **God's glory** — God receives the glory due Him because "God sent his best"; His Son "was the only man to get it right. The only man."
 - **Resisting the devil** — Submission to God first ("Submit yourselves therefore to God"), then resistance: "resist the devil and he will flee from you" (James 4:7). Believers "don't fight the devil," they resist him while living by the word of God.
 - **Righteous among the nations** — The title given to gentiles who saved Jews during the Holocaust (used as a historical illustration, not a biblical term as presented).
+
+///
 
 /// details | Practical Application
 
@@ -145,6 +151,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - Do not neglect meeting together; the people you talk to ought to be in the church, "all the more as you see the day drawing near."
 - Study the Manasseh/Jeremiah connection as a pattern of national judgment.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -153,6 +161,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - "The foundation of this stronghold, any stronghold that opposes God is what? Sin. It's rooted and bound in sin."
 - "Jesus destroyed death so that you and I would not breathe our last without hope."
 - "I'm 61 now. I need to pray all the time... this verse reminds me why. So I don't lose heart."
+
+///
 
 /// details | Transcript Notes
 

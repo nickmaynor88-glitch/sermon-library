@@ -45,6 +45,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - **Passover / the death of the lamb / the Lamb of God (alluded to)** — In the typology section: Egypt is the world, God calls Israel out by a mighty work, the Passover lamb is a picture, and "the church… is brought out of the world by the death of the Lamb of God." No specific citation given.
 - Note: the speaker's mention of his own reading plan (Genesis through Exodus, "the law of the firstborn," into Leviticus) is personal anecdote, not exposition of a passage.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -92,6 +94,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
   - Thanks that God gives the church as fellowship, encouragement, and a group in whom our children can be entrusted.
   - Petition: help us be discerning, see where there is uncleanness and cast it out, purify ourselves into a more sanctified church that is greater light and greater truth in this world.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -100,6 +104,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - **Israel and the church** — "We are not Israel, we're not the nation of Israel. We have not replaced Israel. But spiritually, we are on par with Israel. We are children of Abraham, just as Israel was physically."
 - **Separation from the world** — Being distinct not by artificial outward markers, but by following different laws of God: different pursuits, love, practices, and speech. "We should look different simply because we… are following different rules."
 - **Influence** — The world always influences us, so God kept Israel distinct from the nations to protect their faithfulness; believers are to influence one another (inside the church) rather than be shaped by those outside God's people.
+
+///
 
 /// details | Practical Application
 
@@ -111,6 +117,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - Practice integrity and honesty in all your dealings; let your speech be salt and light, and call one another to be separate.
 - Use the church for mutual encouragement, fellowship, and even entrusting one another's children (from the closing prayer).
 - Don't pass judgment on one another or put a stumbling block or hindrance in a brother's way (Romans 14:13, from the opening).
+
+///
 
 /// details | Memorable Quotes
 

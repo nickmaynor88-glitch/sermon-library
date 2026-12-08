@@ -64,6 +64,8 @@ Transcript notes:
 - **Ephesians 2 (alluded to, from prior teaching)** — "We've talked about how God made the two men one… He did it in Christ through the gospel" (cf. Ephesians 2:14–16).
 - **Acts 13 (mentioned, not read)** — Named as the passage showing "a way for people to leave a local body and move to something else"; Scott says, "we won't get there… but you'll have to look at that."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -149,6 +151,8 @@ Transcript notes:
   - Acknowledgment: God has made His Son the head; "we are all arranged parts in the body, your bride."
   - Petition: to grow "a little bit closer in knowing you" and in "knowing what our part is to play in your glorious church."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -160,6 +164,8 @@ Transcript notes:
 - **Living stones / a spiritual house (1 Peter 2)** — Believers, as they come to the living stone rejected by men but chosen and precious by God, are themselves being built up as living stones into a spiritual house — placed by God, not removed by human preference (the Jenga critique).
 - **Perfected by a single offering (Hebrews 10:14)** — "For by a single offering he has perfected for all time those who are being sanctified" — the basis on which Gentiles become partakers of the promise; the new covenant writes God's laws on hearts and minds and remembers sins no more.
 - **The body of sin** — The present condition in which every member of the body lives, making submission to the head difficult: "it will be difficult because we all live in the body of sin. None of us have arrived."
+
+///
 
 /// details | Practical Application
 
@@ -175,6 +181,8 @@ Transcript notes:
 - "Take every thought captive and make it obedient to Christ" (2 Corinthians 10:5).
 - Younger ones especially: learn your place — "starting at your toe is a good place to start."
 - Keep searching the unsearchable riches of Christ together — expect new thoughts about Christ around the table.
+
+///
 
 /// details | Memorable Quotes
 

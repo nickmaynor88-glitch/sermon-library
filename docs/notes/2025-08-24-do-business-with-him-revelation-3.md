@@ -53,6 +53,8 @@ source_file: Do Business with Him (Revelation 3).md
 - The gold covering the ark of the covenant — speaking of God's deity/righteousness (from the morning message).
 - "A burning coal on your altar" (cf. Isaiah 6).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -106,6 +108,8 @@ source_file: Do Business with Him (Revelation 3).md
   - We will know our relationship with God is growing "when our relationship with each other is growing as well."
   - Closing prayer: the same Word that exposes and lays us bare before God also invites us to be transformed by it — power to change us, heal us, make us like His Son, and transfer us from the kingdom of darkness into the kingdom of His Son.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -118,6 +122,8 @@ source_file: Do Business with Him (Revelation 3).md
 - **Eye salve** (Revelation 3:18) — divine enlightenment; the "directions of the spiritual ointment" are inspired scripture (2 Timothy 3:16), applied through transformation (Romans 12:2).
 - **Divine discontentment** — the speaker's coinage (also floated "divine disillusionment"); a godly dissatisfaction with one's lukewarm state, modeled by Paul — "I haven't arrived yet."
 - **"Relationships define us"** — the announced theme of the coming weeks: what I am in the eyes of the world and the church, my accomplishments and goals — and above all what I am in the eyes of my wife, children, and those closest to me.
+
+///
 
 /// details | Practical Application
 
@@ -132,6 +138,8 @@ source_file: Do Business with Him (Revelation 3).md
 - Expect changed perception: as God works in your heart, you will see your wife, husband, children, and parents differently — the difference is in you, not necessarily in them.
 - Measure growth in your relationship with God by growth in your relationships with others (closing prayer).
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -140,6 +148,8 @@ source_file: Do Business with Him (Revelation 3).md
 - "I find you lukewarm, and it sickens me. I will spit you out of my mouth."
 - "This book is the book of all books of relationships. That's all it's about: our relationship with God, our relationship with one another, and the sin that mars it."
 - "Lord, I'm too lukewarm. I don't want to live my life like this. I want to be a burning coal on your altar."
+
+///
 
 /// details | Transcript Notes
 

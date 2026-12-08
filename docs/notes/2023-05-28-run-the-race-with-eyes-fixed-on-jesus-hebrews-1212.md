@@ -50,6 +50,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - **"In the last days… difficult times / terrible times (NIV)"; "men will be lovers of…" (self/stuff, money, pleasure)** — The three marks of the last days (2 Tim 3:1–4 wording). The transcript renders the first as "lovers of stuff," which appears to be a transcription error for "lovers of self."
 - **Sung refrain "If you love me…"** — Used as the acid test: if that love is true, the proof is responding to the Lord's word (echoes John 14:15 wording). Delivered as a sung refrain, not a cited verse.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -119,6 +121,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
   - "Let us get rid of some weight. Let's deal with the sin. Let's get our eyes… on Jesus" (closing sentences garbled in transcript).
   - Prayer: that every man, woman, young person, and child would desire to run the race; "we are not our own"; lives put on the altar, running "for your glory… because you love us and gave yourself for us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -133,6 +137,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - **The adversary** — The devil as "roaring lion" (1 Peter 5:8), the arch-enemy of every child of God, "seeking to knock you out of the race."
 - **The Lord's Supper as vision-restorer** — The breaking of bread and the cup as the appointed means by which "our vision [is] restored" and Christ becomes a spiritual reality ("eat my flesh").
 
+///
+
 /// details | Practical Application
 
 
@@ -146,6 +152,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - Counsel is found in the Word: "you want counsel? You better study the word of God" (with others helping you do that).
 - "Let us" — press toward unity with other believers; every church is a mixed multitude, and everyone is called to get on board.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -156,6 +164,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - "Let us all get on board and face the agony of life."
 - "If that doesn't restore our vision, nothing else will."
 - "My goal is so that I can lay my life on the altar for Jesus Christ."
+
+///
 
 /// details | Transcript Quality & Omissions
 

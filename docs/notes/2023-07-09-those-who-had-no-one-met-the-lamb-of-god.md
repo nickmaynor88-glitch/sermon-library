@@ -42,6 +42,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - **Romans 8:1** — "There is now no condemnation for those who are in Christ Jesus" — the closing anchor of the talk.
 - **"Lamb of God" / "King of kings and Lord of lords"** — Titles used repeatedly by the speaker; no specific reference cited.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -85,6 +87,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
   - "There is now no condemnation for those who are in Christ Jesus" (Romans 8:1).
   - "You and I have the only someone that we need for our eternal problems, our eternal issues. And thank God He's been provided for us."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -93,6 +97,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - **The Lamb of God** — The speaker's emphasis for this talk: Jesus came to Bethesda not as King of kings and Lord of lords, but as "he that would take his infirmities on himself"; the Lamb is present to the broken, and there is something worse than sickness.
 - **"I have no one"** — The honest recognition that no human can help (no one to pick you up and put you in the water); the speaker says every saved person has said these truest words.
 - **No condemnation (Romans 8:1)** — The settling word for the believer at the end of the rope: "there is now no condemnation for those who are in Christ Jesus."
+
+///
 
 /// details | Practical Application
 
@@ -103,6 +109,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - In the crucible of life — sickness, despair, "the end of our rope" — go to Romans 8:1 instead of fear over past sin.
 - Let affliction remind you of your sin and drive you to mercy, not condemnation — "if I didn't have Him, if you didn't have Him, that's where you'd be in life."
 - Rest in the provision: the only someone needed for eternal problems "has been provided for us."
+
+///
 
 /// details | Memorable Quotes
 

@@ -54,6 +54,8 @@ Alluded to (no citation given in the transcript):
 - **Ephesians 5:21** — "Submit yourselves one to another."
 - **1 Peter 2:5** — Believers as "living stones" built into a holy temple.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -112,6 +114,8 @@ Alluded to (no citation given in the transcript):
   - Growing in love — men, women, young people, children, marriages, and families all need to grow up
   - Closing: 29 wonderful years; thanking God for the little gathering at PFF; the transcript's closing words are garbled ("God to God. Thank God.")
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -123,6 +127,8 @@ Alluded to (no citation given in the transcript):
 - **Grace as oil (the speaker's illustration)** — Grace destroys the friction of life together; without it, friction produces heat — anger, resentment, all kinds of stuff that heats our hearts up until they seize and the whole thing breaks down.
 - **Righteousness vs. godliness** — Obedience has to do with what is outward (feet); godliness has to do with what is inward (what we are); the elder son had outward righteousness with an ungodly heart.
 - **The chief shepherd and shepherds** — Christ does not leave the flock alone; he places shepherds over us who keep watch over our souls (Hebrews 13:17; cf. Hebrews 13:20, 1 Peter 5:4).
+
+///
 
 /// details | Practical Application
 
@@ -137,6 +143,8 @@ Alluded to (no citation given in the transcript):
 - Make time for the word: slow down, stop, take time — "man should not live by bread alone."
 - Ask for grace daily — be oiled against friction, anger, and resentment.
 - Pray "Lord, grow me… here I am, I'm putting my life on the altar for you"; aim to be like Christ on your deathbed, not still an infant in Christ.
+
+///
 
 /// details | Memorable Quotes
 

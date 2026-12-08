@@ -50,6 +50,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
   - The fruit of the Spirit listed as "love, joy, peace, patience, gentleness, self-control" (Galatians 5:22-23 pattern).
   - "Christ plucked us out of this world, brands out of the fire" and "transferred us out of the kingdom of darkness into the kingdom of the Son."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -117,6 +119,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
   - As two or three gather and learn to walk like Him and love like Him, others will see it — and they'll say: "Wow. That is interesting. That's mysterious. There's something otherworldly about that." They will want to know the secret of our lives: "we are the church of the living God."
   - Prayer: thankfulness for being made part of His bride; the enemy constantly tries to divide us and make us fall in love with something else besides His church; "it really is the only thing that we should love on the face of this earth"; let us love one another and reflect His love, power, and ways.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -131,6 +135,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - **The rock and the manna (Exodus types)** — the smitten rock = Christ stricken for our sins, living waters = the filling of the Holy Spirit/Christ; the manna = Christ the bread of life, eaten by faith (with Augustine: "when we believe, we eat of Christ").
 - **Spoiling the type** — Moses striking the rock a second time instead of speaking to it (in anger and frustration) destroyed the picture of Christ being stricken only once; it cost Moses the privilege of leading the people into the promised land.
 - **Gathering in the name** — the simplest formula for a church: two or three gathered in the name of the Lord Jesus Christ, and "there I am in their midst." "It's the name of Jesus that unites us. Every other name divides us."
+
+///
 
 /// details | Practical Application
 
@@ -149,6 +155,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - Pray for the hard against the gospel (Wendy's family, with many physical problems) and keep the departing travelers in prayer.
 - Build your schedule around the 30th anniversary weekend, November 7-10.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -157,6 +165,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - "That's the simplest formula for a church that could possibly exist. There it is. There's a church. There's a church right there. Two or three. Gathered in the name of the Lord Jesus Christ."
 - "Frustration will come out of our flesh. Gentleness and love and care can only be produced in us for one another… by the energy of the Holy Spirit."
 - "I thought I had died and gone to heaven."
+
+///
 
 /// details | Transcript Notes
 

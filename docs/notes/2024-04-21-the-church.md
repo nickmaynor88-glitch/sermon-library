@@ -44,6 +44,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
   - The book of Ephesians generally, for the church's metaphors (temple/building, body, bride).
   - The loaf and the cup (the Lord's Supper) — observed by the guest couple, but no verse cited.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -118,6 +120,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
   - Every Sunday they should lay their lives on the altar again for Him, when they realize what it took to build that church.
   - Closing prayer: thanks for the glorious truths concerning His church; they at PFF are part of the one true church of God; thankfulness for every brother and sister around the globe who are true believers — recognized as God's children, received as becometh saints, all who are in fellowship and walk worthy of the calling; thanks for being brought into His church.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -131,6 +135,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - **Sanctified / saints by calling** — From Paul's address to the church at Corinth: set-apart ones called out, together with all who in every place call on the name of the Lord Jesus Christ.
 - **Living stones** — Believers in Christ are the stones of His church (John 7:37-39; the "build" language of Matthew 16:18).
 
+///
+
 /// details | Practical Application
 
 
@@ -143,6 +149,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - Every Sunday, lay your lives on the altar again for Him, remembering what it took to build the church.
 - Self-examination (as stated in the sermon): if you do not have the Spirit of God, you do not belong to Christ.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -151,6 +159,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - "His name unifies us. Every other name divides us."
 - "The place doesn't matter. The name means everything."
 - "Every Sunday we should lay our lives on the altar again for him, when we realize what it took to build that church."
+
+///
 
 /// details | Transcript Notes & Gaps
 

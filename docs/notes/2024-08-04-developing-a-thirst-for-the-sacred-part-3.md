@@ -53,6 +53,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - **Proverbs (allusion)** — "Pride goes before a fall," used against the "maverick" Christian. Alluded to without explicit citation.
 - **Romans 5–8 (whole block)** — The speaker insists these four chapters must be "under our belts" for any consistent growth in godliness; Romans 6 is the focus of the next session.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -169,6 +171,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
   - Next session (after an open Sunday — the speaker will be away for two weeks): Romans 6 from a personal perspective — how its truths help us fight the personal battle of sin
   - Closing prayer: thanks for the call to sanctification; to put our lives on the altar, yield to His Spirit, and be molded into the likeness of Christ; "that we might develop this thirst, this hunger for the sacred… that would make us sanctified, not just judicially, but practically as well"
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -183,6 +187,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - **The faith of obedience** — Paul begins and ends Romans with it; placing faith in Christ = placing ourselves under the lordship of Christ.
 - **The coin (illustration, not doctrine)** — Justification and sanctification are two sides of one coin; a one-sided coin (justification without holiness) is no gospel at all and will not enter the pearly gates.
 
+///
+
 /// details | Practical Application
 
 
@@ -196,6 +202,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - Put your life on the altar and yield to the Spirit, allowing God to mold you into the likeness of His Son.
 - Prepare for the next session: fighting the personal battle against sin, from a personal reading of Romans 6.
 - Self-examination without self-deception: "If I don't see it, if I don't think I've got it, I'm deceived."
+
+///
 
 /// details | Memorable Quotes
 

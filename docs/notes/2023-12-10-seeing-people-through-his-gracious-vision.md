@@ -47,6 +47,8 @@ Notes on the transcript:
 - **John 21:15–17** — Cited as John 21 verse 15: after breakfast, three times "Simon, son of John, do you love me?"; "Tend my lambs / Shepherd my sheep / Tend my sheep."
 - **Alluded imagery: wolves in sheep's clothing** — The speaker's metaphor ("this cloak… wolves and sheep's clothing") for evil covered by good works; no verse cited (cf. Matthew 7:15).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -111,6 +113,8 @@ Notes on the transcript:
   - The speaker's rendering of Jesus' words: "I kept My vision, My gracious vision. I prayed for you."
   - Closing: "May we pray for each other more so."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -122,6 +126,8 @@ Notes on the transcript:
 - **Learned evil / chains** — The speaker's phrasing for sin one lets linger, justifies, and learns, until "you are in chains."
 - **Anger and righteousness** — "The word of God says" anger "does not accomplish the righteousness of God" (alluded; the passage is not named in the transcript).
 
+///
+
 /// details | Practical Application
 
 
@@ -131,6 +137,8 @@ Notes on the transcript:
 - Teach obedience with more than words — show people what obedience looks like; "teach them to observe."
 - In irritating moments — a coworker, a child who forgot again — remember "lo, I am with you always."
 - "May we pray for each other more so" — pray for one another more.
+
+///
 
 /// details | Memorable Quotes
 

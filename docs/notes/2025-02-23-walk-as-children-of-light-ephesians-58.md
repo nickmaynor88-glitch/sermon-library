@@ -89,6 +89,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - **Romans 10:13** — "Whosoever shall call upon the name of the Lord shall be saved" — the speaker did not know this verse when he first cried "Lord, save me," but he did it anyway.
 - **Joel 2:25** (alluded to; transcribed as "the years that the Lucas have eaten") — God cancels out the years the locusts have eaten and gives a new story.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -178,6 +180,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
   - "Let that be our portion: to be pleasing to him" — that is the celebration of being a child of the light.
   - Closing prayer: thanks for the emblems, the Word spoken in their midst, the present Lord; his death, resurrection, and the filling of the Holy Spirit; that our lives may be a sweet aroma to those still in darkness, that they may desire to know the Lord and Savior.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -189,6 +193,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - **Two families** — Children of light vs. children of wrath / sons of disobedience / children of the devil (Ephesians 2:3; 1 John 3:10); distinguished by fruit. Everyone serves and obeys somebody — Christ or Satan.
 - **Walk** — The practical outworking of doctrine in Ephesians 4–6 (walk worthy, in love, in light, wisely). "Good doctrine should always change the way we walk."
 - **Pleasing the Lord** — The passion and ambition of a true child of light (Ephesians 5:10; 2 Corinthians 5:9); impossible on our own strength, enabled by the Spirit working in us (Hebrews 13:20–21, alluded to).
+
+///
 
 /// details | Practical Application
 
@@ -202,6 +208,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - Let the love of Christ control you; use the loaf and the cup (communion) to have your heart drawn out in love to Him afresh.
 - Live mindful of the judgment seat of Christ: no cup of water, kind word, or thought that pleased Him is forgotten or unrewarded.
 - Cultivate the passion, "trying to learn what is pleasing to the Lord" (Ephesians 5:10).
+
+///
 
 /// details | Memorable Quotes
 

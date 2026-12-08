@@ -35,6 +35,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - **Romans 14** (chapter) — Returned to at the close: "I'm not going to sacrifice life just because there is weakness in faith" (applied to the hypothetical of attending a church with diminished life).
 - **Allusion at the open (book not named)** — "Don't you go to the house and eat with them, don't socialize with them, keep a distance yourself from those people" — echoes 1 Corinthians 5:11, which is named later in the message; the speaker does not cite the reference at the opening.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -84,6 +86,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
   - Not judgmental but wise; setting good examples; wisdom to judge evil to be evil and good to be good; a spirit of love and acceptance
   - Discernment for family members and precious friends "caught up in so much junk," while sensing fellow brothers and sisters in Christ
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -92,6 +96,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - **Witness for vs. witness against** — The church's identity should be defined by what it witnesses for (Christ and the truth) more than what it witnesses against (error and differences); "our witness for the truth must be greater than our witness against error."
 - **Eagle eye of condemnation** — A disposition that fixates on and focuses upon others' differences, producing contempt and disdain (Groves's warning to Darby).
 - **Areas of conscience** — Non-essential matters on which believers differ (days, meat, wine, TV, dress) that must not be made into church-wide issues or imposed on others.
+
+///
 
 /// details | Practical Application
 
@@ -104,6 +110,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - Look for opportunities to encourage and teach brothers and sisters — share the passages of Scripture that have helped you (e.g., in marriage or child-rearing).
 - Don't impose areas of conscience (media, dress, food, days) on others, and don't let the most legalistic person in the assembly set the standard for everyone.
 - Pray for balance: separation from evil without isolationism; not judgmental but wise; good examples; a spirit of love and acceptance; discernment for family and friends caught up in the world.
+
+///
 
 /// details | Memorable Quotes
 

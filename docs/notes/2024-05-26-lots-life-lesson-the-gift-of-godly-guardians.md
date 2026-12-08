@@ -67,6 +67,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - **"Seek first the kingdom of God and His righteousness" (alluded to, not cited)** — parallel Matthew 6:33.
 - **The devil showing Jesus all the kingdoms of the world (alluded to, not cited)** — the wilderness temptation; parallel Matthew 4:8–10 / Luke 4:5–8.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -157,6 +159,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
   - Don't forsake godly guardians — learn from them, imitate them, and the Lord will bless you in your life.
   - Closing prayer begins (transcript garbled from this point).
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -164,6 +168,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - **True blessing** — "Living a peaceful and quiet life in obedience to God. Receiving whatever God gives us, but pursuing God, not pursuing this world." Not primarily material gain.
 - **Blessing, Old Testament vs. New Testament** — In the Old Testament, God's blessing is often seen in physical possessions (flocks, herds, wealth); in New Testament Christianity it is not necessarily so, and often resulted in loss of the world's goods. Relationship with God remains the most valuable thing in both.
 - **Spiritual maverick** — One who is out on their own, apart from God-ordained headship and guardianship; the speaker asserts there is no New Testament/biblical concept of one (even the apostles were subject to one another).
+
+///
 
 /// details | Practical Application
 
@@ -177,6 +183,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - Husbands and wives: guard and nurture each other's hearts (fellow heirs and helpmeets).
 - Church members: submit to one another out of reverence for Christ — hold one another accountable, protect one another from poor decisions, and share resources.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -185,6 +193,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - "Lot separated physically from his spiritual father, but more importantly, he forsook the spiritual principles that Abraham had lived by."
 - "You may think that it will result in a greater life, but it results in misery."
 - "True blessing, what blessed truly means, is living a peaceful and quiet life in obedience to God. Receiving whatever God gives us, but pursuing God, not pursuing this world."
+
+///
 
 /// details | Illustrations Flagged (not doctrine)
 

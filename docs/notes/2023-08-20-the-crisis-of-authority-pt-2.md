@@ -43,6 +43,8 @@ source_file: The Crisis of Authority pt 2.md
   - Paul's conversion: "Lord… why are you persecuting me?" / "Saul… who art thou?" (cf. Acts 9).
   - The prodigal son (Luke 15; the speaker tells the story without stating the reference).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -101,6 +103,8 @@ source_file: The Crisis of Authority pt 2.md
 - Closing prayer
   - "I surrender all… I don't want to be king anymore… crown Christ as Lord of our lives."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -111,6 +115,8 @@ source_file: The Crisis of Authority pt 2.md
 - **Crisis of authority** — Why "we see so many kings in the world": authority is refused; God has placed authorities in our lives to deal with the perverted passion (the question left open for the message's direction).
 - **Kingship vs. slavery** — To acknowledge Christ as Lord is to confess oneself His slave; self-throne produces only "sorry kings" who make "a mess out of ourselves."
 - **Mephibosheth analogy** — "Just like Mephibosheth. I fell on my face" (cf. 2 Samuel 9): the posture of one who has encountered the King's grace.
+
+///
 
 /// details | Practical Application
 
@@ -128,6 +134,8 @@ source_file: The Crisis of Authority pt 2.md
 - Pray "Lord, open my eyes" to see the passion to be king, and confess it.
 - Reclaim the confession daily: "It was yesterday. But is it today?" — "Lord, I'm giving you my life today."
 - If you have never confessed Christ as Lord, do it now: "Come to me. Let me be your king" (Romans 10:9).
+
+///
 
 /// details | Memorable Quotes
 

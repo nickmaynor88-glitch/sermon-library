@@ -49,6 +49,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - **John 18** (alluded to) — soldiers sent to arrest Jesus who came back, never seeing anything like Him.
 - Hymn fragments are quoted from a song Kevin sings ("summoned by the King into the master's courts… carried to the table and seated where I do not belong"); the speaker could not recall the exact words of another hymn he referenced ("It still amazes me, your grace").
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -105,6 +107,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
   - "If I'll just spend a little bit more time… really desiring to be more like Jesus… our grace quotient will go up, no question about it."
   - Final prayer: grace multiplied; peace, joy, and beauty; "let us not be like that debtor… forgiven so much and yet unwilling to forgive so little" (Matthew 18 — alluded to). "Amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -117,6 +121,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - **Godliness vs. ungodliness** — "Godliness is when we're looking at Him… our eyes are fixed on Him. Ungodliness is when I'm looking at anything else."
 - **The seven moral excellences (2 Peter 1:5-7)** — goodness, knowledge, self-control, perseverance, godliness, brotherly kindness, love; qualities that "add to your faith" and form "the soil" in which grace grows.
 - **"Grace quotient"** — the speaker's own term for a believer's growing graciousness: it "will go up" through confession of ungraciousness, time with Christ, and desiring to be more like Jesus.
+
+///
 
 /// details | Practical Application
 
@@ -131,6 +137,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - Confess ungraciousness and stinginess; pray the prayer of Moses — "Let the beauty of the Lord our God be upon us" — over yourself, your marriage, your home, your work.
 - Behold Christ's glory as in a mirror (2 Corinthians 3:18) and be transformed; spend more time desiring to be more like Jesus.
 - Diagnose relationships by peace: where there is no peace, look for a lack of grace, and "fall on our knees and cry out to our heavenly Father who loves to shower us afresh."
+
+///
 
 /// details | Memorable Quotes
 

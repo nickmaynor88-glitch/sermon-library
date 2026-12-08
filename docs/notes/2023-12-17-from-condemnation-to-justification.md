@@ -57,6 +57,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - **Leviticus 10 (alluded)** — Nadab and Abihu: the temple incense could not be duplicated or its ingredients changed "like Nadab and Abihu did, and it cost them their lives."
 - **"It's not God's will that any should perish" (alluded, no citation given)** — Stated twice as the speaker's own claim; language resembles 2 Peter 3:9, but no reference is given in the transcript.
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -113,6 +115,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
   - That's the story of Christmas — it's all about light; among many gifts, it's really only about one gift: the gift of God — eternal life and the forgiveness of our sins.
   - Closing prayer: thankfulness for the indescribable gift; receiving him — his person, his work, his truth.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -121,6 +125,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - **The two men** — The speaker's framing of all of life and of Romans 5: Adam (one transgression, in whom all trace their genealogy and whose sin is our sin) and Christ, the last Adam / second man (one act of righteousness).
 - **The shadow of death** — The condition of those sitting in darkness: "when we're living in darkness, death is only one heartbeat away."
 - **Believing God** — The speaker's summary of the whole Christmas story: believing that God was manifest in the flesh, that Christ is the Son of God, and that he died, was buried, rose again, and ascended.
+
+///
 
 /// details | Practical Application
 
@@ -132,6 +138,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - John's message is still the preached message today: give people the knowledge of salvation by the forgiveness of their sins — turn to the Lord, have sins forgiven, be filled with the Holy Spirit.
 - Celebrate "the reality of Christmas this year" — receive his person, his work, his truth.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -141,6 +149,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - "That's what Christmas is all about. Christ. Bringing us. To God."
 - "Justification is not just a pardon of sin… A pardon from sin would perhaps keep me out of hell… But justification does so much more than that. When God justifies us, he looks at us just like he looks at his son. Absolutely perfect."
 - "We need these words that you're speaking to us because we live in darkness." (quoted from the chief of the tribe he ministered to in Africa)
+
+///
 
 /// details | Transcript Notes (flagged, not repaired)
 

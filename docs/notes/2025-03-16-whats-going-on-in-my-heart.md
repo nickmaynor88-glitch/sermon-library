@@ -43,6 +43,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - **Psalm 103:2–3** (alluded to, not named) — "He heals all our diseases," applied by the speaker to diseases of the heart, not physical ailments.
 - **Jeremiah 17:9** (alluded to, not named) — "The heart of men is desperately sick and wicked."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -105,6 +107,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
   - "The Lord wants us to take a look at that… He wants to touch us and heal us, and He wants us to come out of this with beautiful hearts."
   - Announcement of a special song; the transcript degrades into garbled repeated text and stops — the sermon is not concluded in this file.
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -119,6 +123,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - **Healing of the heart** — The Lord's healing of "diseases of the heart" (Ps. 103), distinct from physical healing; the heart is "desperately sick and wicked" by nature and by life's damage, and the Lord wants to heal it and give a beautiful heart.
 - **The battle against sin (Rom. 6–8)** — At salvation sin becomes the believer's enemy; a tremendous battle begins in the soul, won not on own power but by the Spirit's enabling power, making the body "an instrument of righteousness before holy God."
 
+///
+
 /// details | Practical Application
 
 
@@ -132,6 +138,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - Let truth travel all the way: into the head, into the heart, and out through the feet (obedience).
 - Bring wounded memories and abuses to the Lord for healing rather than letting them root into bitterness.
 - Aim for hearts that "beat together" with Christ's — "is my heart throbbing with the heart of Christ?"
+
+///
 
 /// details | Memorable Quotes
 

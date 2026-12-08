@@ -63,6 +63,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - **Joseph's name meaning** — "Jehovah has added" (referenced without citation).
 - **Moses** — Cited as the slave-becomes-prince pattern repeated "just 400 years later" (Exodus narrative, alluded to).
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -115,6 +117,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
   - A life lived in God's hands: "We should humble ourselves so that God can use our lives in His great plan."
   - Ends where it began: "God's ways are higher than ours."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -127,6 +131,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - **Smiling at the future (Proverbs 31)** — Smiling at an unknown future "because she knows who holds the future."
 - **Working heartily as unto the Lord (Colossians)** — Doing whatever the hand finds to do "as unto the Lord, to please God rather than man," in every station (house, jail, palace).
 - **Legacy of divine revelation** — The speaker counts God's appearances/speech: Abraham eight times, Isaac two times, Jacob seven times; Joseph received revelation through dreams (his own, the cupbearer's and baker's, and Pharaoh's). *The transcript's enumeration of Joseph's dream-count is somewhat unclear as recorded.*
+
+///
 
 /// details | Practical Application
 
@@ -143,6 +149,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - Read the Joseph story again and watch for the repeating things ("the Lord was with Joseph," rise-to-charge in every place).
 - Remember you have far more light than Joseph, yet his character in both adversity and prosperity is the pattern.
 
+///
+
 /// details | Memorable Quotes
 
 
@@ -151,6 +159,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - "He knew whose hands his life was in. He knew who held the future. And he smiled at it."
 - "We always want to exalt ourselves, and it's always the improper time. But if we just humbled ourselves under God's hand, he will exalt us in his time."
 - "There's no better author on the face of the earth or in heaven above than God."
+
+///
 
 /// details | Transcript Notes (fidelity flags)
 

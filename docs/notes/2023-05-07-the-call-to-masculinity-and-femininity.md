@@ -45,6 +45,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - **1 John 5:19** (alluded to, quoted without citation) — "The whole world lies in the power of the evil one."
 - **Ruth 1:16** (alluded to, quoted without citation) — Ruth to Naomi: "Your god will be my god. I'm going where you go, I'll dwell where you dwell."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -103,6 +105,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
   - Blessing on marriage, home, and children; "we want to see salvation for our children, our grandchildren."
   - That men would see men and women bear "the beauty of Christ," so that others "might desire our God."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -114,6 +118,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - **The three words for men** — strength, movement, speaking.
 - **The three words for women** — beauty, rest, silence; silence means discerning when the voice should not be heard, not the absence of voice.
 
+///
+
 /// details | Practical Application
 
 
@@ -124,6 +130,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - Women: "seek the shelter of godly masculinity"; see and trust the spiritual shamar-like leaders God places in your life (the Ruth example); do not be deceived.
 - Everyone (young people specifically): think through this message for the Young People's Meeting (rescheduled to the 16th) and come prepared to share what God is doing and what changes are needed to be a spiritual shamar / biblical ezer.
 - Everyone: repent of being out of the roles God designed (the closing prayer's pattern), and pray for marriage, home, children, and grandchildren.
+
+///
 
 /// details | Memorable Quotes
 

@@ -58,6 +58,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - **Revelation 2:4-5** — The church at Ephesus named explicitly: "you've left your first love" — the speaker's suggestion: you no longer love His people; "when you don't love my people, you don't love me."
 - **John 3; John 5:24; 2 Corinthians 5:17** — Alluded to in the speaker's testimony: born again, passed "out of death into life," became "a new creature."
 
+///
+
 /// details | Main Outline
     open: true
 
@@ -168,6 +170,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
   - "Let's follow in their footsteps. Let's follow in their footsteps. May the Lord bless us mightily."
   - Closing prayer: thankfulness for the word of God, "so powerful in that early church… has lost none of its power" — still convicting men of sin, righteousness, and the judgment to come; still "changing lives, transforming lives"; "Teach us to value the good word of God and sweet fellowship with your people. To cling to the breaking of bread and to depend upon thee in prayer… that our testimony might have an impact in the sin-darkened world. In the Savior's precious name, Amen."
 
+///
+
 /// details | Key Definitions / Theological Concepts
 
 
@@ -181,6 +185,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - **Lifestyle evangelism** — The outcome of a devoted life: "people saw them. People were drawn to them… and the Lord was adding to their number."
 - **The judgment-seat test** — Everything outside Acts 2:42 "has no future, none whatsoever"; it "won't pass through the fires at the judgment seat of Christ"; "If it doesn't fall under Acts 2:42… no, it won't" last.
 - **Born again / new creature** — "I passed out of death into life. I became a new creature" (the speaker's testimony; alluding to John 3, John 5:24, 2 Cor 5:17).
+
+///
 
 /// details | Practical Application
 
@@ -197,6 +203,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - To the unsaved: "be saved this morning from this perverse generation" — receive the word of God; nobody is ever saved without it.
 - Let your life be lifestyle evangelism — a good testimony outside the church that draws people, "and the Lord was adding to their number."
 - Follow in the footsteps of the early believers: the apostles' doctrine, the fellowship, the breaking of bread, and the prayer — "Let's follow in their footsteps."
+
+///
 
 /// details | Memorable Quotes
 
