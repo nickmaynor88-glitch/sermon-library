@@ -263,7 +263,10 @@ def write_note(rec, used_slugs) -> str:
 
 
 def md_link(rec, prefix="../notes/") -> str:
-    return f"[{rec['nav_title']}]({prefix}{rec['slug']}/)"
+    # Links MUST target .md files, not directory URLs: MkDocs rewrites .md
+    # links to correct relative URLs (relativedelta), but leaves directory-
+    # style links as-is, which 404 on pages one directory deep.
+    return f"[{rec['nav_title']}]({prefix}{rec['slug']}.md)"
 
 
 def sort_key(r):
