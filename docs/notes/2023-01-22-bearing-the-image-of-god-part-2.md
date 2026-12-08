@@ -1,7 +1,7 @@
 ---
 title: Bearing the Image of God — Part 2
 date: '2023-01-22'
-speaker: Unknown
+speaker: Ron
 series: Bearing the Image of God
 scripture:
 - Genesis 3:1-13

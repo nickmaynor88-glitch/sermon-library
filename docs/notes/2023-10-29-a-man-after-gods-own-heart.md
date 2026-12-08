@@ -1,7 +1,7 @@
 ---
 title: A Man After God's Own Heart
 date: '2023-10-29'
-speaker: Kevin
+speaker: Kevin Witmore
 series: ''
 scripture:
 - Acts 13:21-22

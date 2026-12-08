@@ -1,7 +1,7 @@
 ---
 title: Spiritual Gifts
 date: '2023-02-19'
-speaker: Scott
+speaker: Scott Kitchens
 series: ''
 scripture:
 - 1 Corinthians 12

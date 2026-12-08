@@ -1,7 +1,7 @@
 ---
 title: The Problem of Being Big, Fat, Moly People
 date: '2024-01-14'
-speaker: Scott
+speaker: Scott Kitchens
 series: ''
 scripture:
 - Romans 3:10-18

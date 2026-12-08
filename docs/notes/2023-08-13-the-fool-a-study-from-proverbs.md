@@ -1,7 +1,7 @@
 ---
 title: The Fool — A Study from Proverbs
 date: '2023-08-13'
-speaker: Brian
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Proverbs 1:7

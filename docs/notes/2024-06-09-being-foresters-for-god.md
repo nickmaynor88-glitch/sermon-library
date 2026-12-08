@@ -1,7 +1,7 @@
 ---
 title: Being Foresters for God
 date: '2024-06-09'
-speaker: Kevin
+speaker: Kevin Witmore
 series: ''
 scripture:
 - Matthew 7:1-5

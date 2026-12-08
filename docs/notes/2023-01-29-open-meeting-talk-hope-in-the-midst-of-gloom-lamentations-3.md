@@ -1,7 +1,7 @@
 ---
 title: Open Meeting Talk — Hope in the Midst of Gloom (Lamentations 3)
 date: '2023-01-29'
-speaker: Kevin
+speaker: Kevin Witmore
 series: Open Meeting
 scripture:
 - Lamentations 3:19-25

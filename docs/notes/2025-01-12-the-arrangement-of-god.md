@@ -1,7 +1,7 @@
 ---
 title: The Arrangement of God
 date: '2025-01-12'
-speaker: Scott
+speaker: Scott Kitchens
 series: ''
 scripture:
 - 1 Corinthians 12:18

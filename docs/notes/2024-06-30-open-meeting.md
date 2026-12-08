@@ -1,7 +1,7 @@
 ---
 title: Open Meeting
 date: '2024-06-30'
-speaker: David Scott
+speaker: David McCallum / Scott Kitchens
 series: Open Meeting
 scripture:
 - Jeremiah 27

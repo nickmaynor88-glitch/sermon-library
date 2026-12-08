@@ -1,7 +1,7 @@
 ---
 title: Open Meeting
 date: '2025-06-29'
-speaker: Kevin
+speaker: Kevin Witmore / Scott Kitchens
 series: Open Meeting
 scripture:
 - Mark 6:45-52

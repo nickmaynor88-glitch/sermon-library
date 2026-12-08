@@ -1,7 +1,7 @@
 ---
 title: Greatness in the Kingdom of Heaven
 date: '2024-04-07'
-speaker: Brian
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Matthew 18:1-5

@@ -1,7 +1,7 @@
 ---
 title: A Life with Divine Presence
 date: '2024-09-29'
-speaker: Kevin
+speaker: Kevin Witmore
 series: The Story of Joseph
 scripture:
 - Genesis 39-41 (within the Joseph narrative, Genesis 37-50)

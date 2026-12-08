@@ -1,7 +1,7 @@
 ---
 title: 'Samson: The Turning of a Rebel (proposed)'
 date: '2024-12-01'
-speaker: Brian
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Judges 13–15 (esp. Judges 14–15)

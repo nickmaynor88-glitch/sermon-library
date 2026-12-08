@@ -16,7 +16,7 @@
 - [From Condemnation to Justification](../notes/2024-01-21-from-condemnation-to-justification/) — January 21, 2024
 - [From Condemnation to Justification](../notes/2024-01-28-from-condemnation-to-justification/) — January 28, 2024
 - [The Marks of Justification](../notes/2024-02-18-the-marks-of-justification/) — February 18, 2024
-- [Message of March 3, 2024](../notes/2024-03-03-message/) — March 3, 2024
+- [From Condemnation to Justification (Series Review)](../notes/2024-03-03-from-condemnation-to-justification-series-review/) — March 3, 2024
 
 ## Developing a Thirst for the Sacred (3)
 
@@ -78,7 +78,7 @@
 
 ## 1 Peter (1)
 
-- [Message of May 19, 2024](../notes/2024-05-19-message/) — May 19, 2024
+- [Clothe Yourselves with Humility (1 Peter 5)](../notes/2024-05-19-clothe-yourselves-with-humility-1-peter-5/) — May 19, 2024
 
 ## 1 Peter study (1)
 
@@ -102,11 +102,11 @@
 
 ## Closing of the divine enlightenment study → launch of 'Relationships define us' (1)
 
-- [Message of August 24, 2025](../notes/2025-08-24-message/) — August 24, 2025
+- [Do Business with Him (Revelation 3)](../notes/2025-08-24-do-business-with-him-revelation-3/) — August 24, 2025
 
 ## Discipling children (1)
 
-- [Message of September 3, 2023](../notes/2023-09-03-message/) — September 3, 2023
+- [The Loving Discipline of God's Children](../notes/2023-09-03-the-loving-discipline-of-gods-children/) — September 3, 2023
 
 ## Ephesians series (reviewed as context); this message centers on Romans 6:6–8:13 (1)
 
@@ -126,11 +126,11 @@
 
 ## Masculinity & Femininity study (1)
 
-- [Message of June 11, 2023](../notes/2023-06-11-message/) — June 11, 2023
+- [Strength and Beauty in His Sanctuary (Psalm 96:6)](../notes/2023-06-11-strength-and-beauty-in-his-sanctuary-psalm-966/) — June 11, 2023
 
 ## Masculinity & femininity / marriage series (1)
 
-- [Message of July 2, 2023](../notes/2023-07-02-message/) — July 2, 2023
+- [The Mystery of Marriage (Ephesians 5:22–33)](../notes/2023-07-02-the-mystery-of-marriage-ephesians-52233/) — July 2, 2023
 
 ## Ordinary People Living Extraordinary Lives — Part 2 (1)
 
@@ -146,7 +146,7 @@
 
 ## The Divine Story of Revelation and Enlightenment (1)
 
-- [Message of August 17, 2025](../notes/2025-08-17-message/) — August 17, 2025
+- [Revelation and Enlightenment: Faith That Works Through Obedience](../notes/2025-08-17-revelation-and-enlightenment-faith-that-works-through-obedience/) — August 17, 2025
 
 ## The Holy Spirit (1)
 

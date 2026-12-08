@@ -1,7 +1,7 @@
 ---
 title: The Presence of God
 date: '2024-12-15'
-speaker: Scott
+speaker: Scott Kitchens
 series: Back to Bethlehem
 scripture:
 - John 14:16-26

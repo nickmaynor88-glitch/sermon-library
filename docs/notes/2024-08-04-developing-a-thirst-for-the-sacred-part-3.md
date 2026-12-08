@@ -1,7 +1,7 @@
 ---
 title: Developing a Thirst for the Sacred (Part 3)
 date: '2024-08-04'
-speaker: Unknown
+speaker: Ron
 series: Developing a Thirst for the Sacred
 scripture:
 - Romans 6:22

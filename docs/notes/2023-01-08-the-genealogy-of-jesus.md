@@ -1,7 +1,7 @@
 ---
 title: The Genealogy of Jesus
 date: '2023-01-08'
-speaker: Brian
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Matthew 1:1-17

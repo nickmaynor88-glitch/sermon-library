@@ -1,7 +1,7 @@
 ---
 title: The Grace of God
 date: '2024-01-07'
-speaker: Brian
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Titus 2:11-14

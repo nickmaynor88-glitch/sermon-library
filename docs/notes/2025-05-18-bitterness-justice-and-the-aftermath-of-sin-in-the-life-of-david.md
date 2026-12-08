@@ -1,7 +1,7 @@
 ---
 title: Bitterness, Justice, and the Aftermath of Sin in the Life of David
 date: '2025-05-18'
-speaker: Kevin
+speaker: Kevin Witmore
 series: ''
 scripture:
 - 2 Samuel 11–18

@@ -1,7 +1,7 @@
 ---
 title: Open Meeting — Romans 11 (untitled in transcript)
 date: '2023-01-29'
-speaker: Scott
+speaker: Scott Kitchens
 series: PFF
 scripture:
 - Romans 11

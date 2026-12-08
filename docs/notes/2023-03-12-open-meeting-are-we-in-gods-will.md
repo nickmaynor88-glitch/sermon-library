@@ -1,7 +1,7 @@
 ---
 title: 'Open Meeting: Are We in God''s Will?'
 date: '2023-03-12'
-speaker: Kevin
+speaker: Kevin Witmore
 series: Open Meeting
 scripture:
 - 'Colossians 1:1-14 (primary focus: Colossians 1:9-14)'

@@ -1,7 +1,7 @@
 ---
 title: The Believer's Perspective
 date: '2024-02-11'
-speaker: Kevin
+speaker: Kevin Witmore
 series: ''
 scripture:
 - John 10
