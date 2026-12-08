@@ -22,7 +22,8 @@ source_file: Beholding the Glory of the Lord.md
 
 *Transcript completeness: the record runs from opening announcements through the closing prayer and appears complete, with minor transcription artifacts (noted at the end).*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Corinthians 3:18** — The main text. Compared across translations: the King James Version (the speaker says the word "mirror" is not there: "We all with unveiled face, beholding the glory of the Lord"), the New International Version ("We, who with unveiled faces, reflect the Lord's glory"), and the Darby translation ("We all looking on the glory of the Lord"). The speaker adopts Darby's simpler reading — the mirror is gone; we simply look on the glory of the Lord.
 - **John 1:29** — "Behold the Lamb of God that takes away the sin of the world." The text from a couple of weeks prior; the speaker "piggybacks" 2 Corinthians 3:18 onto it and returns to it in the conclusion.
@@ -42,7 +43,9 @@ source_file: Beholding the Glory of the Lord.md
 - **"Let this mind be in you that was in Christ Jesus"** and **"Set your mind on things above, not things below"** — Alluded to without citations (Philippians 2:5; Colossians 3:2 language).
 - **Calvary** — The Lamb "led to Calvary without a word, without a murmur," giving Himself in our place (Isaiah 53 / 1 Peter 2 language, alluded to in the prayer without citation).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Announcements and opening** (non-expository)
   - News of the death of sister Ruth Stifler; a quick decline after a fall; funeral to be held in a month or so in Blasdell, New York, so as not to interfere with the camps. Her ministry of sending thousands of birthday cards to camp students, continued until the very end.
@@ -89,7 +92,8 @@ source_file: Beholding the Glory of the Lord.md
   - Charge to the congregation: husbands and wives — to be like the Lord Jesus Christ, with beautiful hearts; children — to be obedient as He was. "Let us all with unveiled face look upon the glory of the Lord and be transformed from glory to glory."
   - Closing prayer: thanks for the Son — the Lamb led to Calvary without a word, without a murmur, giving Himself in our place; His plea for us to put our lives on the altar; that the work He began at Calvary be completed in us as we become more and more like Himself.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Believers baptism** — "Once a person becomes a believer in the Lord Jesus Christ, after salvation, after conversion, that we should obey the Lord in baptism." Practiced at Pembroke Family Fellowship.
 - **Professing vs. possessing Christ** — "One thing to profess… it's another thing to possess Christ." A childhood profession at camp without fruit over many years is not evidence of possessing Christ.
@@ -101,7 +105,8 @@ source_file: Beholding the Glory of the Lord.md
 - **Judicial vs. practical salvation** — "What He has done for us, that salvation, that's judicial… He washes us and cleanses us completely on the inside"; the practical outworking is kindness, tender-heartedness, and forgiveness (Ephesians 4:32).
 - **The attributes of Christ** — Beautiful, loving, kind, long-suffering, merciful; referenced via the Grace Gems resource on "beautiful attributes of the Lord Jesus Christ" (speaker's author attribution unclear in the transcript).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make looking on the glory of the Lord your occupation in life; ask yourself, "Am I looking for glimpses of the glory of the Lord?"
 - Read the Word with prayer: "Lord, show me your glory… open my mind and my heart to appreciate Him." Pick up your Bible with that intent.
@@ -114,7 +119,8 @@ source_file: Beholding the Glory of the Lord.md
 - If you professed faith as a child but have seen no fruit, consider a real encounter with the Lord and talk with the pastor about believers baptism (service likely in about two weeks).
 - Keep your eyes on the Lamb; don't lose sight of Him. Behold Him day by day and you will become like Him.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "One thing to profess… it's another thing to possess Christ."
 - "The best understanding of the word of God is when we see how the word of God interprets the word of God."
@@ -122,11 +128,14 @@ source_file: Beholding the Glory of the Lord.md
 - "The mundane competes with the glory of the Lord."
 - "He had become what he beheld."
 
-## Notes on the Transcript
+/// details | Notes on the Transcript
+
 
 - No title, speaker name, or date appears in the transcript itself; the title above is descriptive, and the date (2025-07-06) and speaker ("Ron") come from the filename.
 - Minor transcription artifacts: "leopard" for "leper" (line 287), "hawthor" for "Hawthorne," "porpoise skins" (the speaker hedges: "or some type of skin"), and an unclear attribution of the Grace Gems author ("a w thing… a host of… attributes").
 - The speaker's quotation of the KJV (saying "mirror" is not in the verse) differs from the standard KJV text ("beholding, as in a glass, the glory of the Lord"); the notes report the speaker's claim as given.
+
+///
 
 
 ---

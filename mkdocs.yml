@@ -27,6 +27,11 @@ markdown_extensions:
     permalink: true
 - admonition
 - attr_list
+- pymdownx.blocks.details
+extra_javascript:
+- assets/expand-all.js
+extra_css:
+- assets/expand-all.css
 plugins:
 - search
 nav:

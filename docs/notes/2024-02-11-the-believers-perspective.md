@@ -20,7 +20,9 @@ source_file: The Believer's Perspective.md
 
 *Notes on the source: title and date are inferred from the file name and the speaker's own words ("if I had to give this message a title... maybe the believer's perspective"). The speaker is identified as Kevin from the file name; the transcript itself does not name him. The transcript is largely complete, but the closing prayer (final section) is heavily degraded by transcription errors and is summarized only where its meaning is recoverable.*
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction — two perspectives on one shepherd**
   - John 10 is written and spoken from the perspective of the shepherd; Psalm 23 from the perspective of the sheep.
@@ -86,7 +88,8 @@ source_file: The Believer's Perspective.md
   - Closing questions to the congregation: Are we comforted by the rod of reproof? Are we straying? Do we long to hear his voice — the green grass, the quiet waters, his presence, his house?
   - (closing prayer — transcript heavily garbled in this section; only the general thrust is recoverable: prayer for courage amid difficult times — sickness, sorrow, disappointment — that the shepherd has not left us, gratitude for his protection and provision, and resting in the hope of the house of the Lord.)
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 10:1–5** — The passage read at the opening: the thief and the shepherd, the door, the doorkeeper, the sheep hearing the shepherd's voice, him calling his own sheep by name, going before them, and the sheep fleeing a stranger's voice.
 - **John 10:6** — The figures/parable; the listeners did not understand though the picture was plain to them.
@@ -113,7 +116,8 @@ source_file: The Believer's Perspective.md
 - **John 15:13** (alluded) — "Greater love hath no man than this, and he lay down his life for his friends."
 - **Unidentified morning reading** (unclear) — "We read this morning about one sheep that went astray"; the transcript does not identify the passage (possibly the lost-sheep parable, Luke 15).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The two perspectives** — John 10 is spoken from the shepherd's perspective; Psalm 23 is written from the sheep's perspective. Psalm 23 can only be written that way after the revelation of John 10.
 - **The fold / the door** — Nighttime enclosures outside towns and in the wilderness, where the shepherd slept in the door so no enemy could reach the flock without passing through him. Christ is the door: "If anyone enters through me, he shall be saved" — he becomes one of his sheep.
@@ -127,7 +131,8 @@ source_file: The Believer's Perspective.md
 - **Repentance (as explained in the illustration)** — Turning to God, confessing sin, and in doing so turning away from and forsaking it — the sheep's fleeing from a stranger's voice.
 - **The believer's name** — Not a last name: believers bear the name of Christ, so their walk must be a good testimony "for his name's sake."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Flee sin as sheep flee a stranger: "flee youthful lusts... do an about face and run from it." Ask how often we actually run from danger.
 - Repent genuinely: turn to God, confess sin, and forsake it.
@@ -140,7 +145,8 @@ source_file: The Believer's Perspective.md
 - Meditate on Psalm 23 every day — and write life from a place of peace, not anxiety, as David did.
 - For those facing hard times (sickness, sorrow, disappointment — raised in the closing prayer): the shepherd has not left; he leads through those places, and each step brings us closer to the home.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "John chapter 10 is written, spoken from the perspective of the shepherd, whereas Psalm 23 is written from the perspective of the sheep."
 - "These are sheep that know their shepherd's voice... these are believers that know who their shepherd is."
@@ -148,6 +154,8 @@ source_file: The Believer's Perspective.md
 - "Death, to the believer, is just a shadow because of what Christ has done for us on the cross... And there's light on the other side of death."
 - "The shepherd shows his love in provision. He shows his love in protection. He shows his love in reproof. Correction. He shows his love just in his presence. And ultimately, he shows his love in sacrifice."
 - "You know that going through that valley, there's nothing that can touch you because he is with you."
+
+///
 
 
 ---

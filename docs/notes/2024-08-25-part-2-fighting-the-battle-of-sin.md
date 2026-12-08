@@ -28,7 +28,8 @@ source_file: Part 2 - Fighting the Battle of Sin.md
 
 The battle against sin is not won by human effort but by "reckoning" — believing, accepting, thinking, walking, and acting on — the identification truths of Romans 6: whatever happened to Christ on the cross happened to us, so the believer is dead to sin and alive to God in Christ Jesus.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 6:1** — "The problem": *What shall we say? Shall we continue in sin, that grace may increase?* Paul lays the groundwork for sanctification here as Romans 5 laid the groundwork for justification.
 - **Romans 6:2** — "God forbid. Shall we who died to sin still live in it?" The believer is dead to the tyrant of sin that was once his master.
@@ -59,7 +60,9 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - **Galatians 2:20** — "I have been crucified with Christ… it is no longer I who live, but Christ lives in me… the life I live I live by faith in the Son of God, who loved me and gave Himself for me."
 - **2 Timothy (chapter/verse not specified)** — Alluded to as describing the present culture: "lovers of self… consumed with vanity."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the call to fight the battle of sin** (continuation of last week's message; Romans 6:1-11 was read previously)
   - These are studies "to engage with," not merely to enjoy — difficult truths not fully comprehended for years (e.g., Martin Lloyd-Jones preached through Romans for 14 years and wrote multiple volumes, including what the speaker recalls as eight volumes on Romans 6-8)
@@ -114,7 +117,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
   - Victorious living: "the life that I'm going to go out there and live today, I'm going to live it by faith in the Son of God, who loved me and gave Himself for me"
   - Closing prayer: gratitude for these "tremendous truths," for grace and truth multiplied at PFF, for minds opened, for presenting our bodies as instruments of righteousness rather than of sin
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Old self / old man** — "The person that I used to be… my identity as a slave of sin." Crucified with Christ; dead and gone. A synonym for the person formerly in Adam.
 - **Body of sin** — Defined from Romans 7:23: the body in which the law of sin has inherent presence, waging war in the members. It is a powerful entity, still alive after the old man died — not exterminated. The new man lives in the same body of sin.
@@ -125,7 +129,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - **Newness of life** — The purpose of being raised with Christ (Romans 6:4): "so that we might walk in newness of life" — demonstrated in the likeness of His resurrection (v. 5).
 - **Walking vessels of the Holy Spirit** — Every believer is filled with the Holy Spirit (Ephesians 1:13); the same Spirit that filled Jesus as a man fills believers.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take "a real hard and honest look" at your life; ask the Lord to help you identify your besetting sins, then start fighting — putting off the old man.
 - Lay aside every encumbrance and the sin that so easily entangles; run the race with endurance (Hebrews 12:1).
@@ -138,7 +143,8 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - Live out the life already in you — God has put life, power, the Holy Spirit, and truth in you.
 - Live today by faith in the Son of God, who loved you and gave Himself for you.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "You don't fight that battle unless you are a new creature in Christ."
 - "We're not nobodies anymore. We are walking vessels of the Holy Spirit of God."
@@ -147,11 +153,14 @@ The battle against sin is not won by human effort but by "reckoning" — believi
 - "Tell yourself the truth… whether you can figure it out or not, this is the truth of who you are and what you've become."
 - "God has put life in us… He's put power in us, He's put His Holy Spirit in us, He's put truth in us. Live it out."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is verbatim and fragmented (one word per line in places); the speaker's title is taken from the filename, as is the date (8.25.24) and speaker (Ron). The church is referred to only as "PFF" in the closing prayer.
 - Two passages are garbled in the transcript and noted here rather than interpreted: a sung response described as "Quarter 3 sang a song that described that battle" (group name unclear), and "that used to be your mood operandum or whatever that phrase is" (phrase unclear).
 - The diagram shown by "Nathan" during the message is referenced but its content is not described.
+
+///
 
 
 ---

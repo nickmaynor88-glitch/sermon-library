@@ -25,7 +25,8 @@ Transcript notes:
 - Date taken from the filename (04.28.24); speaker identified as Jim Rennie from the filename and from being addressed as "Jim" in the sermon itself.
 - The transcript appears to run complete (opening remarks through the closing prayer) but is evidently an automatic transcription: place-name spellings vary ("Totokaloke" / "Chetokaloki"), and one citation is misspoken aloud (see Key Scripture References). No part of the sermon's flow appears missing.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Passages quoted or cited by the speaker:
 
@@ -60,7 +61,9 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - "Eye has not seen or ear heard, nor has it entered into the heart of man, the things that God has prepared for those who love him."
 - "If you're a Christian, your citizenship is in heaven."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — the walking safari (personal illustration)
   - Family holiday at a game park in Africa (mission context: "Totokaloke"; transcript spelling varies), guided walking safari to see elephants
@@ -151,7 +154,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
   - Thanksgiving for Revelation as the culmination of the Old and New Testaments, revealing the Lord Jesus in all His glories
   - Petition: help us keep our eyes on the Guide when things get worse around us — not run away in fear, but stay close to Jesus
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Guide** — The speaker's recurring term for Jesus: "the expert in life"; staying close to Him is the key to understanding Scripture, especially Revelation.
 - **Angel** — Defined by the speaker as simply "a messenger"; Jesus appeared as God's angel (the "angel of his presence," alluded to) throughout the Old Testament, and Malachi's name itself means "messenger."
@@ -165,7 +169,8 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - **Jericho point two** — The speaker's characterization of the trumpet judgments: as at Jericho, victory comes not by military might but by a priest blowing trumpets; Jesus controls even what Satan may do.
 - **New Jerusalem / "Jesus Town"** — A city built by God, not by men, coming down out of heaven; the speaker believes it will be a new planet (his stated dimensions: 1,500 miles cubed) in which we live, not merely on which we live; Christ is its dwelling place (John 1:14), and it is a dwelling place where God and man live together in harmony.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Stay close to the Guide: fix your eyes on Jesus, and the difficult passages of Scripture — including Revelation — will come into clearer and clearer view.
 - Don't fear or avoid Revelation; the book is about the Person who controls events, and knowing He is in charge dispels the fear.
@@ -177,13 +182,16 @@ Passages alluded to without a stated citation (listed so they are not lost; the 
 - Urgency of salvation: "Dear friend, if you're not saved, make sure you get saved today" — ask the Lord to save you; He died on the cross to pay for your sins so you could have eternal life and share heaven with Him.
 - Identity: if you are a Christian, your citizenship is in heaven — you are already a member of "Jesus Town," and when the Lord comes you will have a place there; without Christ, one will be outside the walls in eternal darkness.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "What we've got to do is stay close to our guide. What we've got to do is stay near the one who is the expert in life."
 - "It's not about things so much that are going to take place, it's about the person who's going to make them take place."
 - "He's not just our guide. He's the controller of everything."
 - "God is bigger than Satan."
 - "The first time we see Jesus seated in the book of Revelation, as soon as he sits, court's in session."
+
+///
 
 
 ---

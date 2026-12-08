@@ -25,7 +25,8 @@ source_file: The Church Christ Is Building - The True Church and the Visible Chu
 
 Christ builds His own church and the gates of hell will never prevail against it; the true church consists only of those who are in Christ Jesus — sanctified and declared saints by God — while every visible congregation is imperfect, so God's people should exalt Christ, pursue holiness, and neither reject nor divide over imperfections.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Named by the speaker:**
 
@@ -57,7 +58,9 @@ Christ builds His own church and the gates of hell will never prevail against it
 - **Acts 15** — Paul and Barnabas: "they had a disagreement, they didn't divide a church."
 - **The incarnation** — "God who came down out of heaven was born in the womb of a virgin… God made flesh, living on this earth as a man."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Christ builds His own church (Matthew 16:18)**
   - Peter's confession first: "You are the Christ, the son of the living God" (Matthew 16:16) — the long-expected one, God made flesh.
@@ -123,7 +126,8 @@ Christ builds His own church and the gates of hell will never prevail against it
   - What **may** justify parting: "deliberate teaching of doctrine that compromises the salvation of souls" — and even then, first seek correction: sit down with the leaders, "show me… let's look at the word of God."
   - "Paul and Barnabas never divided a church — they had a disagreement, they didn't divide a church" (Acts 15 alluded to).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctified / Saints** — "Set apart." God's declared position for every member of His church: taken out of the world and darkness, placed into light, "in Christ," "declared absolutely holy" — not on human merit but because Christ, who knew no sin, was made sin for them.
 - **The visible church** — The outward, observable congregation(s): professions, membership rolls, buildings, rituals, and all the "legion" of variations in style and practice. "We're nothing more than a visible church. That's all we are."
@@ -134,7 +138,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - **Primary vs. secondary** — Primary: doctrine that compromises the salvation of souls. Secondary: baptism mode, translation, head coverings, Sabbath, dress, music, liturgy — matters for which believers should be tolerant.
 - **The emblems (loaf and cup)** — Symbols of Christ's body and blood; "we know they're emblems, but we want there to be a reality behind those emblems," and the congregation works "not to lose sight of the reality."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself by the question "Am I in Christ?" — not by church membership, years of membership, or aisle experiences. "It's not whether we're a member of the church. It's whether we're in Christ."
 - Rest in the humility of being declared a saint by God "without a single spot" — "that should humble every person that is in the church of God."
@@ -145,7 +150,8 @@ Christ builds His own church and the gates of hell will never prevail against it
 - Keep secondary matters (baptism mode, music, style, translation) from becoming division-making issues; reserve separation for deliberate teaching that compromises the salvation of souls.
 - Remember that salvation is Christ's work: "our churches have absolutely nothing to do with the saving of the soul."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Satan himself will do everything he can to destroy my church. But it will never be destroyed."
 - "It's not whether we're a member of the church. It's whether we're in Christ."
@@ -153,13 +159,16 @@ Christ builds His own church and the gates of hell will never prevail against it
 - "The one who loves the ideal more than the reality becomes a destroyer of reality." — the speaker's paraphrase of Bonhoeffer
 - "The best church is a church that exalts the person and the work of Christ through the teaching of and obedience to the word of God, dependent upon the Holy Spirit of God, that results in its members growing in Christ likeness." — a definition the speaker says he wrote that morning
 
-## Transcript & Source Notes
+/// details | Transcript & Source Notes
+
 
 - The transcript is a raw, fragmentary speech-to-text record: many lines are broken mid-sentence and some words are garbled (e.g., "the gates of hell" for "gates of Hades" in Matthew 16:18, "Tembroke"/"PFF" for the congregation's name, "a salve is washed" for "a sow that was washed"). Where wording was unrecoverable, this is stated plainly rather than reconstructed.
 - No sermon title is stated in the transcript; the heading above is scribe-supplied.
 - The congregation's name appears variously as "Tembroke," "Pembroke," and "PFF"; the exact name could not be confirmed from the transcript.
 - The passage around "true believers gave him a hog man… he hated it" (roughly lines 1920–1960) is too garbled to interpret reliably; it is omitted rather than guessed at.
 - The speaker's statement about women preaching and about open sin in churches is presented as his own conviction about church faithfulness, reported here as taught.
+
+///
 
 
 ---

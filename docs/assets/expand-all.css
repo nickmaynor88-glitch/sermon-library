@@ -1,0 +1,22 @@
+.expand-all-bar {
+  margin: 0 0 1em;
+  text-align: right;
+}
+.expand-all-btn {
+  font: inherit;
+  font-size: .68rem;
+  padding: .4em .9em;
+  border: 1px solid rgba(0, 0, 0, .26);
+  border-radius: .1rem;
+  background: transparent;
+  color: var(--md-default-fg-color--light, #555);
+  cursor: pointer;
+  transition: color .125s, border-color .125s;
+}
+.expand-all-btn:hover {
+  color: var(--md-accent-fg-color, #4051b5);
+  border-color: var(--md-accent-fg-color, #4051b5);
+}
+@media print {
+  .expand-all-bar { display: none; }
+}

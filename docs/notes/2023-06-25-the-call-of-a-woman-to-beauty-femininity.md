@@ -22,7 +22,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 
 *Source notes:* The transcript states no title; the title above is derived from the message's stated topic ("we want to look at femininity... the call of a woman to beauty"). The date is taken from the filename (06.25.23); the speaker's name "Ron" likewise from the filename (no full name given). The church/community is referred to only as "TFF" (never expanded). The transcript is a fragmented verbatim transcription with some likely errors, flagged below and in the references section.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Peter 3:1–7** — Primary passage. Verses 1–2: wives, even if any are disobedient to the word, may be won without a word by the chaste and respectful behavior of their wives. Verse 3: "your adornment" (NIV: "your beauty") — the assumption that every woman is called to beauty. Verse 4: the hidden person of the heart with the imperishable quality — "the unfading quality of a gentle and a quiet spirit." Verse 7: husbands are to live with their wives in an understanding way. Note: the speaker twice attributes this passage to "the Apostle Paul" (likely a slip — 1 Peter is authored by Peter). He also cites "verse 53" when discussing winning a disobedient husband — likely a transcription error; the content matches 1 Peter 3:1–2.
 - **Psalm 96:6** — "Splendor and majesty are before him; strength and beauty are in his sanctuary" — quoted twice; the basis of the previous message on masculinity (strength). Strength and beauty are to be seen in the people of God, "his temple today" (temple imagery alluded to, no citation given).
@@ -39,7 +40,9 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - **1 Samuel 25: Nabal and Abigail (alluded to)** — Abigail, "that beautiful woman," offered "the beauty waters of her hearts" and invited Nabal; he would not come, and "God killed him."
 - **Closing prayer allusion** — "that one who loved us and gave himself for us" echoes Christ's self-giving love (cf. Ephesians 5:25; Galatians 2:20) — no citation given.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: recap of the masculinity message**
   - Opening word of appreciation for the music ministry at TFF.
@@ -127,7 +130,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
   - Center conviction: "We'll never be the men and the women that you call us to be until we've spent time at the feet of Jesus, until we've come to the cross and dealt with the issue of sin in our lives, until we spend time in your book and we hunger and thirst for this righteousness that is reflected in masculinity and femininity."
   - Prayer to bear the image God wants us to bear as men and women — in Jesus' name, Amen.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Beauty (two aspects)** — Outward adornment (good, "do them," but not the sole objective) and inward beauty of the heart — "the hidden person of the heart" with the imperishable quality (1 Peter 3:3–4).
 - **The imperishable / unfading quality** — "A quality that remains the same under the storms of life"; "the unfading quality of a gentle and a quiet spirit" that nothing can remove or change.
@@ -140,7 +144,8 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - **Readiness for marriage** — A heart "saturated with the love of God"; the ability to "live without the love of a husband" (from Proverbs 30's "unloved woman").
 - **Rest** — The woman's strength: to rest in and trust God, like Mary at the Lord's feet — "this is where beauty begins."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Women: examine the week's ledger — time spent on hair, makeup, and nails versus time spent adorning the hidden person of the heart; the inward pursuit is the weightier one.
 - Keep outward adornment in its place: nothing wrong with it, but don't make it the only objective; cultivate inward beauty that grows and transcends the physical.
@@ -154,13 +159,16 @@ source_file: The Call of a Woman to Beauty (Femininity).md
 - Husbands: don't let the frustration of home and marriage control you or embitter you toward your wife (Colossians 3, as cited); live with your wives in an understanding way (1 Peter 3:7).
 - Every woman will face abuse in some form (the speaker's claim): respond by coming to the Lord — never by losing beauty or offering immodesty.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "And this morning we want to look at the call of a woman to beauty. The call of every woman to beauty."
 - "No woman can sustain external beauty any more than a man can sustain being handsome as the years go by. Age takes its toll. No amount of cream can keep away the wrinkles."
 - "If immodesty is a distortion of beauty, then I suggest that feminism is a rebellion against beauty."
 - "Loud women are ugly women."
 - "We'll never be the men and the women that you call us to be until we've spent time at the feet of Jesus."
+
+///
 
 
 ---

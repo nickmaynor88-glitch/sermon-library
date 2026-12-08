@@ -21,7 +21,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 
 **Transcript completeness:** Largely complete — the message ends with a closing prayer. A few passages are garbled or unclear (flagged under Transcript Notes below). The date is inferred from the filename (052525 → May 25, 2025). The speaker is identified only as "Ron" in the filename; he mentions his wife "Wendy," says he is 74 years old, and has been married almost 52 years.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 15 (main passage; esp. 15:2-6)** — The vine and the branches. Jesus' charge as He prepares to leave: "I want you to bear fruit for me. That's your job." Verse 2: every branch in Him that does not / stops bearing fruit — the Father "lifts it up" (the speaker's proposed reading, rather than "takes it away"); every fruit-bearing branch He "cleanses" (his rendering of "prunes"). Verse 3: "You are already clean." Verse 4: abide in Me — the secret of fruit-bearing. Verse 5: apart from Him, no fruit. Verse 6: the abiding-refusing branch is thrown away, withers, and is gathered for burning — applied to believers as loss of fruit/reward, not loss of salvation.
 - **1 Thessalonians 4:11** — "Make it your ambition to lead a quiet life, attend to your own business, work with your hands" — an example of an ordinary believer living an extraordinary life.
@@ -39,7 +40,9 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - **Ephesians 5:25 ("Husbands, love your wives")** — Alluded to (not cited by name); repeated twice in the sermon as a standing command for every believer.
 - **Children, obey your parents** — Alluded to (not cited by name; cf. Ephesians 6:1-3; Colossians 3:20): obedience is offered as one way young believers (some professed faith at ages four to ten) can bear fruit.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction — the series theme (John 15; 1 Thess 4:11; 2 Thess 3:12)**
   - "Ordinary people" = all of us as Christians; every Christian is by nature extraordinary, so the better phrase is "ordinary believers living extraordinary lives"
@@ -103,7 +106,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
   - Asking to abide in Christ, to learn His heart (as a husband, a mother, a child), to be changed into His likeness, and to bear fruit for Him
   - "Let that be our ambition. Our calling. Our passion."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Abide** — "Maintaining an intimate connection with the Lord Jesus Christ" — being intimately connected to Christ so that "the juices from me have got to flow through you"; being close to Him, listening to Him, obeying Him. The secret of fruit-bearing (John 15:4).
 - **Bearing fruit** — What makes the ordinary believer's life extraordinary; the will and charge of God for His people during Christ's absence ("I want you to bear fruit for me. That's your job.").
@@ -115,7 +119,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - **Increase vs. stasis (2 Peter 1:8)** — Spiritual qualities must be increasing; where there is stasis there is diminishment. "If these qualities are yours and are increasing, they render you neither useless nor unfruitful."
 - **Propitiation** — Used in the closing prayer: the Father gave His Son "to be the propitiation for our sins."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask the message's opening question: "Is that my desire in life? Do I really want to be a fruit bearing branch for the Lord Jesus Christ?"
 - Examine the connection: What's my Bible study like? How much time do I spend in the Word of God? How much time do I pray? How much time do I spend with the children of God?
@@ -130,7 +135,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - Young people: "you've got decades in front of you. What do you want to do with your life?"
 - Let your home be a sweet aroma: ordinary marriages, children, and households that visitors "sense something" about.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "I don't want to waste my life doing the insignificant."
 - "Here's the secret in all of this... Here's the secret to fruit bearing. Abide in me."
@@ -138,7 +144,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - "Careless, indifferent people that don't give a hoot about the way they do things will never be godly. Never. Not in a hundred years."
 - "We're just ordinary people. And we're given the privilege of living extraordinary lives by bearing fruit for the Lord Jesus Christ."
 
-## Transcript Notes (flagged gaps)
+/// details | Transcript Notes (flagged gaps)
+
 
 - The date is not stated in the transcript; it is inferred from the filename (052525 → 2025-05-25).
 - The speaker is identified only as "Ron" (filename); no surname, church name, or full title is given. "PFF" appears (likely the local church's initials) but the sentence containing it is garbled: "Now, PFF has had. Now, we've done that."
@@ -149,6 +156,8 @@ source_file: Ordinary People Living Extraordinary Lives — Message 3.md
 - The speaker attributes "You've left your first love" to the Laodicean church; the quoted language corresponds to the letter to the church in Ephesus (Revelation 2:4-5). Recorded as spoken, not corrected.
 - The speaker says of the weighed-down limb section, "we're not even going to get to that part of the message," then briefly names the three weights (world, flesh, enemy) — some planned material may not have been delivered or recorded.
 - The transcript ends with the closing prayer ("Amen"), so the message appears complete overall.
+
+///
 
 
 ---

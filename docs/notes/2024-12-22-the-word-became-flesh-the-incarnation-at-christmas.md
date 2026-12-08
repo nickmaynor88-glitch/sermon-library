@@ -27,7 +27,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 
 *Transcript note: this is a fragmentary auto-transcription (broken lines, some garbled words, e.g. "Dachshain"/"Dexheim" for the German town, "John Peterson" for Jordan Peterson). The ending is incomplete — it breaks off mid-song. Unclear or missing passages are flagged rather than filled in.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 1:14** — The central text: "The word became flesh." Four words that capture the whole Christmas story; John leaves the details to Matthew and Luke.
 - **John 1:1-5** — "In the beginning was the word… the word was with God… the word was God"; all things came into being through Him; "In him was life, and the life was the light of men. The light shines in the darkness." Used to show the word is eternal, divine, Creator, and the source of all life and light.
@@ -46,7 +47,9 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - **Ephesians 5:25 (alluded to, not named)** — "Husbands love your wives just like Christ loved the church."
 - **Romans 7 (alluded to, not named)** — The "law of sin" flowing "through our veins" in contrast to Christ's perfected body.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: the greatest event the world has ever known**
   - December 22, the Sunday before Christmas — a time "to remember the greatest event that this world has ever known. That is God giving us his son."
@@ -147,7 +150,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
   - "I've got to be about my father's business" (the 12-year-old Christ, Luke 2:49, alluded to) — "Let us be about our Father's business."
   - The transcript ends mid-song ("We're going to have to be about…") — the closing is fragmentary and incomplete.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The Word** — The eternal, pre-incarnate Christ (John 1:1-5): with God in the beginning, God Himself, through whom all things came into being, the source of all life and light.
 - **Incarnation** — "The word became flesh" (John 1:14); "God giving us his Son"; the divine taking on a real human body — "God indwelling the human body."
@@ -158,7 +162,8 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - **Prepared / perfected body** — From Hebrews: Christ came with a body prepared (perfected) by God, unlike our bodies of sin with "a law of sin" flowing through us — enabling Him to be a sacrifice for sins and do the will of God.
 - **Joy vs. pleasures/happiness** — The speaker's personal distinction: "I'd known some pleasures and happiness in my life. But I'd never experienced joy" until the good news of salvation came to him.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine your own belief: "Do I believe this? And if so, has it radically changed my life?" — genuine belief in the incarnation should radically change a life.
 - Believe God's word to you (from Zacharias): unbelief has "serious consequences"; do not struggle to believe God's message to us.
@@ -169,13 +174,16 @@ The transcript states no title and no speaker name; the title is left as "Unknow
 - Be about the Father's business every day, as the 12-year-old Christ said, "I've got to be about my father's business."
 - Model character on Christ: be a man like the Lord (strong yet gentle, never sinning); be a husband like Christ loved the church; be a woman adorned with His beauty.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The word became flesh. That's it. That's the Christmas story."
 - "You ever heard of anybody been born a king? He was. No one in history before and no one after has ever been born a king."
 - "You'll never find life and light except where you find Christ. Never. Never."
 - "The word became flesh, the divine became a man, so that we as men… can become divine — well like him. He'll teach us how to do that."
 - "That's what Christmas is all about. And that's what we should be all about every single day of the year."
+
+///
 
 
 ---

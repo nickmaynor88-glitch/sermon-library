@@ -20,7 +20,8 @@ source_file: The Genealogy of Jesus.md
 
 > Source notes: the transcript contains no stated title, speaker, or date. The title is taken from the sermon's opening ("the genealogy of the Lord Jesus"); the date (Jan 8, 2023) and speaker ("Brian") are inferred from the filename. The transcript is substantially complete (it runs to a clear closing doxology-style finish), but a few spots are garbled or unclear — noted inline where relevant.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 1:1-17** — The primary text: "the book of the genealogy of Jesus Christ, the son of David, the son of Abraham"; the three sets of 14 generations as a memorization device.
 - **Luke 3:23-38** — The second genealogy: Jesus "being the son (as was supposed) of Joseph," working backwards to "Enos, the son of Seth, the son of Adam, the son of God."
@@ -50,7 +51,9 @@ source_file: The Genealogy of Jesus.md
 - **1 Corinthians 15:45-49 (speaker cites 1 Corinthians 15, quoting v. 47)** — The first man Adam became a living being; the last Adam became a life-giving spirit; the first man was from the earth, a man of dust; the second man is from heaven.
 - **Malachi (alluded to)** — The last word of God to Israel through the prophets, ~400 years before Matthew's opening.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: the great question — "Who is Jesus?"
   - The crowds' insufficient answer: "the prophet Jesus from Nazareth of Galilee" (a true identification, but not encapsulating who he is).
@@ -122,7 +125,8 @@ source_file: The Genealogy of Jesus.md
   - He fulfills all the promises of old, from Adam to Abraham to David, and becomes the source of salvation for all who come to him.
   - "He's the son of man. He's the son of God. He's the Messiah. It's he who came to save his people from their sins. He's the object of our worship."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Messiah / Christ** — Messiah is the Hebrew title for the one who would come and save; Christ is the Greek equivalent — "really the same word."
 - **Jesus** — "Yahweh saves / Jehovah saves / God saves," or simply "Savior"; the Greek version of the Hebrew name Joshua; a fairly common name, but "Jesus Christ" is completely different.
@@ -137,7 +141,8 @@ source_file: The Genealogy of Jesus.md
 - **Incarnation / Emmanuel** — "God became a man… and he dwelt amongst us, yet he was without sin. He is God with us."
 - **Kingdom of heaven** — the kingdom Jesus brings, "entered into by faith" (Matthew's emphasis).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Every person must answer the question "Who do you say that I am?" — the crowds' "prophet from Nazareth" is an insufficient answer; the genealogy demands more than this.
 - "All these things are written for our instruction" — even the passages we skip (long lists of names) are God-breathed and instructive.
@@ -148,13 +153,16 @@ source_file: The Genealogy of Jesus.md
 - The genealogy's stories of disobedience paired with stories of grace and redemption point to the breaking of the curse of sin.
 - He is "the object of our worship."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "You are the Christ, the son of the living God."
 - "Jesus means Yahweh saves. Jehovah saves. God saves. Or simply, it just means Savior."
 - "The shame of the terrible sin of David would not be glossed over by God, not even in the genealogy of his own son."
 - "He was born from a line of sinners, but he came without sin."
 - "The genealogy of Jesus that shines light on the wonder, the whole wonder of salvation."
+
+///
 
 
 ---

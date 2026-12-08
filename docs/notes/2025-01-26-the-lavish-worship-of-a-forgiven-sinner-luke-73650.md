@@ -21,7 +21,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 
 **Transcript status:** The transcript appears complete (announcements → message → closing prayer). It is a raw, line-by-line transcript with heavy fragmentation and several obvious transcription errors (e.g., "alabaster bile" for "alabaster vial," "poor bile" — likely "poor vial," "set tree" — likely "set free," "load" for "loaf"). Quotations below are stitched from the fragmented lines where the sentence is clearly continuous; wording is otherwise preserved as transcribed.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Cited in the sermon:**
 
@@ -42,7 +43,9 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - "Wearing the robes of righteousness" — in the closing prayer.
 - The breaking of bread / loaf and cup — the Lord's Table, repeatedly referenced as the place where the congregation hears "Your sins are forgiven" and "Your faith has saved you."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening / announcements**
   - Young People's Meeting rescheduled: Nathan and Myers were absent and the meeting was directed to them; it will be re-set, "TBA will be announced."
@@ -128,7 +131,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
   - "Let us hear afresh what you said to her: Your sins are forgiven… Go in peace."
   - Going out with sins forgiven, peace with the holy God, changed, "wearing the robes of righteousness," taking our place amongst the redeemed, bringing glory and honor, and being like this woman day after day — bowing at His feet and worshiping Him.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine encounter** — "That divine encounter that must take place at the foot of the cross. My eyes filled with my sin and staring at the Savior… No one can be saved without that divine encounter." The necessary heart-work for both being forgiven and becoming a forgiver.
 - **Rich worshiper** — One who sees the enormity of his sin and realizes he has been richly forgiven; he gives more (financially), serves more, and puts more of his life on the altar for Jesus Christ (hearing Romans 12).
@@ -137,7 +141,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - **Contempt / disdain** — Looking down on others' sin while being blind to one's own; the symptom of distorted eyes about one's own sin ("when my eyes are filled with your sin… I'm blind to who I am and what I am").
 - **The breaking of bread** — Designed to warm hearts and draw believers close to the Lord; at the table He says to us, "Your sins are forgiven" and "Your faith has saved you."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Do not separate yourself from "sinners" like the woman — "We are made of exactly the same stuff that this woman was made of. What she was, we are."
 - Look in the mirror as the tax collector did: see yourself as a sinner as the Holy Spirit shows you, and pray "God, be merciful to me, a sinner."
@@ -149,7 +154,8 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - Go in peace: live life to the fullest, bring glory to God, and let others see your beauty so that they may be captivated and come to Christ to be transformed.
 - (Announcement) Young People's Meeting to be rescheduled; date TBA.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We are made of exactly the same stuff that this woman was made of. What she was, we are."
 - "Self-righteous people never get their prayers up to heaven."
@@ -157,13 +163,16 @@ source_file: The Lavish Worship of a Forgiven Sinner (Luke 7 - 36–50).md
 - "People who are richly forgiven — they see the enormity of their sin and they realize that they have been richly forgiven — will become rich worshipers."
 - "When my eyes are filled with your sin, make no mistake about it, I'm blind to who I am and what I am."
 
-## Transcript Notes (fidelity flags)
+/// details | Transcript Notes (fidelity flags)
+
 
 - No title, date, or series is stated in the transcript; title left as "Unknown," date taken from the filename, speaker from the transcript itself ("Ron Locklear," confirmed when an old woman addresses him by name and he answers "yes").
 - The transcript is a raw line-by-line transcription with heavy fragmentation; quotes above stitch fragmented lines only where the sentence is clearly continuous.
 - Obvious transcription errors noted in place (e.g., "alabaster bile" ≈ "alabaster vial," "set tree" ≈ "set free," "load" ≈ "loaf," "poor bile" — word unclear). These were not silently corrected.
 - The speaker flags his own inferences: the woman's identity as a prostitute and her prior encounter with Christ are presented as strong suggestions from the story's construction, not explicit text.
 - "Kevin" is referenced as having spoken earlier that morning ("Kevin reminded us of this this morning"); his message is not part of this transcript.
+
+///
 
 
 ---

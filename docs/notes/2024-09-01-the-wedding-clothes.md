@@ -22,7 +22,8 @@ source_file: The Wedding Clothes.md
 
 **Main theme:** The parable of the wedding feast (Matthew 22:1-14) is a warning to professors of Christ who are not possessors of Christ — the wedding clothes are the sanctified robes of righteousness Christ provides the moment we put our faith in him, and true possession of Christ is evidenced by a sanctified life that produces fruit.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Primary passage**
 - **Matthew 22:1-14** — The parable of the royal wedding feast: the king prepares a feast for his son; the originally invited (Israel) refuse, ignore, and kill his slaves; the king destroys the murderers and burns their city; the gospel goes to the highways and to "both evil and good"; a man is found without wedding clothes and is cast into outer darkness. Read as the sermon's base text.
@@ -80,7 +81,9 @@ source_file: The Wedding Clothes.md
 - **Galatians 5:16-17** (alluded to) — "Am I facing life in the energy of the Spirit of God or in the flesh?"
 - **John 1:29** (alluded to, in the closing prayer) — "That Lamb of God that came down to take away our sins."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: the spiritual wardrobe
   - 1 Peter 5:5 (cited as "1 Peter") — clothe yourselves with humility; an exhortation to young men that applies to all.
@@ -174,7 +177,8 @@ source_file: The Wedding Clothes.md
   - "That's what sanctification is all about: day by day growing — putting off the old, putting on the new; putting off these besetting sins, laying them down, and putting on the character of Christ."
   - The speaker's closing prayer: thanksgiving for the person of Christ, the Son of God, the Lamb of God who came to take away our sins (John 1:29, alluded to); for the work done for us on the cross and the work done to us on the cross — becoming new creatures, being filled with the Holy Spirit, having all the power of the resurrection available "so that we might walk in a way that is worthy"; that these truths would help us identify who we are in Christ and help us live out who we are in Christ.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Wedding clothes** — "The sanctified robes of righteousness that are provided for us by Christ the moment we put our faith in him"; they come to us by the finished work of Christ (Hebrews 10:14; 1 Corinthians 1:30).
 - **Professor vs. possessor** — one who professes Christ without possessing him; the parable of the wedding feast is a warning to such people; possession is evidenced by sanctification that produces fruit (Matthew 21:43) and by walking in light and love (1 John).
@@ -186,7 +190,8 @@ source_file: The Wedding Clothes.md
 - **Position vs. condition/practice** — in Christ our position never changes ("safe and secure"); our daily condition and walk are in direct proportion to whether we live out the truths of our position or yield to the lust of the flesh.
 - **The spiritual wardrobe** — things in our spiritual wardrobes we can't get rid of but don't have to wear; we put them off and put on the new self (Colossians 3; 1 Peter 5:5).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask the question: "Am I wearing the wedding clothes?" Examine whether you are a professor or a possessor — test yourself by the marks of 1 John: walking in the light, walking in love, holding his teaching, producing fruit.
 - Deal with sin day by day, week by week: face yourself in the mirror; acknowledge the sin, repent, grieve over it, confess it to the Lord, and receive his forgiveness and cleansing — every failure is an opportunity to grow "a little bit."
@@ -198,7 +203,8 @@ source_file: The Wedding Clothes.md
 - When the Lord brings you to your senses, go back to the father and confess, "I've sinned" — he takes off the filthy rags and puts the wedding clothes on you again.
 - Make "All to Jesus I Surrender" your own prayer — ask how far you have gone in your surrender, and whether you are holding back.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 (Re-flowed from consecutive lines of the fragmented transcript; wording is the speaker's.)
 
@@ -208,7 +214,8 @@ source_file: The Wedding Clothes.md
 - "Every failure we have with sin is an opportunity for us to face ourselves in the mirror."
 - "Good theology does not separate faith from obedience. Good theology does not separate justification from sanctification."
 
-## Transcript & Source Notes
+/// details | Transcript & Source Notes
+
 
 - Source file: `C:\Users\Admin\Desktop\Temp\09.1.24 - Ron .txt` (note the trailing space before `.txt`).
 - Date (2024-09-01) and speaker ("Ron") are taken from the filename; the transcript itself states neither.
@@ -221,6 +228,8 @@ source_file: The Wedding Clothes.md
 - Quotations in these notes re-flow consecutive fragmented lines into full sentences; no words were invented.
 - The sermon belongs to a series studying sanctification ("we're studying in sanctification... we're studying the power of sin") and transitions into Romans 6 next ("we'll be going to Romans chapter 6 now"; the second half of chapter 6 has not yet been reached).
 - The transcript ends with a closing prayer and appears complete.
+
+///
 
 
 ---

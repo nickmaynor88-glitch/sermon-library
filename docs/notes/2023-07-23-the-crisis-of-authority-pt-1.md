@@ -28,7 +28,8 @@ source_file: The Crisis of Authority pt. 1.md
 - The transcript ends abruptly with noise after the closing prayer ("amen / out / we / we / we").
 - Garbled or uncertain passages are flagged where they occur (e.g., "ties" for *tithes*; "George Merlin" for the name of the orphan-house story's benefactor; "this loop and this cup" for the table emblems).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Primary texts:**
 
@@ -57,7 +58,9 @@ source_file: The Crisis of Authority pt. 1.md
 - **The Lord's table emblems** — In the closing prayer: "this loop [loaf] and this cup remind us that in your holiness you've made a way for us to come through the blood of your son."
 - **An "elsewhere" teaching on praying at all times** — The transcript here is garbled ("we aren't always to pray… taking that literally… praying at all times"); likely a reference to praying without ceasing, but the speaker does not cite it clearly.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: gathering as the "family hour" to hear God speak**
   - The congregation will celebrate its 29th anniversary this coming November (church news).
@@ -148,7 +151,8 @@ source_file: The Crisis of Authority pt. 1.md
     - Renewed mention of abortion and the trafficking of human lives: "give us a passion to fight this evil."
     - "In Jesus' name, amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Hallowed be your name** — To be occupied with the holiness of God in prayer; capturing the reverence of God's name. A right sense of His holiness produces a desire for personal holiness ("Be ye holy" is our calling).
 - **God's kingdom / sovereignty** — God is at work saving people out of this world and will establish a millennial kingdom; His sovereignty covers every aspect of life. Contrasted with the kingdoms we build for ourselves (the rich fool's "my crops, my barns").
@@ -160,7 +164,8 @@ source_file: The Crisis of Authority pt. 1.md
 - **Stewardship** — Seeing ourselves as stewards who live dependently upon the Lord; giving must never be grudging, under compulsion, or by pressure — "God loves a cheerful giver."
 - **The evil one / the evil system** — "The whole world lies under the power of the evil one" (1 John); believers are under attack from evil and an evil system, so deliverance from evil ("the evil one") is a priority of prayer, coupled with active opposition — tearing down the high places that exalt themselves against God's holiness.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Practice praying at all times — no matter where you are or what you're doing, cast each thought before the Lord (the speaker's own stated practice).
 - Before praying, examine your relationships: if there is something with your brother, wife, husband, or children, be reconciled first, then come back (cf. Mt 5:23-24, alluded to).
@@ -174,13 +179,16 @@ source_file: The Crisis of Authority pt. 1.md
 - Support missionaries: pray for and financially partner with Jacob Johns' ministry bringing comfort and the gospel to the dying in India.
 - Pray for speakers and teachers: sensitivity to the Holy Spirit, and that the Lord would bring the passages and words His people need.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Prayer should be a time when we readjust ourselves so that we are occupied with that."
 - "The Lord give it, the Lord take it away. Blessed be the name of the Lord." (quoting Job 1:21 on dependent living)
 - "Your relationship with me is dependent upon your relationship with your wife, your children, your parents, your brothers, your sisters in Christ." (paraphrasing the Lord's teaching, in God's first-person voice)
 - "We need to be praying like we've never prayed before."
 - "May the Lord help us to pray like that, and we'll see big things happen."
+
+///
 
 
 ---

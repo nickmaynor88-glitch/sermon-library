@@ -23,7 +23,8 @@ The transcript states no title; the working theme is drawn from the speaker's ce
 
 Transcript notes: the message begins mid-sentence and ends garbled/cut off, so the opening and closing are incomplete. Title, speaker, and date are not stated in the transcript itself; speaker ("Ron") and date (June 2, 2024, read as M.D.YY from the filename "6.2.24") are inferred from the filename. An abbreviation "PFF" (appearing once near the middle) is unclear — likely a local church name. One aside ("I've got four children… I've got 21") is garbled and its meaning is uncertain.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 5** — Named as the pattern for excommunication: where the church has proven a case (immoral issues) and the person refuses to repent, that person is excommunicated — contrasted with the lighter handling urged earlier in the message.
 - **Matthew 18** — Named alongside 1 Corinthians 5 as the church-discipline context for dealing with an unrepentant brother.
@@ -34,7 +35,9 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - **Romans 14** (chapter) — Returned to at the close: "I'm not going to sacrifice life just because there is weakness in faith" (applied to the hypothetical of attending a church with diminished life).
 - **Allusion at the open (book not named)** — "Don't you go to the house and eat with them, don't socialize with them, keep a distance yourself from those people" — echoes 1 Corinthians 5:11, which is named later in the message; the speaker does not cite the reference at the opening.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening (transcript begins mid-message): believers caught up in heavy drinking and worldly business practices ("the smoke is there" though nothing can be proved)
   - Take note of them, but do not excommunicate them — these are not the proven, unrepentant immoral cases of 1 Corinthians 5, Matthew 18, or Luke 17
@@ -81,7 +84,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
   - Not judgmental but wise; setting good examples; wisdom to judge evil to be evil and good to be good; a spirit of love and acceptance
   - Discernment for family members and precious friends "caught up in so much junk," while sensing fellow brothers and sisters in Christ
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Life vs. light** — The basis of fellowship, unity, and acceptance of one another is life (being a true believer with life in Christ), not light (how fully someone measures up to the congregation's doctrinal and moral understanding). "We receive others… because of their life."
 - **Avoidance vs. excommunication** — Two distinct responses in the speaker's framework: proven, unrepentant immoral cases (1 Corinthians 5, Matthew 18, Luke 17) are excommunicated; believers caught up in worldly practices without proof or refusal-of-repertion proceedings (the 2 Timothy 3 profile) are simply avoided — "put a social distance between you."
@@ -89,7 +93,8 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - **Eagle eye of condemnation** — A disposition that fixates on and focuses upon others' differences, producing contempt and disdain (Groves's warning to Darby).
 - **Areas of conscience** — Non-essential matters on which believers differ (days, meat, wine, TV, dress) that must not be made into church-wide issues or imposed on others.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take note of believers caught up in worldly excesses and put a social distance between you (don't eat at their house, don't socialize), but don't regard them as enemies and don't excommunicate them.
 - Receive every true believer whether they measure up to your light or not; never reject others because of their systems or theology.
@@ -100,13 +105,16 @@ Transcript notes: the message begins mid-sentence and ends garbled/cut off, so t
 - Don't impose areas of conscience (media, dress, food, days) on others, and don't let the most legalistic person in the assembly set the standard for everyone.
 - Pray for balance: separation from evil without isolationism; not judgmental but wise; good examples; a spirit of love and acceptance; discernment for family and friends caught up in the world.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The basis of our fellowship is life, not light."
 - "Being one in Christ is greater than being one with us."
 - "We must focus more on life and love than we do on doctrine and opinion."
 - "We want to be known more for what we witness for as opposed to what we witness against."
 - "I'm not going to sacrifice life just because there is weakness in faith."
+
+///
 
 
 ---

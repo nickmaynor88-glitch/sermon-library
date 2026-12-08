@@ -25,7 +25,8 @@ source_file: Spiritual Gifts.md
 - Church referenced only by the abbreviation "PFF" (line: "the multiplicity of things that happens right here at PFF"); the transcript does not expand it.
 - This was a short exhortation — the speaker says he is "committed to only being up here for about 10 to 12 minutes."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 12:1** — The main text, read aloud: "Now, concerning spiritual gifts… I do not want you to be uninformed or different versions of ignorant."
 - **1 Corinthians 12:2** — Quoted as context: "you know that when you were pagan, you were led astray in mute idols, however you were led."
@@ -41,7 +42,9 @@ source_file: Spiritual Gifts.md
 - **Alluded to but not cited**: the "living stone" imagery ("You are a living stone in my church") — cf. 1 Peter 2; the speaker never names the reference, so none is asserted here.
 - The opening line "First reading 12" is unclear in the transcript and is not treated as a citation.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening context: things God does not want us ignorant of**
   - God's plan; salvation is "out of the good grace of God" — "don't forget your place."
@@ -76,7 +79,8 @@ source_file: Spiritual Gifts.md
   - "We're not supposed to go through this world scratching our head… 'What am I supposed to be in God's church?' We just read that God doesn't want you and I to be ignorant of that. He wants you and I to find one of those places."
   - Final refrain: "Gifts, ministries, activities, all being directed by one Lord and one Spirit."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Spiritual gifts** — The varieties given in the body of Christ ("verse 4 says there are varieties of gifts"); giftedness is real and distributed within the body, though "you and I may not see it."
 - **Living stone** — The speaker's image for each believer personally placed by God in His church: "You are a living stone in my church… that little nook on the wall, that's yours. That's who you're going to be." Stones come in different weights (pebble, hundred-pound, 500-pound, one-ton, 2,000-pound), but all are living stones in the same wall. (He does not cite the "living stone" scripture.)
@@ -85,7 +89,8 @@ source_file: Spiritual Gifts.md
 - **Overcoming** — "We are to be overcomers," grounded in "he who is in you is greater than he who is in the world" (1 John 4).
 - **One Lord, one Spirit** — The unifying reality behind the variety: "there are varieties of gifts… it's the same Spirit… varieties of service… the same Lord… varieties of activities." Diversity of function, unity of source.
 
-## Practical Application
+/// details | Practical Application
+
 
 - "Don't be ignorant about spiritual gifts" — chew on the passage, meditate, and keep asking "what this means for each one of us."
 - Find your place in the body rather than "scratching our head" about your role; if God has called you to a large place ("a 2,000-pound stone"), "I believe the Lord will reveal it to you."
@@ -96,7 +101,8 @@ source_file: Spiritual Gifts.md
 - Test teachings and teachers by two things: the confession (Jesus is Lord / come in the flesh) and the life ("the nitty-gritty of life"), not words alone.
 - Notice and honor the variety of God's movement around you — services and activities at PFF, including what the young people have done.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There's a place for every child of God."
 - "Scott, don't be ignorant that you aren't a 2,000-pound stone. Scott, be aware that you're somewhere closer to the pebble. And guess what? You're on the right path."
@@ -104,7 +110,8 @@ source_file: Spiritual Gifts.md
 - "We're not against each other. We're for each other."
 - "Gifts, ministries, activities, all being directed by one Lord and one Spirit."
 
-## Transcript Quality Notes
+/// details | Transcript Quality Notes
+
 
 This transcript is an automatic transcription with several garbled passages. Noted plainly, not filled in:
 
@@ -116,6 +123,8 @@ This transcript is an automatic transcription with several garbled passages. Not
 - "What good is the foot without an angel?" — garbled; intended meaning unclear.
 - "First reading 12" (opening line) and "if we went down in verse 12" — verse references unclear in the transcript.
 - "Trish," "Ron," and "PFF" appear without full identification.
+
+///
 
 
 ---

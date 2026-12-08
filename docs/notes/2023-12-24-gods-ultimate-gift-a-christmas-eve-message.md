@@ -25,7 +25,8 @@ No title was stated in the transcript; the speaker is identified only as "Ron" (
 
 *Transcript notes:* the recording captures a continuous segment (opening call to thanksgiving through the announcement of the closing Christmas carol). It appears to be auto-transcribed: lines are fragmented and a few passages are garbled (flagged below where relevant). The speaker refers to a reading from Isaiah "this morning" but never identifies the chapter and verse.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by name in the sermon:
 
@@ -47,7 +48,9 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Isaiah (passage not identified)** — "We read about that gift this morning in Isaiah. God coming to His own people." The speaker does not state the chapter/verse; the following words ("I've come down to bind your heart to mine. Receive me") read like hymn/chorus language rather than the Isaiah text itself, and the transcript is garbled here.
 - **"Come to me"** — appears in a broken passage ("his offer come come to me") amid the theme of a rejected gift; the intended citation is unclear and is not listed as a reference.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Christmas is a good thing to celebrate — it brings people together
   - Opening call: be in good health, gather with the Lord's people, remember the Lord who remembered us, bow our hearts in thanksgiving — not just this morning, but through the day
@@ -100,7 +103,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
     - "Whoever loves the Father loves the child that is born of Him"
   - Closing charge: "Christmas is Christ Jesus coming into the world to save sinners, to save us" — continue in worship; the service ends with a closing Christmas carol
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The Christmas spirit / the spirit of Christ** — the Spirit that indwells believers; it "encompasses, displays, proclaims the love of Christ." Losing it means a face is missing from the assembly even while the person is still alive.
 - **The ultimate gift** — the birth of Christ Himself: "the Savior Himself, all of His grace, all of His mercy." Earthly gifts are only shadows and expressions of love pointing to it.
@@ -109,7 +113,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Justification as a gift** — cited to Romans 3:24; salvation is "not of yourselves... it is the gift."
 - **New birth** — Christ was born into the world "to enable us to be born again into the spiritual realm"; His birth is the catalyst for our regeneration and for the eternal Christmas (heaven).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Bow your hearts in thanksgiving — not just at the service, but "through the day, into the morning."
 - Give the Lord thanks for being spared by grace amid "stories of those with loss and sickness and suffering."
@@ -118,7 +123,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - Receive the gift rather than reject it; rejoice that by grace you have accepted it.
 - Value the gatherings, traditions, and cards that bring family and friends together — Christmas "has a way of bringing people together."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Christmas truly is a wonderful time of the year, is it not? I've come to love Christmas more and more."
 - "The very, very bestest of Christmases down here will always have something about them, in them, that's sad, sorrowful. Someone, some face, will always be missing."
@@ -127,6 +133,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - "Brother, your body's been wrecked by sin. So what? You have been perfected by Christ."
 - "He was born into this world to... enable us to be born again into the spiritual realm of an eternal Christmas — and that's what heaven is going to be."
 - "Oh beloved, we're looking forward to a Christmas that will never end."
+
+///
 
 
 ---

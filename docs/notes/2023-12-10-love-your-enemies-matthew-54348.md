@@ -21,7 +21,8 @@ source_file: Love Your Enemies (Matthew 5 - 43–48).md
 
 Christ commands His followers to love their enemies and pray for those who persecute them — illustrated by World War II stories of kindness toward enemies that led people to salvation.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 5:43–48** — The main passage read (the speaker corrects himself from verse 44 to verse 43): "You have heard that it was said, you shall love your neighbor and hate your enemy. But I say to you, love your enemy and pray for those who persecute you, in order that you may be sons of your Father who is in heaven… Therefore, you are to be perfect as your heavenly Father is perfect."
 - **"Eye for an eye"** (alluded; the law taught to the Jews, e.g. Exodus 21:24) — Mentioned as the Jewish teaching Jesus contrasts: the Jews "would have been taught an eye for an eye" and wanted to rise up against their Roman captors, "but here the Lord is teaching something different."
@@ -34,7 +35,9 @@ Christ commands His followers to love their enemies and pray for those who perse
 - **Matthew 5:39** (alluded; same Sermon on the Mount context) — "Will you give him the other cheek?" — asked rhetorically of someone who slaps you in the face: "that's not an easy thing to do."
 - **Philippians 3:8** (alluded; speaker says "what Paul would say" without citing the book) — "all these things I count as lost" — applied to the Japanese pilot renouncing his celebrity status and warrior code.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening illustrations** (from an article the speaker read the past week; the Pearl Harbor anniversary fell "this past week")
   - A Japanese pilot led the charge on Pearl Harbor ("Tora! Tora! Tora!" — "tiger, tiger, tiger"), hating America "with all of his being, with all of his fiber," aiming to sink ships and kill Americans.
@@ -74,7 +77,8 @@ Christ commands His followers to love their enemies and pray for those who perse
   - "It all started with him being intrigued by people loving their enemies, simply fulfilling what the Lord had asked them to do."
   - Closing petition: "may the Lord help us to love our enemies, to pray for them."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Love your enemy** — Christ's direct counter-command to "love your neighbor and hate your enemy" (Matthew 5:43–44); extended beyond neighbors and friends to "those who persecute you," abusers, and killers.
 - **Be a light** — The speaker's framing: God deliberately places believers in difficult, demanding situations "to be a light" to the people there; enduring difficult people is an opportunity for witness.
@@ -82,7 +86,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - **Warrior code vs. calling** — The Pearl Harbor pilot "renounced his warrior code… and exchanged it for a calling" — the speaker's illustration of Paul's "all these things I count as lost" (Philippians 3:8, alluded).
 - **Perfect as the Father is perfect** — Read from Matthew 5:48 as the passage's standard; the transcript does not further explain it.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Replace "I don't like so-and-so" with specific prayer for that person: "I need to pray for the way so-and-so speaks… I need to pray for the way he treated his wife."
 - Pray for enemies and persecutors — and also for political opponents: "we pray for our president… In the same way, we should pray for our enemies."
@@ -92,7 +97,8 @@ Christ commands His followers to love their enemies and pray for those who perse
 - Show active kindness ("a glass of water") to enemies instead of hatred.
 - Before loving an enemy, remember your own standing: a sinner saved by the same Savior — "That man is just like me. He's a sinner in need of a Savior."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The moment we start to see our enemies on the same level that we are is the moment we can love them."
 - "That man is just like me. He's a sinner in need of a Savior."
@@ -100,11 +106,14 @@ Christ commands His followers to love their enemies and pray for those who perse
 - "God puts us in those situations to be a light."
 - "It all started with him being intrigued by people loving their enemies, simply fulfilling what the Lord had asked them to do."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - **Completeness:** The transcript is substantively complete but appears to be machine-transcribed; roughly lines 92–144 and 270–360 are heavily fragmented into short phrases. The sense is recoverable and no doctrinal gaps were filled.
 - **Unnamed persons:** The Pearl Harbor pilot's name is not given ("Unfortunately, I can't remember his name"); the nurse and the Doolittle Raid pilot are also unnamed. The stories are attributed by the speaker to an article he read.
 - **Identifiers:** No title, full speaker name, or date is stated inside the transcript itself; speaker ("Kevin") and date (2023-12-10, US format) are inferred from the filename.
+
+///
 
 
 ---

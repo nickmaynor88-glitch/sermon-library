@@ -25,7 +25,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - **Series note:** This message is explicitly part of a series — the speaker closes by promising that "next time we'll set our hands to the instruction that God has given us as mothers and fathers, grandparents, to discipline our children."
 - **Completeness note:** The transcript runs from the opening remarks through the closing prayer and appears complete, though it is verbatim and heavily fragmented (one word per line in the latter half), which occasionally makes exact wording hard to pin down.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Hebrews 12:3** — "You have not yet resisted to the point of shedding blood in your striving against sin" — every child of God should be striving against sin.
 - **Hebrews 12:5** — "My son, do not regard lightly the discipline of the Lord, nor faint when you are reproved by him" — God addresses believers as sons; His discipline is not to be treated lightly.
@@ -43,7 +44,9 @@ source_file: The Training of Children (The Great Pediatrician).md
 - **Ephesians 1:13** (alluded to) — "I've sealed you with the Holy Spirit" (reference not cited in the transcript).
 - **Psalm 24** (alluded to) — "the true king of glory" in the closing prayer (reference not cited in the transcript).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### 1. Introduction: The Great Pediatrician
 - Title given: "the training of children"; the speaker was tempted to call it "the great pediatrician."
@@ -116,7 +119,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - Thanks that believers are children of God, "in his school… learning to be holy."
 - Request: that parents pass the training down the line, so that all — "good mamas, good daddies, good grandmas, granddaddies" — might grow "in the holiness of God."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The Great Pediatrician** — the speaker's title for God the Father (the "father of spirits," Hebrews 12:9), who cares for our spirits rather than our bodies.
 - **Discipline / training** — the Lord's hard, corrective, at-times punitive work in the lives of his sons, "for our good, that we may share his holiness" (Hebrews 12:10).
@@ -128,7 +132,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - **The peaceful fruit of righteousness** — the yield produced by discipline in those "trained by it" who yield to it (Hebrews 12:11).
 - **The pediatrics of the soul** — the speaker's closing phrase for the whole area of soul care and divine training.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Parents: teach children to be good children "by becoming good children ourselves" — listen to and respond to our Father first.
 - Strive against disobedience to mama and daddy from childhood — disobedience is "one of the greatest sins."
@@ -140,7 +145,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - Do not let your children "get away with" sin; discipline diligently, because that is what love does.
 - Let every decision about a child's education and training be governed by one question: does it further the holiness of God in their lives? Be willing to lose earnings to guard it — "never the other way around."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The great pediatrician is our father in heaven, who cares for his children."
 - "Most of our plans have sidestepped his plan. We think about his plan for our lives far too little, and we think about our plans for our lives far too much."
@@ -148,6 +154,8 @@ source_file: The Training of Children (The Great Pediatrician).md
 - "When we yield, the training yields… the peaceful fruit of righteousness."
 - "He disciplines us for our good… it's never one stroke too many. It's never one stroke too hard."
 - "I may compromise on many things concerning my children that will cost them… fifty thousand dollars a year in earnings… to guard the enhancement of holiness in their lives. Never the other way around."
+
+///
 
 
 ---

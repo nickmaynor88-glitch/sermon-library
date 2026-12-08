@@ -23,7 +23,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 
 **Core message:** Through Paul's letter to Philemon, the speaker shows that love — not authority, rank, or compulsion — is what validates faith, transforms relationships (from master and slave to beloved brother), and makes believers useful; and that the grace of the Lord Jesus Christ is the source of everything of value in us.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### The preached text — Philemon (whole book, one chapter, 25 verses)
 
@@ -58,7 +59,9 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - **Ephesians 3:18-19** — Alluded to (reference not stated): being filled with the love that passes knowledge — knowing its breadth, length, depth, and height — so that love overflows and others are given "a cup of it."
 - **Romans 6** — Alluded to in the closing prayer: believers were "once slaves of sin, but set free," like Onesimus set free into the glorious grace of the Lord Jesus Christ.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **The book and its characters** (Philemon 1:1-25 — "all of its one chapter and 25 verses")
   - Paul — the Apostle to the Gentiles ("that's me and you… saved by the grace of God"); a humble man with great authority; he had a direct encounter with the Lord Jesus and direct revelation from God (unlike believers today, whose revelation is the fulfilled Word)
@@ -148,7 +151,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
   - Closing prayer: thankfulness for "this precious little book"; thankfulness for the Onesimuses — "we think of ourselves once slaves of sin, but set free" (cf. Romans 6), "and we're thankful that Onesimus was set free like us into the glorious grace of the Lord Jesus Christ"
   - Petitions: grow to be Philemons — those with a wonderful testimony for Christ, who refresh the hearts of the saints, who are willing not just to do what is required but "far, far more than that"; "let the grace of the Lord Jesus Christ be with every single one of our spirits"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **True authority** — Real authority (apostolic, delegated as husband/father/master) is never lorded over others; "the more you learn about authority… the lower place we take, we go lower and lower." Growing in authority means going low in service for one another, following the Lord who washed His disciples' feet.
 - **"Dead right" authority** — Using position to enforce what we think is right ("those little phrases, dead right") "produces death"; it degenerates into rules, regulations, and the law — "we know the law kills."
@@ -160,7 +164,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - **Brotherhood in Christ** — "Christ in our relationships changes everything": the master-slave relationship is replaced by "no longer as a slave, but more than a slave, a beloved brother" (Philemon 1:15-16). Love binds believers together "in a wonderful and remarkable way," so that how Onesimus is treated is how Paul is treated.
 - **Grace** — "The grace of the Lord Jesus Christ be with your spirit" (Philemon 1:25) is "what produces everything that's of any value in us… nothing comes to us apart from this." Grace is the source and the closing word of the whole letter and sermon.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Remember the names of God's people and pray for them daily: "We can't pray for one another unless we think about one another." (Model: Paul's "I thank my God always, making mention of you in my prayers"; the speaker's daily prayer for a friend with cancer.)
 - Ask what would be "sounded abroad" concerning your life — not houses built, cars, or the ladder of success, but love toward the Lord Jesus and faith toward all the saints.
@@ -173,7 +178,8 @@ No explicit title was stated in the transcript; the heading above is descriptive
 - Be filled with the love that passes knowledge (Ephesians 3:18-19 alluded to) so that it overflows and others are given "a cup of it."
 - End every conversation and effort with: "The grace of the Lord Jesus Christ be with your spirit" — for nothing of value comes apart from grace.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 Quotes are stitched from consecutive lines of the raw speech-to-text transcript; minor transcription artifacts are preserved as-is.
 
@@ -183,12 +189,15 @@ Quotes are stitched from consecutive lines of the raw speech-to-text transcript;
 - "We will go low in service for one another." (In context: "the more we grow and learn about authority…")
 - "Christ in our relationships changes everything. It changes everything."
 
-## Transcript Completeness Notes
+/// details | Transcript Completeness Notes
+
 
 - The source is a speech-to-text transcript and is heavily garbled in places (e.g., one word per line through the middle section, roughly lines 296-560; "Philippians 121" for Philippians 1:21; "Epaphras centuries… Marcus, Demons, Luke" for Epaphras/Mark/Demas/Luke; "lay out a s'more as warrant" is unclear; "the net of crawls" is unclear).
 - No title, speaker surname, or date is stated inside the transcript itself. Date (2025-03-30) and speaker ("Ron") are inferred from the filename ("03.30.25 - Ron Philemon") and an internal address to "Ron"; the sermon is on the book of Philemon, so "Philemon" in the filename is taken to be the topic, not the speaker's surname.
 - Several allusions (John 13, Matthew 10:42, Ephesians 3:18-19, Ephesians 1:3 / 2 Peter 1:3, Romans 6) are identified from the speaker's wording; the speaker does not name those references aloud. They are listed above with that caveat rather than presented as explicit citations.
 - The speaker's statement that the book has "one chapter and 25 verses" matches the chapter as preached (the sermon closes on Philemon 1:25).
+
+///
 
 
 ---

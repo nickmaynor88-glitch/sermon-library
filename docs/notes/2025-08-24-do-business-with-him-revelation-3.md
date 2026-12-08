@@ -25,7 +25,8 @@ source_file: Do Business with Him (Revelation 3).md
 - **Title:** none stated in the transcript (omission noted; speaker "Ron" and date 2025-08-24 taken from the filename).
 - **Main theme:** God's Word enlightens the eyes, but must bear fruit — a divine conviction that changes how we live — and the Lord's remedy for the lukewarm church (Revelation 3) is to "do business with Him," buying gold (His righteousness), white garments (righteous acts), and eye salve (Scripture), so that our relationships — especially with those closest to us — define and evidence our walk with Him.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Cited by the speaker:**
 
@@ -52,7 +53,9 @@ source_file: Do Business with Him (Revelation 3).md
 - The gold covering the ark of the covenant — speaking of God's deity/righteousness (from the morning message).
 - "A burning coal on your altar" (cf. Isaiah 6).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Review: God has spoken — in creation, in our consciences, and most of all through His precious Word, His ultimate and final revelation to every one of us.
   - Hebrews 4:12–13: the Word is quick, powerful, discerner of hearts and intents; all are bare before Him; God will require His Word of us.
@@ -103,7 +106,8 @@ source_file: Do Business with Him (Revelation 3).md
   - We will know our relationship with God is growing "when our relationship with each other is growing as well."
   - Closing prayer: the same Word that exposes and lays us bare before God also invites us to be transformed by it — power to change us, heal us, make us like His Son, and transfer us from the kingdom of darkness into the kingdom of His Son.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine conviction** — "A truth with which I see with the eyes of my heart that changes the course of my life"; it changes the way I think, act, and dress, and I begin to walk that truth out.
 - **Divine enlightenment / divine revelation** — God opening the eyes of the heart through His Word (reviewed from prior weeks; Paul's prayer that the eyes of the heart be opened, alluded to).
@@ -115,7 +119,8 @@ source_file: Do Business with Him (Revelation 3).md
 - **Divine discontentment** — the speaker's coinage (also floated "divine disillusionment"); a godly dissatisfaction with one's lukewarm state, modeled by Paul — "I haven't arrived yet."
 - **"Relationships define us"** — the announced theme of the coming weeks: what I am in the eyes of the world and the church, my accomplishments and goals — and above all what I am in the eyes of my wife, children, and those closest to me.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask: is there a verse that has changed your life — one you can point to and are walking out? If not, examine fruitlessness and drift.
 - Examine the specifics (Hebrews 6:7–8): my way, my speech, my dress, my attitude towards my parents, my attitude towards the Word of God, the obedience of my heart — is any of it pleasing to God, or does it yield thorns and thistles?
@@ -127,7 +132,8 @@ source_file: Do Business with Him (Revelation 3).md
 - Expect changed perception: as God works in your heart, you will see your wife, husband, children, and parents differently — the difference is in you, not necessarily in them.
 - Measure growth in your relationship with God by growth in your relationships with others (closing prayer).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "What is the divine conviction? A truth with which I see with the eyes of my heart that changes the course of my life."
 - "God is not interested in the output of our mouths. He's interested in the output of our feet."
@@ -135,11 +141,14 @@ source_file: Do Business with Him (Revelation 3).md
 - "This book is the book of all books of relationships. That's all it's about: our relationship with God, our relationship with one another, and the sin that mars it."
 - "Lord, I'm too lukewarm. I don't want to live my life like this. I want to be a burning coal on your altar."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - This is a raw auto-transcription with heavy line fragmentation; a few phrases are garbled or incomplete (e.g., "second Corinthians is pop second Corinthians five," read as 2 Corinthians 5; "land's book of life," read as "Lamb's book of life"). References and quotes follow the transcript as faithfully as possible; unclear passages are flagged rather than filled in.
 - No formal title, full speaker name, or date is stated within the transcript itself; speaker ("Ron") and date (2025-08-24) come from the filename.
 - Structure: conclusion of the "divine enlightenment / divine conviction" study, then the launch of the new study "Relationships define us" on Revelation 3 (Laodicea), ending in prayer.
+
+///
 
 
 ---

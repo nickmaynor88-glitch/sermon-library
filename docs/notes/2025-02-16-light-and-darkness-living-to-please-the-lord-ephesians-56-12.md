@@ -25,7 +25,8 @@ Notes on source and completeness:
 - The transcript is an auto-generated, line-broken rendering. A few phrases are garbled and are flagged below rather than filled in (e.g., "coarse Jesse" for "coarse jesting" at Ephesians 5:4; the closing prayer line "a sweet-smelling Savior on high" appears garbled).
 - The sermon stops before the last nine pages of the speaker's notes (he says the opening, two pages, is done). The reading covers Ephesians 5:6-12 (seven verses), but the exposition works through verses 6-11; verse 12 is not separately expounded.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Ephesians 5:1-21** — The previous sermon's text, reviewed at the opening. The speaker's earlier outline: verses 1-14 the doctrine of separation (the sanctified, holy life); verses 15-16 wisdom ("be careful how you walk"); verse 18 be filled with the Spirit; verses 19-20 a singing people (speaking and singing to one another); verse 21 a submissive people.
 - **Ephesians 5:1-2 (alluded)** — "Paul at the beginning of this chapter says... we need to be just like him. We need to be imitators of him." (No verse number given; clearly the chapter's opening charge to imitate God and walk in love.)
@@ -52,7 +53,9 @@ Notes on source and completeness:
 - **The Lord's Supper (alluded, no verse cited)** — "When I look at this loaf and this cup" — the emblems used to recall "but now... the difference that Christ has made," and the place where the truth of belonging to Christ "should come home to us."
 - **Song (alluded, no verse cited)** — The opening quotes song lyrics: "Lord, speak to me. I need to hear your voice... I've got battles to fight. I've got burdens to bear... Say something to me this morning that'll help me down the road."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening and review of last time (Ephesians 5:1-21)
   - Warm greeting to the congregation — fellowship, prayer for one another, "the ministry of the Word of God, to sit under the Word of God" (personal remarks)
@@ -113,7 +116,8 @@ Notes on source and completeness:
   - 2 Chronicles 16:9 — "the eyes of the Lord run to and fro throughout the entire earth to show himself strong on behalf of those whose heart is perfect towards him"; his paraphrase: the Lord "will come to our side and help us" if pleasing Him is the passion of our hearts
   - Closing prayer: God "is looking for people... who have this passion to be pleasing to you, and you've promised us that you'll come"; the final line about lives being "a sweet-smelling Savior on high" is garbled in the transcript (likely intended "sweet-smelling savor"; noted as unclear, not filled in)
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The doctrine of separation** — Separation from "this world that has never known God, that lives in antithesis to all that God stands for, that's filled with sin, and is corrupted through and through"; without it "there's no hope for us." Ties Ephesians 5:1-14 to the command "don't love the world."
 - **"But now"** — The phrase the speaker loves most in the passage: the believer's former state ("you used to be darkness") versus present identity in Christ ("but now you are light"), anchored in Christ's blood and the communion loaf and cup.
@@ -125,7 +129,8 @@ Notes on source and completeness:
 - **Sealed / bought with a price** — At faith, the Holy Spirit seals the believer declaring "you belong to me"; the believer "sold" his life to Christ, who "paid the price" — hence "you're not your own" (1 Corinthians 6:19-20).
 - **Reasonable service** — Romans 12:1-2: presenting the body as "a living, a holy sacrifice acceptable to God" is "the only reasonable thing to do" and "your acceptable means of service"; the mind is renewed so as to prove God's will — "good and acceptable and perfect."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Cultivate discernment between light and darkness: develop "an abhorrence, a hatred of, a reluctance to all that is darkness" and "a love for light"; train yourself to feel the difference immediately.
 - When caught up in darkness unintentionally (e.g., a dirty joke, talk of stealing): don't laugh, don't act like you're okay with it, don't participate — expose it. "We can't do this on our own. But this is where we need to go."
@@ -138,13 +143,16 @@ Notes on source and completeness:
 - Remember the Lord's Supper (loaf and cup) as the place where "you're not your own; you have been bought with a price" comes home.
 - Claim 2 Chronicles 16:9: if pleasing Him is the passion of your heart, "the Lord will come... to our side and help us" — turn away from evil, turn wholeheartedly to what is good.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Until we separate from this world that has never known God, that lives in antithesis to all that God stands for, that's filled with sin, and is corrupted through and through — until we separate from it, that there's no hope for us."
 - "I always love to see that word 'but now'... I know what I was. I hate it."
 - "This is what you are. Why not show it? Why not act like it? Why not do it?"
 - "No child of God loves darkness. You may get caught up with it, but deep down in your soul you will hate it. Make no mistake about that."
 - "This world is not about you. Your life doesn't consist of being pleased. Your life consists of pleasing me."
+
+///
 
 
 ---

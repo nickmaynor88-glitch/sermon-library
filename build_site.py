@@ -53,6 +53,76 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 # Simple cross favicon (SVG) — regenerated into docs/ on every build.
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#3f51b5"/><path d="M16 7v18M10 13h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg>"""
+
+# Sections that stay expanded by default (normalized: lowercase, alphanumerics only).
+# Everything else in a note renders as a collapsible block; the title/theme
+# summary above the first ## heading is always visible.
+DEFAULT_OPEN_SECTIONS = {"main outline"}
+
+# Expand-all/collapse-all toolbar + print handling, regenerated into docs/ each build.
+EXPAND_ALL_JS = """(function () {
+  function init() {
+    var article = document.querySelector(".md-content article");
+    if (!article) return;
+    if (article.querySelectorAll("details").length < 2) return;
+    var bar = document.createElement("div");
+    bar.className = "expand-all-bar";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "expand-all-btn";
+    btn.textContent = "Expand all";
+    bar.appendChild(btn);
+    article.insertBefore(bar, article.firstChild);
+    btn.addEventListener("click", function () {
+      var all = article.querySelectorAll("details");
+      var anyClosed = Array.prototype.some.call(all, function (d) { return !d.open; });
+      Array.prototype.forEach.call(all, function (d) { d.open = anyClosed; });
+      btn.textContent = anyClosed ? "Collapse all" : "Expand all";
+    });
+    window.addEventListener("beforeprint", function () {
+      Array.prototype.forEach.call(article.querySelectorAll("details"), function (d) {
+        d.setAttribute("data-prev-open", d.open ? "1" : "0");
+        d.open = true;
+      });
+    });
+    window.addEventListener("afterprint", function () {
+      Array.prototype.forEach.call(article.querySelectorAll("details[data-prev-open]"), function (d) {
+        d.open = d.getAttribute("data-prev-open") === "1";
+        d.removeAttribute("data-prev-open");
+      });
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+"""
+
+EXPAND_ALL_CSS = """.expand-all-bar {
+  margin: 0 0 1em;
+  text-align: right;
+}
+.expand-all-btn {
+  font: inherit;
+  font-size: .68rem;
+  padding: .4em .9em;
+  border: 1px solid rgba(0, 0, 0, .26);
+  border-radius: .1rem;
+  background: transparent;
+  color: var(--md-default-fg-color--light, #555);
+  cursor: pointer;
+  transition: color .125s, border-color .125s;
+}
+.expand-all-btn:hover {
+  color: var(--md-accent-fg-color, #4051b5);
+  border-color: var(--md-accent-fg-color, #4051b5);
+}
+@media print {
+  .expand-all-bar { display: none; }
+}
+"""
 PART_RE = re.compile(
     r"\s*[\u2014\u2013\-]?\s*\(?\s*(?:part|pt\.?|message|msg\.?|#)\s*\d+\s*\)?\s*$",
     re.I,
@@ -211,6 +281,39 @@ def load_records(source: Path):
 
 
 # ------------------------------------------------------------- writers -----
+def make_sections_collapsible(body: str) -> str:
+    """Wrap each ## section's content in a collapsible /// details block.
+
+    Content before the first ## heading (the title/theme summary) stays
+    visible. Sections listed in DEFAULT_OPEN_SECTIONS render expanded.
+    Verified syntax for pymdownx.blocks.details: start marker
+    `/// details | Heading`, optional 4-space-indented `open: true`
+    (unindented or --- fenced YAML does NOT parse), end marker `///`.
+    """
+    lines = body.splitlines()
+    h2_idx = [i for i, l in enumerate(lines) if l.startswith("## ")]
+    if not h2_idx:
+        return body
+    out = lines[: h2_idx[0]]
+    for s, start in enumerate(h2_idx):
+        end = h2_idx[s + 1] if s + 1 < len(h2_idx) else len(lines)
+        heading = lines[start][3:].strip()
+        norm = re.sub(r"[^a-z0-9 ]", "", heading.lower()).strip()
+        while out and not out[-1].strip():
+            out.pop()
+        out.append("")
+        out.append(f"/// details | {heading}")
+        if norm in DEFAULT_OPEN_SECTIONS:
+            out.append("    open: true")
+        out.append("")
+        out.extend(lines[start + 1 : end])
+    while out and not out[-1].strip():
+        out.pop()
+    out.append("")
+    out.append("///")
+    return "\n".join(out) + "\n"
+
+
 def write_note(rec, used_slugs) -> str:
     iso, disp = rec["iso"], rec["display"]
     if disp.startswith(("Message of ", "Untitled message")):
@@ -238,7 +341,7 @@ def write_note(rec, used_slugs) -> str:
         "status": rec["fm"].get("status") or "draft",
         "source_file": rec["path"].name,
     }
-    body = rec["body"]
+    body = make_sections_collapsible(rec["body"])
     lines = body.splitlines()
     for i, line in enumerate(lines):
         if line.startswith("# "):
@@ -423,7 +526,10 @@ def write_mkdocs(records, by_year):
             {"toc": {"permalink": True}},
             "admonition",
             "attr_list",
+            "pymdownx.blocks.details",
         ],
+        "extra_javascript": ["assets/expand-all.js"],
+        "extra_css": ["assets/expand-all.css"],
         "plugins": [
             "search",
         ],
@@ -471,6 +577,9 @@ def main():
     (DOCS / "notes").mkdir(parents=True)
     (DOCS / "browse").mkdir(parents=True)
     (DOCS / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
+    (DOCS / "assets").mkdir(exist_ok=True)
+    (DOCS / "assets" / "expand-all.js").write_text(EXPAND_ALL_JS, encoding="utf-8")
+    (DOCS / "assets" / "expand-all.css").write_text(EXPAND_ALL_CSS, encoding="utf-8")
 
     used_slugs = set()
     for rec in records:

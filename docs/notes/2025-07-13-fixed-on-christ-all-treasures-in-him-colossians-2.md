@@ -19,7 +19,8 @@ No title is stated in the transcript; the date (2025-07-13) is taken from the so
 
 Notes on completeness: the transcript opens with informal personal remarks (teaching children's Bible hour and leading counselors), runs through the reading of Colossians 2 and its exposition, and closes with a prayer. It appears to be an auto-generated transcript; a few passages (especially in the closing prayer) are garbled or unclear and are noted as such rather than filled in. The speaker refers to his own congregation/community as "Pembroke" / "the Pembrokians."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Colossians 2:1–5** — The opening reading. Paul writes from prison "that their hearts may be encouraged... attaining to all the wealth that comes from the full assurance of understanding, resulting in a true knowledge of God's mystery, that is, Christ himself, in whom are hidden all the treasures of wisdom and knowledge," and that "no one will delude you with persuasive argument" (v. 4, cited by the speaker).
 - **Colossians 2:6–8** — "As you have received Christ Jesus the Lord, so walk in him... that no one takes you captive through philosophy and empty deceit, according to the tradition of men, according to the elementary principles of the world, rather than according to Christ" (v. 8, cited by the speaker).
@@ -28,7 +29,9 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - **Matthew 5** — Alluded to in the personal illustration: the seminary dean's logical case on divorce "question[ed] the situation of Matthew 5."
 - **"Thou shalt not commit adultery"** — Quoted in the closing prayer as "a stabilizing truth" for families (the commandment itself is cited in the transcript without an Old Testament reference).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction (personal)
   - Gordon's remarks on presenting differently to different age groups: quiet, still children vs. counselors ranging from 14 to 30 (incl. a young man from Brazil) (personal illustration)
@@ -83,7 +86,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
   - The Lord's Day: rest, enjoy fellowship, set aside the responsibilities of this world
   - (Portions of the prayer transcript are garbled/unclear — e.g., phrases about "flood," "taxes," "China," and "precious fruit" — and are reported here only as they appear.)
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **God's mystery** — "Christ himself" (Colossians 2:2–3): the mystery revealed is that Christ is God, who came down to die on the cross for our sins; in him are hidden all the treasures of wisdom and knowledge.
 - **Gnostics** — Teachers of a mystical knowledge that must be uncovered; internally inconsistent — one camp endorsed hedonistic indulgence (matter is evil, so nothing to fix), the other endorsed harsh treatment of the body (beating/starving the flesh) as the route to knowledge.
@@ -95,7 +99,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - **Logos** — The logical appeal; Gordon links logic to philosophy ("don't be held captive through philosophy and logic").
 - **Appeal to emotions** — The "final appeal," most potent with personal feelings; emotions are "soft and cuddly and vulnerable" and can be hinged by a persuasive argument to say yes to the world. (Gordon describes this appeal but does not use a Greek term for it in the transcript.)
 
-## Practical Application
+/// details | Practical Application
+
 
 - Self-examination: take up Gordon's closing question — "what are the persuasive arguments that have taken you in real ways, taken you captive, and led you towards the traditions of men... rather than the one who gave his life for you."
 - Start with Christ: since all hidden treasures of wisdom and knowledge are in him, begin reasoning there, not with the philosophies of this world.
@@ -105,7 +110,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - Keep the Lord's Day: rest, enjoy fellowship with one another, and set aside the responsibilities of this world.
 - Let knowledge change the walk: being brought into the knowledge of Christ and his Word should visibly change how one walks — "in light of the word of God, let us walk... in truth and love."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "With Christ, you have it all. It is all, it is all complete. Do not look elsewhere for truth, for wisdom, for knowledge."
 - "If we turn our eyes away from Christ more, we're not going to get more of Christ. We're going to get more of the world."
@@ -113,6 +119,8 @@ Notes on completeness: the transcript opens with informal personal remarks (teac
 - "You lost me at beat. Like, I don't want to." (on the Gnostic claim that beating the flesh leads to knowing God)
 - "You had options. A whole menu of deception. And so do we."
 - "The point is for all of us to know time and time and time again where to look. It's to Christ."
+
+///
 
 
 ---

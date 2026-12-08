@@ -20,7 +20,8 @@ No title was stated in the transcript; the date (2024-07-07) and the speaker's f
 
 Transcript note: the transcript appears complete (it opens with announcements and ends with a spoken prayer, "Amen"). It is a verbatim auto-transcript with heavy line fragmentation; a few spots are unclear and are flagged below rather than filled in.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Peter 1:2** — the primary text; only the final clause is preached: "may grace and peace be multiplied to you," taken as a prayer that grace be ours in the fullest measure.
 - **2 Corinthians 8:9** — the key text: "You know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, that you through His poverty might become rich."
@@ -48,7 +49,9 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - **John 18** (alluded to) — soldiers sent to arrest Jesus who came back, never seeing anything like Him.
 - Hymn fragments are quoted from a song Kevin sings ("summoned by the King into the master's courts… carried to the table and seated where I do not belong"); the speaker could not recall the exact words of another hymn he referenced ("It still amazes me, your grace").
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening — (personal illustration) a few days' getaway with his wife Wendy at a lakeside resort ("Three nights for $318… breakfast included"); sets up his question: what is he thankful for in superabundance that he still tends to hold back and be "miserly" about?
 - I. Grace is lavished in abundance (1 Peter 1:2)
@@ -102,7 +105,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
   - "If I'll just spend a little bit more time… really desiring to be more like Jesus… our grace quotient will go up, no question about it."
   - Final prayer: grace multiplied; peace, joy, and beauty; "let us not be like that debtor… forgiven so much and yet unwilling to forgive so little" (Matthew 18 — alluded to). "Amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Grace (common definition cited)** — "God's unmerited favor"; unmerited means "I don't deserve it… I've done nothing to earn it."
 - **Grace (as preached)** — "God stooping down… to the very depths of where I was as a sinner, and lifting me up… freeing me from the bondage of sin, cleansing me from the filth of sin, and raising me up… and seating me in the heavenlies in Christ Jesus."
@@ -114,7 +118,8 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - **The seven moral excellences (2 Peter 1:5-7)** — goodness, knowledge, self-control, perseverance, godliness, brotherly kindness, love; qualities that "add to your faith" and form "the soil" in which grace grows.
 - **"Grace quotient"** — the speaker's own term for a believer's growing graciousness: it "will go up" through confession of ungraciousness, time with Christ, and desiring to be more like Jesus.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Give grace away: to your wife, children, people you work with, friends, and brothers and sisters in the church — "give it to them, show it to them."
 - Learn grace by knowing Christ: time at His feet, in His Word, with His people, and in prayer ("Lord, give me this grace").
@@ -127,13 +132,16 @@ Transcript note: the transcript appears complete (it opens with announcements an
 - Behold Christ's glory as in a mirror (2 Corinthians 3:18) and be transformed; spend more time desiring to be more like Jesus.
 - Diagnose relationships by peace: where there is no peace, look for a lack of grace, and "fall on our knees and cry out to our heavenly Father who loves to shower us afresh."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Grace is the root of all the beautiful flowers of heaven."
 - "Money in the bank without grace, you're a pauper."
 - "Grace is most seen and felt and experienced in relationships."
 - "Godliness is when we're looking at Him… ungodliness is when I'm looking at anything else."
 - "Our grace quotient will go up, no question about it."
+
+///
 
 
 ---

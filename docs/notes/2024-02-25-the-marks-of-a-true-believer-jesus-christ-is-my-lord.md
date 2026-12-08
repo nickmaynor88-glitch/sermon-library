@@ -28,7 +28,8 @@ source_file: The Marks of a True Believer - Jesus Christ Is My Lord.md
 
 One-sentence summary: Because false gospels and "easy believism" produce millions of false assurances, every professing believer must test himself by the whole counsel of God — and the mark of a true believer is unconditional surrender to the lordship of Jesus Christ, evidenced by obedience from the heart.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Passages read aloud (more extensive than usual, per the speaker):**
 
@@ -72,7 +73,9 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - **The parable of the sower / rocky soil** — Alluded to in the Hebrews 3 discussion ("it's rocky soil… they believe for a while"); transcript garbles it as "the parable of the sword."
 - **Hymn lines quoted** (illustration, not doctrine): "All to Jesus I surrender… I surrender all"; "Love so amazing, so divine, demands my soul, my life, my all"; "Take my life, let it be consecrated, Lord, to Thee…"; "Then I shall be what I would be… what I should be."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening prayer** — The Word read is "the voice of God to us," praying that it fulfill its purposes in every life.
 - **I. Israel's deliverance displays God's great power (Exodus 14:30–31)**
@@ -150,7 +153,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
   - "Let the Word of God… tear our lives to pieces. Let the Spirit of God search us" — so that we may know "without any doubt whatsoever that Jesus Christ is our Lord."
   - Closing prayer: thankfulness for the loaf and the cup; "the only response is to make Jesus Christ our Lord."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Easy believism** — "faith which rests upon a mere intellectual assent to the truths of the gospel"; a distorted gospel that separates justification and sanctification by "a wide gulf," making obedience and holiness optional.
 - **Lordship** — Not the repetition of the word "Lord" ("that means nothing"), but a heart reality: relinquishing one's life and will — "I have been Lord of my own life, but I see You now as Lord… Your will is my will."
@@ -164,7 +168,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - **Sanctification** — "Learning how to live there" — learning, day by day and moment by moment, to live out the surrender already made; it involves ongoing struggle with the flesh and constant repentance.
 - **Marks of a true believer** — "The marks of a true believer is Jesus Christ my Lord": a settled, reality-bearing lordship of Christ, not intellectual assent or ritual.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Test and examine yourself by the whole of Scripture — "bring our lives under the magnifying glass of the Word of God… be brutally honest. Do I have a sure foundation of salvation?"
 - Watch for indifference to the Word: hearing it every Sunday while "it plays no role in my life" and "I've still got my own will" is a warning sign of an uneconverted heart.
@@ -176,7 +181,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - Let the Spirit search you through the Word — "let them tear our lives to pieces" — so that you may know "without any doubt whatsoever that Jesus Christ is our Lord."
 - Do not be deceived by emotional experiences, aisle-walks, membership, baptism, or the sinner's prayer as such — none of these saves a person on their own.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Christ will be Lord of all, or He will not be Lord at all." (Speaker notes this is not original with him.)
 - "The marks of a true believer is Jesus Christ my Lord."
@@ -187,7 +193,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
 - "If that's not a reality in our lives, we're not saved."
 - "There must be a divine encounter… a sinner in front of the eyes of a God who knows and sees every single thing… filled with fear and trembling, and calls out to a holy God. But yes, a God who is merciful and gracious."
 
-## Transcript Completeness & Caveats
+/// details | Transcript Completeness & Caveats
+
 
 - The transcript is essentially complete: it opens with a prayer, proceeds through the readings and exposition, and closes with a charge and an "Amen." No title, date, or speaker is stated in the text itself; date and speaker come from the filename.
 - Several passages are garbled or fragmentary in the transcript and have been flagged rather than filled in:
@@ -199,6 +206,8 @@ One-sentence summary: Because false gospels and "easy believism" produce million
   - "Angel of life" — evidently "angel of light" (2 Corinthians 11:14).
 - Ron's claims about the modern church's acceptance of homosexuality, and his blunt conclusion that those without the reality of surrender "are not saved," are stated by the speaker and recorded here as his claims, not as settled doctrine of this note.
 - Hymn lyrics quoted in the sermon are marked as illustrations, not doctrinal statements.
+
+///
 
 
 ---

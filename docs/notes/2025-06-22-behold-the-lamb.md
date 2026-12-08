@@ -27,7 +27,8 @@ source_file: Behold the Lamb.md
 
 - Note on speaker/date: the transcript itself names no speaker or date; "Ron" and 2025-06-22 come from the filename. Internally the preacher says it is the day after the first day of summer ("June 20th? June 21st?"), consistent with June 22.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Read aloud in the sermon:
 
@@ -50,7 +51,9 @@ Quoted or alluded to:
 - **Seven "I am" sayings in John** — John 6:48 (bread of life); John 8:12 (light of the world); John 10 (the door — preacher cited verse 9; the good shepherd); John 11 (the resurrection and the life); John 14:6 (the way, the truth, and the life); John 15 (the true vine, the Father the vinedresser). Some verse numbers given loosely by the preacher.
 - **Quoted without a reference given**: "God made him who knew no sin to be sin for us" (wording corresponds to 2 Corinthians 5:21); "all creation is groaning, we read"; Peter's description of this world destroyed "with intense heat" and a new heaven and new earth (2 Peter 3, reference not stated); "Hebrews reminds us to fix our eyes on him"; Peter, James, and John's glimpse of Christ glorified (the transfiguration, reference not stated); the opening of John 1 (the Word) — "we read it this morning."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction (light opener)** — personal/light remarks: a joke about being "a little bit shorter yesterday"; the start of summer and the heat; the church's lit-up sign "Behold the Lamb," made by Peter Gage before the building opened. The message title is that sign. (personal illustration)
 - **1. The lamb prophesied — Genesis 22 (with the type in Genesis 4)**
@@ -106,7 +109,8 @@ Quoted or alluded to:
   - Reference to the breaking of bread (communion) earlier that morning.
   - Closing prayer: the Lamb as "our Lord, our Savior … our coming King"; "all will bow down before him and confess his name to the glory of God the Father"; giving thanks to enjoy this "the rest of the day … the rest of this week … and … for all eternity."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The Lamb (the definite article)** — The preacher distinguishes "a lamb" from "the Lamb" (the sign's "behold THE Lamb"): the specific Lamb God promised to provide, ultimately Christ, "that takes away the sin of the world."
 - **The story of the Lamb (typological progression)** — The preacher's through-line: typified (Genesis 4, Abel) → prophesied (Genesis 22, "God will provide himself a lamb") → slain (Exodus 12, blood applied) → offered continually (Exodus 29) → personified (Isaiah 53) → revealed (John 1:29) → magnified (Revelation 5) → glorified (Revelation 22).
@@ -119,7 +123,8 @@ Quoted or alluded to:
 - **Continual offering / presence** — God meets with and dwells among his people ("I will dwell among the sons of Israel") only through the lamb offered morning and evening (Exodus 29).
 - **The eternal state** — The Lamb on the throne; the river of water of life from "the throne of God and of the Lamb"; seeing his face; his name on our foreheads; no more curse.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Keep "Behold the Lamb of God that takes away the sin of the world" (John 1:29) at the forefront of the mind this whole week: "when we wake up, when we go to bed … at work … as we raise our children, as we love our husbands and our wives, as we witness to this sin-dying world."
 - Let that proclamation "guide us and control us" — answer the week's questions (what will occupy, influence, direct, control, guide, awe, hope, humble, thrill you) with the Lamb.
@@ -129,7 +134,8 @@ Quoted or alluded to:
 - Fix your eyes on him (Hebrews, alluded): behold the Lamb — submissive, gentle, caring.
 - Magnify the name of the Lord Jesus Christ: "let us do it the rest of the day and the rest of this week and enjoy doing it for all eternity."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Behold the Lamb of God that takes away the sin of the world." (John 1:29 — the sermon's refrain)
 - "Behold the fire and the wood, but where is the lamb for the burnt offering?" — and of Isaac's question: "those words hung in time [sic]. Century after century after century. Where is the lamb? Where is the lamb?"
@@ -137,12 +143,15 @@ Quoted or alluded to:
 - "He had to take our sin upon himself. And then he took them away. That takes away the sin of the world."
 - "Do I know the Lamb? Does the Lamb know me? And do I know beyond any shadow of a doubt that the Lamb has taken away my sin?"
 
-## Transcript Quality Notes
+/// details | Transcript Quality Notes
+
 
 - The transcript appears complete (open greeting through closing Amen, including the closing prayer), but is auto-transcribed with artifacts: repeated phrases ("born of a woman" ×5; "John chapter 11" ×3) and garbled words ("land of Mariah" for Moriah; "four-blown summer"; "John chapter 29" for John 1:29; "they could curse twice" unclear; "that sacrifice was for one person, evil" garbled).
 - The preacher misspeaks "Revelation chapter 20," then corrects to chapter 22.
 - Some verse numbers are given loosely (e.g., "John chapter 10 and verse 9" for the door; the good shepherd without a verse; "John chapter 11" for the resurrection and the life).
 - No title or speaker name is stated in the transcript text itself; the title is taken from the church sign, which the preacher explicitly calls "the title of today's message." Speaker ("Ron") and date come from the filename.
+
+///
 
 
 ---

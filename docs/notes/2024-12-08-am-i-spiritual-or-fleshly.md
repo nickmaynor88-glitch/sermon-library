@@ -25,7 +25,8 @@ source_file: Am I Spiritual or Fleshly.md
 - Date taken from the source filename (12.08.24); the message itself is a morning service. Speaker's first name "Ron" (confirmed in the transcript); surname not given.
 - Transcript note: verbatim transcript broken into short lines; it appears complete (opening Scripture call through closing prayer), but a few sentences are garbled or cut off mid-thought and are flagged where they occur.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 7:18** — The opening text: "I know that nothing good dwells in me, that is, in my flesh." The whole message hangs on believing and living this phrase.
 - **Psalm 51:5 / Psalm 58:3** (alluded to, not cited) — "I was conceived in sin, brought forth in iniquity… I went astray at birth."
@@ -51,7 +52,9 @@ source_file: Am I Spiritual or Fleshly.md
 - **2 Samuel 11** (alluded to) — David drifted: Bathsheba (adultery) and Uriah (murder).
 - **Romans 8** (general) — "The Spirit is mentioned 27 times in the book of Romans" (speaker's own statistic; the sentence is cut off mid-thought in the transcript — "and 14 of those times…"). The chapter was not covered and is deferred to a future message.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **1. The searching text: Romans 7:18**
   - "I know that nothing good dwells in me, that is, in my flesh" — simple to read, difficult to believe and live.
@@ -121,7 +124,8 @@ source_file: Am I Spiritual or Fleshly.md
   - Romans 8 not yet touched: the Spirit is mentioned 27 times in Romans (speaker's statistic; sentence incomplete in the transcript) — a future message on the power of the Spirit to help us live above the sin and filth of this world.
   - Closing prayer: the Father's love, the Son's death, the Spirit's indwelling — "that we might become the spiritual men, women, boys, and girls that you call us to… that Thy Son be glorified."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Holy intrusion** — The speaker's term (from last week) for the Holy Spirit's coming: at Pentecost into the disciples, and into every believer at belief. It changes "the essence of me… the flavor of who I am," not merely behavior.
 - **The forgotten member of the Godhead** — The speaker's phrase (from last week's message) for the Holy Spirit, because He is least spoken of and least thought of, despite the many Scriptural references.
@@ -134,7 +138,8 @@ source_file: Am I Spiritual or Fleshly.md
 - **Sarkikos** — Greek for "fleshly"; the speaker links it mnemonically to "sardines" (personal illustration): the flesh has a stench that cannot be hidden.
 - **Sin consciousness** — One of the Holy Spirit's works: convicting the believer of sin ("I shouldn't have said that… I shouldn't have done that"), prompting restoration.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself honestly this morning: bitterness, anger, lost joy, lost peace, or drifting from the church are markers of a fleshly life, not of the Spirit.
 - Believe and live Romans 7:18 — there is nothing good in the flesh; stop living "in me, for me."
@@ -147,13 +152,16 @@ source_file: Am I Spiritual or Fleshly.md
 - Stay in the means of grace: the apostles' doctrine, the breaking of bread, fellowship (Acts 2:42); neglecting the Word leaves you in the flesh.
 - Watch for drift — "Let him who thinks he stands, take heed"; the stench of the flesh will ultimately be found out.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The work of the Holy Spirit changes who I am. The essence of me. It changes the flavor of who I am."
 - "A man is to reflect the strength of the character of God, but a woman is to reflect the beauty of the heart of God."
 - "Any bitterness in your heart? You're not in the spirit. You're fleshly."
 - "There's a stench to the flesh. Ultimately, you will be found out."
 - "A supernatural presence, a supernatural power that results in a supernatural life."
+
+///
 
 
 ---

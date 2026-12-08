@@ -29,7 +29,8 @@ source_file: Easter Sunday.md
 - Date and speaker come from the filename (03.31.24, "Ron"); the transcript itself states neither, and only the speaker's first name is known.
 - "PFF," used in the opening ("I just love PFF"), is an abbreviation the transcript never defines.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 21:1-11** — the primary passage, "the triumphal entry." The Lord "meticulously" arranges the day: he sends for a donkey tied and a colt no one has ever sat on (vv. 2-3, with the instruction "the Lord has need of them"); the disciples do all things "just as Jesus had instructed them" (v. 6); most of the crowd spread their coats and cut palm branches (v. 8); the crowds hail "Hosanna to the Son of David; Blessed is he who comes in the name of the Lord" (v. 9); and the city is stirred (v. 10).
 - **Daniel 9:24-25** — the prophetic "preface" to the entry: seventy weeks decreed to finish the transgression, make an end of sin, make reconciliation for iniquity, bring in everlasting righteousness, seal up vision and prophecy, and anoint the most Holy; from the decree to restore and rebuild Jerusalem until Messiah the Prince, seven weeks and sixty-two weeks, then Messiah shall be cut off. The speaker links this to Sir Robert Anderson's *The Coming Prince*, which he says traces the prophecy to exactly 483 years "to the day."
@@ -52,7 +53,9 @@ source_file: Easter Sunday.md
 - Jesus' lament over Jerusalem — "O Jerusalem… I would have gathered you as a hen gathers her chicks, but you would not" (alludes to Matthew 23:37 / Luke 13:34).
 - The old sacrifices and justification — "those goats, those bulls… it never dealt with sin" and "no one was ever justified by the works of the law" (alludes to the Levitical sacrificial system and justification apart from the law; no verses cited).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: prayer, welcome, and the beauty of separate fellowship
   - The speaker opens with thanksgiving for a wonderful prayer and for loving "PFF" (abbreviation not defined in the transcript)
@@ -108,7 +111,8 @@ source_file: Easter Sunday.md
   - "It's our privilege to lay our lives down for him and acknowledge him as our King, as our Lord and as our Savior, and to worship him"
   - Closing prayer: thanksgiving for "that lowly one who for a moment of time proclaimed himself as King, fulfilling the prophets," now King, who "will soon rise"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Meticulous divine orchestration** — the triumphal entry is "one of the most carefully orchestrated days… in all of history"; "nothing at all left to chance"; the Lord arranged every detail (the unbroken colt, the village, the owners, the crowd) so that prophecy would be fulfilled exactly.
 - **Prophetic precision** — per Sir Robert Anderson's *The Coming Prince* (as cited by the speaker), Daniel 9's prophecy runs to exactly 483 years "to the day," and Zechariah's colt prophecy was made about 520 years before its fulfillment; "only God" could narrow history down to make it happen this way.
@@ -125,7 +129,8 @@ source_file: Easter Sunday.md
 - **"The Lord has need of them"** (Matthew 21:3) — the Lord always has his people in place for his purposes; by extension, every believer "has something the Lord needs" and should give it to him.
 - **Righteousness apart from the law** — Daniel 9:24's "everlasting righteousness" required a "highway of righteousness," because no one was ever justified by the works of the law, and the sacrifices ("those goats, those bulls") never dealt with sin.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Give the Lord what he needs: "we have something that the Lord needs… we should send it to him, we should give it to him."
 - Obey exactly: like the disciples in Matthew 21:6, "do exactly what the Lord wants me to do, just as he instructs me to do it."
@@ -134,13 +139,16 @@ source_file: Easter Sunday.md
 - Cherish separate fellowship: love being "separate" from "the junk that's out there," and enjoy gathering as a family in the name of the Lord Jesus Christ.
 - See Easter's true meaning beyond the customs (new clothes, spring flowers): "Easter means a whole lot more than the flowers… I didn't know the true meaning of Easter back then, but I do now."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There was nothing, nothing at all left to chance. This was carefully orchestrated."
 - "Only God could narrow this down to make this happen like this."
 - "He's not coming in war. He's coming in peace. Even on a colt."
 - "…who gave 2,000 years for us to make peace with him."
 - "But we're here now, and it's our privilege to lay our lives down for him and acknowledge him as our King, as our Lord and as our Savior, and to worship him."
+
+///
 
 
 ---

@@ -30,7 +30,8 @@ source_file: The Crisis of Authority.md
 - The transcript is a word-by-word auto-transcription; sentences must be reassembled from fragments. Garbled or uncertain passages are flagged where they occur (e.g., "God used a son to correct David" — unclear as spoken; "a forage in our lives" — probably "a fork"; the thought on David's charge to Solomon breaks off mid-sentence).
 - The message ends cleanly with a closing prayer ("amen / amen") and the announcement of part two.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Primary texts:**
 
@@ -55,7 +56,9 @@ source_file: The Crisis of Authority.md
 - **"God is in control"** — a song quoted ("very, very true song"); not Scripture.
 - **"Power corrupts"** — "that old adage," applied to David and Solomon; not Scripture.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: a prayer for a sovereign word**
   - Welcome and congregation news (Jonathan and Ethan mentioned; Trish's "face is missing" — in the nursery; one traveler drove "two hours down here").
@@ -146,7 +149,8 @@ source_file: The Crisis of Authority.md
     - "You've placed a forage [transcript unclear; probably 'fork'] in our lives to turn us from the perverted passion that consumed Adonijah's life."
     - Doxology: "that we might glorify Your Son, that He might be king... the wonderful king... able to forgive us our sins and give us eternal life." Amen.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The crisis of authority** — the message's title: the struggle over who rules the self. The heart's "I will be king" versus the authorities God has placed in a person's life to restrain it.
 - **"I will be king" (the perverted passion)** — the self-will residing "in every single one of our hearts"; in youth it appears as self-will, in old age as a weak will; it is never obliterated in this life, only broken and exposed.
@@ -157,7 +161,8 @@ source_file: The Crisis of Authority.md
 - **A form of godliness without its power** — a profession of faith ("I profess to be saved, I come to church") that does not affect daily living ("your life on Saturday night").
 - **Mitigating circumstances** — Adonijah's unchecked passion ("his father had never crossed him"); the speaker concedes this may be true of some listeners, but insists the personal questions remain the same.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask question 1 personally: "Has the perverted passion of being king ever been broken in my life?" — broken, not obliterated; examine whether you "abhor the thought of being king of my life."
 - Ask question 2 personally: "What authorities has God placed in my life right now" — His word, fellow believers, pastors and teachers, parents, government — and are you submitting to them?
@@ -166,7 +171,8 @@ source_file: The Crisis of Authority.md
 - Put "your life on the altar as a slave of Jesus Christ" — the stated remedy for kingship over one's own life.
 - At the table: "based upon the loaf and the cup, I don't want to be king; I want Him to be king of my life."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 Quotes are reassembled from the word-by-word transcript; wording follows the transcript.
 
@@ -175,6 +181,8 @@ Quotes are reassembled from the word-by-word transcript; wording follows the tra
 - "Why, it has the very stench of immorality."
 - "Reviling is when you tear someone down with actions or words."
 - "Based upon the loaf and the cup, I don't want to be king; I want Him to be king of my life."
+
+///
 
 
 ---

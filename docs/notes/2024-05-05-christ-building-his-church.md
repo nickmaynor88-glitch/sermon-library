@@ -24,7 +24,8 @@ source_file: Christ Building His Church.md
 
 Ron continues his teaching series on the church, declaring that Christ is actively building His church — placing every believer in a divinely appointed place to serve — and that this church is the object of Christ's self-giving, nourishing, and cherishing love, a love to be imitated by husbands, fathers, elders, and the flock alike in gentleness, labor, and side-by-side walk.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 16:18** — "I will build my church on this rock." Reviewed from last week; Ron interprets "this rock" as speaking of Christ himself.
 - **Exodus 12** — The rock Moses struck, from which living waters flowed: a picture of Christ stricken and smitten for our sins, and of the Holy Spirit (Christ) filling us. Also the Amalek war that follows in the narrative — Amalek as a picture of the flesh, which God still wants put to death.
@@ -49,7 +50,9 @@ Ron continues his teaching series on the church, declaring that Christ is active
   - The fruit of the Spirit listed as "love, joy, peace, patience, gentleness, self-control" (Galatians 5:22-23 pattern).
   - "Christ plucked us out of this world, brands out of the fire" and "transferred us out of the kingdom of darkness into the kingdom of the Son."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — Farewell and announcements (personal)
   - Leaving for 18 days: flights from Washington, Heathrow/London; a night with Margaret and Ian; two days in London; then a week with Wendy's family; then Pete and Pam (who made the church's scroll), Edinburgh, the Lake District, and back through the Bristol area.
@@ -114,7 +117,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
   - As two or three gather and learn to walk like Him and love like Him, others will see it — and they'll say: "Wow. That is interesting. That's mysterious. There's something otherworldly about that." They will want to know the secret of our lives: "we are the church of the living God."
   - Prayer: thankfulness for being made part of His bride; the enemy constantly tries to divide us and make us fall in love with something else besides His church; "it really is the only thing that we should love on the face of this earth"; let us love one another and reflect His love, power, and ways.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Nourish** (Ephesians 5:29) — Ron's gloss: "to bring up, to build up, to fit together, to get us in shape." The same verb used of fathers bringing up children (cited as "verse 4"; the quoted words are Ephesians 6:4). Christ's goal for His bride: "I'm constantly nourishing you."
 - **Cherish** — used only twice in Scripture (Ephesians 5:29; 1 Thessalonians 2 per Ron): Christ's tender, treasuring care for His church.
@@ -128,7 +132,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - **Spoiling the type** — Moses striking the rock a second time instead of speaking to it (in anger and frustration) destroyed the picture of Christ being stricken only once; it cost Moses the privilege of leading the people into the promised land.
 - **Gathering in the name** — the simplest formula for a church: two or three gathered in the name of the Lord Jesus Christ, and "there I am in their midst." "It's the name of Jesus that unites us. Every other name divides us."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take your place in the church and fulfill the service the Lord gives you to do — "there's something wonderful about being in that place and doing that special thing that God has for us to do."
 - Husbands: build wives up, never tear them down; nourish and cherish them as Christ does — especially watch the tearing-down pattern of the early years of marriage.
@@ -144,7 +149,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - Pray for the hard against the gospel (Wendy's family, with many physical problems) and keep the departing travelers in prayer.
 - Build your schedule around the 30th anniversary weekend, November 7-10.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It's the name of Jesus that unites us. Every other name divides us."
 - "To be gentle, you've got to be harsh. You've got to be as cruel and mean as you can possibly be with yourself."
@@ -152,7 +158,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - "Frustration will come out of our flesh. Gentleness and love and care can only be produced in us for one another… by the energy of the Holy Spirit."
 - "I thought I had died and gone to heaven."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The message is substantially complete (from opening announcements through the closing prayer), but the transcript is a raw dictation/automated transcription with fragmented lines, self-corrections, and garbled passages.
 - Ron cites the manna story as "Exodus chapter 11"; the manna narrative is in Exodus 16 — stated as he said it, without correction.
@@ -163,6 +170,8 @@ Ron continues his teaching series on the church, declaring that Christ is active
 - The Greek words are phoneticized by Ron ("pericleo," "peranuteo") rather than spelled correctly (*parakaleo*, *paramutheomai*); recorded as spoken.
 - Galatians 6 is quoted adapted ("you who are gentle") where the text reads "you who are spiritual."
 - The date (May 5, 2024) and speaker (Ron) come from the filename; neither is stated within the transcript itself.
+
+///
 
 
 ---

@@ -23,7 +23,8 @@ source_file: Baptism Sunday.md
 
 **Main theme:** Baptism is one of the sacred days of a believer's life — the very next step after believing in the Lord Jesus Christ — and it is an immersion of believers that symbolizes dying with Christ and walking in newness of life, because in the Scriptures believing and being baptized are never separated.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 28:18–20** — Cited as "Matthew 28 and 18"; the Great Commission quoted in full: "All authority has been given to me in heaven and on earth. Go therefore and make disciples of all the nations, baptizing them in the name of the Father and the Son and the Holy Spirit, teaching them to observe all that I commanded you, and lo, I am with you always to the end of the age." Used to show that God commands believers to be baptized.
 - **Mark 16:15–16** — "Going to all the world, preach the gospel to all creation, he who has believed and been baptized." Paired with Matthew 28 to establish that baptism is never separated from believing.
@@ -44,7 +45,9 @@ source_file: Baptism Sunday.md
 - **The Lord's Supper words** — "This is my body" over the bread; the cup (wine) as the symbol of His blood — quoted during the interactive lesson on symbols.
 - **"Go into all the world and make disciples"** — The Great Commission paraphrased when the speaker delights that the disciples being baptized are "our very own children and grandchildren."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: a sacred day**
   - The speaker asks those for whom today is a special day to raise their hands and stand (Abel, Daniel, Samuel, Leah named) and invites them to stand with him at the front.
@@ -141,7 +144,8 @@ source_file: Baptism Sunday.md
     - "Be with us now as we celebrate this beautiful, beautiful rite of baptism. We pray in Jesus' name. Amen."
   - The transcript ends with a long run of repeated "Amen" (likely transcription padding).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Baptism** — The immersion of a believer; the very next step after believing in the Lord Jesus Christ: "believe and be baptized, repent and be baptized, receiving the word and being baptized." It is a symbol, not a means of saving.
 - **Saving faith** — "Faith in his person, faith in his work… It's not faith in our faith." The question is not "Did I really believe?" but "Do I know Jesus Christ?" — His person (the Son of God), His work (death, burial, resurrection), His word ("if you believe, I'll save you").
@@ -156,7 +160,8 @@ source_file: Baptism Sunday.md
 - **Believer's baptism only** — "There's no scripture that supports us baptizing babies or unbelievers"; immersion, not sprinkling; not secured by joining a church.
 - **Re-baptism** — The speaker's term for baptizing again a believer who was never baptized as a believer (and, jokingly, anyone who got the doctrine of the symbol wrong).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Believe and be baptized; repent and be baptized; receive the word of God and be baptized — "it's as clear as the nose on your face is."
 - If you have never been baptized as a believer, examine why and obey now: pride, being untaught, carelessness, or rebellion are each addressed and removed by the word of God.
@@ -168,7 +173,8 @@ source_file: Baptism Sunday.md
 - Make more of baptism in the church's life — treat baptismal days as sacred days and celebrate them.
 - Remember your baptismal day for the rest of your life.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "In the scriptures, baptism is never separated from believing, and believing is never separated from being baptized."
 - "It's our faith in Jesus Christ that saves us, faith in his person, faith in his work. It's not faith in our faith."
@@ -176,7 +182,8 @@ source_file: Baptism Sunday.md
 - "There's no scripture that supports us baptizing babies or unbelievers."
 - "The Lord's Supper, we're celebrating Christ's death for us. In baptism, we're celebrating our death for Christ."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - This is a rough, auto-generated transcript (one phrase per line, with false starts and repetitions, e.g. "when, when, when"). Quotes are kept verbatim but filler is trimmed where marked with ellipses.
 - Title, date (2023-04-23, a Sunday), and speaker come from the filename; the transcript itself states no title or date. The speaker is given only as "Ron" (first name only).
@@ -186,6 +193,8 @@ source_file: Baptism Sunday.md
 - The closing prayer refers to the children being born "right here at Pembroke Family College" — likely a transcription artifact for the church's name (other notes in this series refer to the congregation only as "PFF").
 - Names mentioned among the congregation during the sermon: Abel, Daniel, Samuel, Leah, Asher, Gordon, Melanie, Brian, Wendy, Suzanne, David.
 - The transcript ends with a long run of repeated "Amen" (likely transcription padding).
+
+///
 
 
 ---

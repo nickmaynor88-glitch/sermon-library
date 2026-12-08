@@ -20,7 +20,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - Transcript note: the sermon states no title. The date (September 24, 2023) and speaker ("Ron") come from the file name (`09.24.23 - Ron .txt`). The transcript appears complete (opening remark, full message, closing prayer).
 - Main text: 2 Corinthians 5:17 — "If anyone is in Christ, he is a new creature" (many translations: "new creation"). "The old things passed away. Behold, new things have come."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Corinthians 5:1–8** — Opening context: believers will live with Christ forever; the "earthly tent" is temporary and we have an eternal building/body (linked to the speaker preparing for a funeral — personal illustration).
 - **2 Corinthians 5:9–10** — Live like Christ: "we have as our ambition, whether at home or absent, to be pleasing to him."
@@ -48,7 +49,9 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - **Joel 2:32 / Romans 10:13 (alluded to, unnamed)** — "Whosoever shall call upon the name of the Lord" — used in the invitation to call upon Jesus.
 - **Romans 12:2 (alluded to, unnamed)** — "Don't be conformed to this world, but be transformed by the renewing of your mind" — attributed to Paul's exhortation.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — the flow of 2 Corinthians 5
   - Verses 1–8: we're going to live with Christ forever
@@ -107,7 +110,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
   - Verse 17 is "cataclysmic… powerful": it took the death of Christ on the cross to make it possible, and bowing at the foot of the cross to make it a reality
   - Closing prayer: that positional truths become practical truths lived day by day; prayer for all who are not yet in Christ
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Positional truth** — A spiritual fact "true by virtue of what Christ has done for us on the cross"; it applies instantaneously to the believer but "is not necessarily complete in our experience, in our practice."
 - **Transformational verses** — The speaker's term for verses describing the incredible shift that takes place when we are taken out of Adam and placed in Christ (e.g., 2 Corinthians 5:17; Colossians 1:13; Galatians 2:20; John 5:24; Ezekiel 36:26).
@@ -116,7 +120,8 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - **Sanctification (positional)** — "By one offering he has perfected for all time those who are sanctified" (Hebrews 10:14); complete before God, yet daily confession and cleansing are still needed because our experience is often unholy.
 - **New creature / new creation** — "A new entity, a new being" created when the Holy Spirit enters; "the old things passed away; behold, new things have come."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask the decisive question: "Am I in Christ?" — and examine the evidence: tastes, desires, mind, and thinking.
 - If you are not in Christ, call upon the name of the Lord — come as a sinner and ask Him to save you.
@@ -126,13 +131,16 @@ An untitled sermon on 2 Corinthians 5:17: everyone who is "in Christ" is instant
 - Expect gradual growth — "Little by little, he's changing me" — letting the positional truth become a practical truth day by day.
 - Live with the ambition to be pleasing to Him: words as "a fragrance of Christ," "seasoned with grace"; "make me a blessing."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "If you're in Christ, you're a new creation."
 - "There are only two classes of people, every man, every woman, every young person, every child, were either in Adam or in Christ."
 - "A positional truth is a spiritual fact. It is true by virtue of what Christ has done for us on the cross. It is not necessarily complete in our experience, in our practice."
 - "There's a difference between our position in Christ and our practice of Christ."
 - "It takes the death of Christ upon the cross of Calvary to make this possible. And it takes me bowing at the foot of the cross to make this a reality."
+
+///
 
 
 ---

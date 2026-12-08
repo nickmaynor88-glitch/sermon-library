@@ -39,7 +39,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - The speaker corrects two misreads aloud: a person/place mix-up involving Haran (Genesis 11), and a citation of "Genesis 6, verse 13, verse 5," corrected to Genesis 13:5.
 - The speaker says Abram rescued Lot "with his 300 men"; Genesis 14:14 gives 318.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Hebrews 13:17** — Read at the outset as the anchor text: "Obey your leaders and submit to them, for they are keeping watch over your souls." The phrase "keeping watch over your souls" gives the sermon its theme of spiritual guardians.
 - **Hebrews 13:7** — "Remember your leaders who spoke the word of God to you. Consider the outcome of their way of life and imitate their faith." Cited at the start and repeated as the closing charge.
@@ -66,7 +67,9 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - **"Seek first the kingdom of God and His righteousness" (alluded to, not cited)** — parallel Matthew 6:33.
 - **The devil showing Jesus all the kingdoms of the world (alluded to, not cited)** — the wilderness temptation; parallel Matthew 4:8–10 / Luke 4:5–8.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **1. God gives spiritual guardians (introduction)**
   - Hebrews 13:17: leaders "keep watch over your souls" — the source of the phrase "spiritual guardians."
@@ -154,14 +157,16 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
   - Don't forsake godly guardians — learn from them, imitate them, and the Lord will bless you in your life.
   - Closing prayer begins (transcript garbled from this point).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Spiritual guardians** — From Hebrews 13:17 ("keeping watch over your souls"): leaders, parents, and the church who guard, watch over, and shepherd souls — making sure you are not attacked or led away from the Lord, and keeping you in the flock.
 - **True blessing** — "Living a peaceful and quiet life in obedience to God. Receiving whatever God gives us, but pursuing God, not pursuing this world." Not primarily material gain.
 - **Blessing, Old Testament vs. New Testament** — In the Old Testament, God's blessing is often seen in physical possessions (flocks, herds, wealth); in New Testament Christianity it is not necessarily so, and often resulted in loss of the world's goods. Relationship with God remains the most valuable thing in both.
 - **Spiritual maverick** — One who is out on their own, apart from God-ordained headship and guardianship; the speaker asserts there is no New Testament/biblical concept of one (even the apostles were subject to one another).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Value and remain under the guardianship God has placed over you; do not break away from godly restraints and examples to pursue your own pathway.
 - Remember your leaders, consider the outcome of their way of life, and imitate their faith (Hebrews 13:7).
@@ -172,7 +177,8 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - Husbands and wives: guard and nurture each other's hearts (fellow heirs and helpmeets).
 - Church members: submit to one another out of reverence for Christ — hold one another accountable, protect one another from poor decisions, and share resources.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "They are guarding your soul. They're watching over, making sure that you are not being attacked, that you are not being led somewhere away from the Lord. Your leaders are there to guard you, to keep you. They're shepherding."
 - "If Lot was to grow financially, he had to move away from Abram… But if spiritual life was his priority… he would have to sacrifice his wealth. He couldn't have both."
@@ -180,13 +186,16 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 - "You may think that it will result in a greater life, but it results in misery."
 - "True blessing, what blessed truly means, is living a peaceful and quiet life in obedience to God. Receiving whatever God gives us, but pursuing God, not pursuing this world."
 
-## Illustrations Flagged (not doctrine)
+/// details | Illustrations Flagged (not doctrine)
+
 
 - (Personal illustration) The speaker lives in the same home as Ron and Wendy, serving the Lord far longer than himself, and benefits from that association — "Abraham liked steak and so Lot gets to eat it as well" (he notes he eats steak more than anyone except Brian, who is on a diet — the transcript renders it "carnival diet," likely a transcription error).
 - (Personal / congregation illustration) The church's "shared wealth": children playing safely on swings and freshly cut grass, the porch and gardens, Kevin's tractor and tiller, Gordon's vehicle and advice, help loading for someone with a bad back — all available through association with God's people.
 - (Congregation illustration) Lance and Sophia about to be married and moving out of their family homes.
 - (Congregation illustration) Joe Peralta's plans to study at UNCP under the church's and Ron's authority with his parents' blessing.
 - (Rhetorical examples, flagged as such) The second-wife and costly-job scenarios used to illustrate misuse of the word "blessed."
+
+///
 
 
 ---

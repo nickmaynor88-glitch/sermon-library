@@ -26,7 +26,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 
 **Transcript note:** this is an auto-generated transcript with substantial degradation, especially in the middle (the "chaos" application section) and the closing minutes. Illegible passages are flagged below rather than filled in. Opening announcements are included for completeness.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 16:13** — the first primary text: watch, stand firm, act like men, be strong. The speaker ties the command to "be strong" to the man's role as shamar.
 - **1 Peter 3:7** — the wife as "weaker vessel"; husbands are to live with their wives in an understanding way, "as with someone weaker." Basis for the speaker's teaching on headship and the weight of spiritual direction.
@@ -44,7 +45,9 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - **1 John 5:19** (alluded to, quoted without citation) — "The whole world lies in the power of the evil one."
 - **Ruth 1:16** (alluded to, quoted without citation) — Ruth to Naomi: "Your god will be my god. I'm going where you go, I'll dwell where you dwell."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Announcements (top of transcript)
   - Missionary offering last week: $11,000; thanksgiving that it would "usher many into the kingdom of God."
@@ -100,7 +103,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
   - Blessing on marriage, home, and children; "we want to see salvation for our children, our grandchildren."
   - That men would see men and women bear "the beauty of Christ," so that others "might desire our God."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Shamar (Hebrew)** — the man's role in Genesis: keeper/guardian. The speaker notes the word is translated "beware," "take heed," "observe," "preserve." To watch, guard, and preserve God's word and family, moving into chaos with strength, movement, and speaking. (The transcript renders the word variously — "shamar," "shame art," "shaped," "shemer" — an artifact of auto-transcription.)
 - **Ezer (Hebrew)** — the woman's biblical role: helper. Supports and teaches under headship, but does not head; the fall shows her distorted when she "takes a step forward" and speaks as teacher.
@@ -110,7 +114,8 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - **The three words for men** — strength, movement, speaking.
 - **The three words for women** — beauty, rest, silence; silence means discerning when the voice should not be heard, not the absence of voice.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Men: reject passivity — "Don't stand still. Engage the enemy." Take responsibility for spiritual direction in the home even when a wife does not immediately see or submit to it.
 - Men: pray for strength — "God is standing and ready to strengthen us as men" — through the word and prayer (Eph 3:16; Eph 1:17–18), with specific prayers like "Lord, strengthen me… I need to speak to my wife."
@@ -120,13 +125,16 @@ Men are called to biblical masculinity — strength, movement into chaos, and sp
 - Everyone (young people specifically): think through this message for the Young People's Meeting (rescheduled to the 16th) and come prepared to share what God is doing and what changes are needed to be a spiritual shamar / biblical ezer.
 - Everyone: repent of being out of the roles God designed (the closing prayer's pattern), and pray for marriage, home, children, and grandchildren.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Biblical masculinity is strong. It's strong. It's powerful. There's no room for wimps in being a godly man."
 - "A woman being feminine is a powerful, powerful testimony to the power of God, to the glory of God."
 - "Masculine is not defined by what you do when you know what to do… Masculine is what you do when you do not know what to do."
 - "Every moment of chaos that we face, every moment bar none, is an opportunity to grow."
 - "Femininity thrives in the prevalence of masculinity."
+
+///
 
 
 ---

@@ -25,7 +25,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 
 *Transcript notes: date inferred from the filename "8.4.24" (US MM.DD.YY convention → August 4, 2024). The speaker is not named anywhere in the transcript. The transcript is an auto-transcription with heavy line breaks; a few lines are garbled (noted below where relevant).*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 6:22** — The launch text: "But now having been freed from sin, and enslaved to God, you derive your benefit, resulting in sanctification." The great transition from slave of sin to slave of God.
 - **Romans 6:17** — "Though you were slaves of sin, you became obedient from the heart to that form of teaching to which you were committed." Used to pinpoint *when* enslavement to God happens — the moment we truly call Jesus "Lord."
@@ -52,7 +53,9 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - **Proverbs (allusion)** — "Pride goes before a fall," used against the "maverick" Christian. Alluded to without explicit citation.
 - **Romans 5–8 (whole block)** — The speaker insists these four chapters must be "under our belts" for any consistent growth in godliness; Romans 6 is the focus of the next session.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Series framing**
   - Part 3 of a brief series ("I thought we'd do it in three, today's the third")
@@ -166,7 +169,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
   - Next session (after an open Sunday — the speaker will be away for two weeks): Romans 6 from a personal perspective — how its truths help us fight the personal battle of sin
   - Closing prayer: thanks for the call to sanctification; to put our lives on the altar, yield to His Spirit, and be molded into the likeness of Christ; "that we might develop this thirst, this hunger for the sacred… that would make us sanctified, not just judicially, but practically as well"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctification** — "Saints becoming holy"; growing in Christ; God's calling upon every believer's life, and His one goal for us: to make us more and more like Jesus.
 - **Justification** — "Sinners becoming saints"; being brought out of condemnation into right standing with God; by faith alone, with nothing to do with works.
@@ -179,7 +183,8 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - **The faith of obedience** — Paul begins and ends Romans with it; placing faith in Christ = placing ourselves under the lordship of Christ.
 - **The coin (illustration, not doctrine)** — Justification and sanctification are two sides of one coin; a one-sided coin (justification without holiness) is no gospel at all and will not enter the pearly gates.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Get Romans 5–8 "under our belts" — a structured study of these chapters is necessary for any consistent progress in putting off the old man and putting on the new.
 - Eat solid food: move from milk to maturity by knowing the Word — study, learn the vocabulary, ask questions.
@@ -192,13 +197,16 @@ source_file: Developing a Thirst for the Sacred (Part 3).md
 - Prepare for the next session: fighting the personal battle against sin, from a personal reading of Romans 6.
 - Self-examination without self-deception: "If I don't see it, if I don't think I've got it, I'm deceived."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "If justification is all about sinners becoming saints, then sanctification is all about saints becoming holy."
 - "A gospel that only invites us to escaping the penalty of sin and does not call us to holiness is no gospel at all."
 - "We're justified by faith… and we are sanctified by walking in faith."
 - "No one pulls off sanctification alone. No one. You'll never see a holy maverick."
 - "Part one is our journey to the cross. That's justification. Part two… is our journey from the cross to heaven. And that journey is all about sanctification."
+
+///
 
 
 ---

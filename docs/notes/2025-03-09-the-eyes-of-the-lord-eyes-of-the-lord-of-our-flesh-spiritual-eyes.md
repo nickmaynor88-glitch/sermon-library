@@ -32,7 +32,8 @@ Notes on source and completeness:
 - The message itself is complete: it opens with the reading of Isaiah 66, works through three kinds of eyes and the whole of Judges 16, gives three lessons from Samson, and closes with application and prayer.
 - The speaker mentions "Uncle Dave" (who quoted Galatians 6:7 often) and a prior continuing study of sanctification; no names or series titles are otherwise given.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Isaiah 66:1-2** — Read at the outset: God's majesty ("heaven is my throne, and earth is my footstool... all these things my hand has made") and His condescension — "but this is the one on whom I will look: he who is humble and contrite in spirit, and who trembles at my word." The anchor verse of the message; returned to repeatedly, including at the close of the Samson section.
 - **Proverbs 15:3** — "The eyes of the Lord are in every place, keeping watch on the evil and the good." God watches all things, passes judgment, restrains evil — "but more than that, He is looking for those who are faithful to Him."
@@ -60,7 +61,9 @@ Notes on source and completeness:
 - **2 Corinthians 5:7 (alluded, no verse given)** — "We walk by faith and not by sight."
 - **1 Timothy 6:12 / 2 Timothy 4:7 (alluded, no verse given)** — "Fight the good fight of faith," in the closing prayer.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: the title and the anchor verse
   - The speaker's title: "eyes... the eyes of the Lord, the eyes of our flesh, and spiritual eyes"; also "under the title 'The Eyes of the Lord'"
@@ -161,7 +164,8 @@ Notes on source and completeness:
   - The week's thought (transcript garbled; sense as given): consider "the wickedness of our own eyes" and "the gift that God has given us in spiritual eyes," and aim "to be a pleasure to the eyes of our God this week"
   - Closing prayer (largely garbled from "raise up our lungs" onward): thanks for "the enabling power of the Spirit of God"; "let us remember when we pray for our young people... the battle is strong with the lust of the eyes" (transcript garbled); "let us not be fools... let us flee... turn to Thee"; "bless Thee in the precious name of the Lord Jesus Christ, amen" — the final spoken line is unintelligible in the transcript
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Humility** — As quoted from Andrew Murray ("Humility: The Journey Toward Holiness"): "Humility is the displacement of self by the enthronement of God"; "Humility is entire dependence on God. It's the root of every virtue." Conversely, "Pride is the root of every sin and evil" (so says Murray). God is "looking for hearts that are humble" — hearts that constantly push self down and enthroned God.
 - **Contrite** — "So very aware of your shortcomings, very aware of your sin before God... penitent, repentant... humbled by your sins and your failures. You seek God. You're seeking the mercy of God." Burdened by the fact that you have not loved the Lord with all your strength, heart, and mind.
@@ -173,7 +177,8 @@ Notes on source and completeness:
 - **The Nazarite vow / the true source of strength** — Samson's strength "wasn't his hair"; the secret was covenant relationship with the Lord — "the Lord had left him... the Lord was His strength. The Lord is our strength."
 - **Sowing and reaping** — Galatians 6:7: "whatever one sows, that will he also reap... the one who sows to his flesh will from the flesh reap corruption." Samson "is about to reap what he has sown."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take control of the eyes of our flesh — the speaker's concrete examples: physically turning the eyes away, "slapping ourselves" not to look, throwing the TV in the lake, burning romance novels, deleting apps off the phone, or getting a flip phone. Weigh the cost: "Is that too great of a cost for us? Well, Samson refused to control his eyes... and what's the result? It's terrible."
 - Nurture spiritual eyes as a foundation: "I'm going to set my eyes upon the pure word of God — I'm going to read it, memorize it, study it" — and pray, "Lord... You know me better than myself. What do I need to do now in order to obey? Open my eyes to see what I need to change, where I need to walk in obedience to You."
@@ -185,13 +190,16 @@ Notes on source and completeness:
 - Do not be deceived: "God is not mocked. Whatever one sows, that will he also reap."
 - Close as the prayer closes: "let us not be fools... let us learn, let us remember, let us flee, let us turn to Thee" — walking by faith and not by sight, "setting our minds on the Spirit of God, living righteously."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Humility is the displacement of self by the enthronement of God." — Andrew Murray, quoted by the speaker
 - "Spiritual eyes seek godly wives. Eyes of flesh find wives of death." — the speaker's own rhyme (introduction garbled in the transcript)
 - "Sin will make you foolish, foolish, foolish. Pride and arrogance will make you a fool."
 - "The Lord is our strength. If we forget that we become just like Samson."
 - "The eyes of our flesh will always lead us away from God if we don't control them."
+
+///
 
 
 ---

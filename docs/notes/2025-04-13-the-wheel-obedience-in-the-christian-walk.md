@@ -20,7 +20,8 @@ source_file: The Wheel - Obedience in the Christian Walk.md
 
 Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub, with the Word, prayer, church, and witnessing as spokes reaching to the rim — to show how the Christian walk stretches out from Christ, and to urge obedience as the final and most important spoke: the very heart of the walk and how we show love for Christ.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Timothy 2:2** (alluded to, not cited by name) — "The things which you have heard from me in the presence of many witnesses, entrust these things to faithful men who will be able to teach others also." Paul's charge to Timothy; the discipleship foundation for why the Wheel is worth learning and passing on.
 - **2 Corinthians 5:17** — "If anyone is in Christ, he is a new creature; the old things pass away; behold, new things have come." Christ is the center/hub — where the new walk begins.
@@ -39,7 +40,9 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - **Romans 12:1-2** — "Present your bodies as a living and holy sacrifice, acceptable to God… do not be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what the will of God is." We know the will of God by obeying Him.
 - **The Lord's Supper** (alluded to, no verse cited) — "Break the bread and drink the wine and enjoy the salvation that we've been given" — used to show that none of us would be here except someone witnessed to us.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: the Wheel illustration and its origins
   - Byrd was saved through the ministry of the Navigators; its founder was Dawson Trotman (personal history).
@@ -95,7 +98,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
   - The Wheel is not just a tool: being obedient to Christ is "the very heart of the walk with Christ" — it is how we show our love for Christ.
   - Final charge: live out this wheel, entrust these truths to others, and above all be obedient to His word, to His person, to His work — to Christ.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The Wheel** — An illustration created around 1930 by Dawson Trotman (founder of the Navigators): Christ at the hub, spokes stretching to the rim ("where the rubber meets the road"). It teaches the complex Christian walk in a simple picture that can be shared in every language.
 - **Hub / Center** — Christ Himself; the beginning of the walk and the place where all the weight of the walk rests. The walk is not supported by us but by Christ (Galatians 2:20). If the hub is not Christ, the wheel wobbles and breaks.
@@ -105,7 +109,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - **Discipleship / Reproduction** — "We were born to reproduce" (Trotman's sermon title, quoted by Byrd): entrusting the things of the Word of God to faithful men and women who will teach others also (2 Timothy 2:2, alluded to).
 - **Versatility of the Wheel** — The design can be adapted: spokes rearranged or emphasized per audience. Byrd changed "fellowship" to "church" after studying that the verses quoted are about the church.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Memorize the verses that accompany the Wheel — Byrd calls them "about 10 verses and maybe 11" and says if you want verses to memorize, "I'd start here."
 - Draw the Wheel out yourself — spokes, rim, and center; give yourself room to write in it. It is a tool for devotionals and for communicating in the simplest terms.
@@ -116,7 +121,8 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - Share your testimony and the gospel: be excited about it, let it come up in "weird conversations with strangers," and examine yourself when you stay silent — asking who you are actually obeying if you keep your mouth shut.
 - Present your bodies as a living and holy sacrifice: obey in every area — Word, prayer, church, witnessing — for your walk to be straight and right. You cannot move forward in Christ without obeying Him.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The wheel sits on all the support of the center, the hub. This is where all the weight rests, and all of our weight, the walk in our life is not supported by us. It is supported by Christ."
 - "What does success look like in the Christian walk? We finish well."
@@ -124,13 +130,16 @@ Gordon Byrd presents Dawson Trotman's "Wheel" illustration — Christ at the hub
 - "Your walk in Christ does not move one inch forward without presenting your bodies as a living and holy sacrifice in obedience to Christ."
 - "Obey Christ and share the gospel. Don't obey the devil and keep your mouth shut."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is a verbatim-style record of a morning sermon delivered with a slideshow (Keynote); it includes delivery asides ("hit slide," "double click these") that are not part of the message.
 - Two self-corrections in citations: "2 Corinthians 3:16-17" was corrected to 2 Timothy 3:16-17, and "Hebrews 18" was corrected to Matthew 18:20. Both are listed above as spoken.
 - One garbled phrase appears after Hebrews 10:24-25: "Sorry, the rest of that one is dawn." Its meaning is unclear from the transcript and has not been filled in.
 - An "answer to prayer" involving a person named "Sarah Kansheba" is referenced but not explained in this transcript; it presumably comes from another part of the service.
 - No date is stated in the transcript itself (only "Good morning"); the date 2025-04-13 is inferred from the filename convention "041325." Title and speaker likewise come from the filename; the transcript confirms the topic ("The Wheel," "obedience in Christian walk") and the speaker's roughly 20 years of sharing the illustration.
+
+///
 
 
 ---

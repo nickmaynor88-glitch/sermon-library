@@ -21,7 +21,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 
 > Transcript note: this is an automatic transcript that begins mid-service (after a song) and ends garbled ("thank you… God… God… do…"), so any closing prayer or benediction was not captured. Place names are sometimes mis-transcribed ("Poseidon Antioch" for Pisidian Antioch; "Lyconia" for Lystra).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Acts 13:14-52** — The main reading (speaker first said verse 15, corrected to 14). Covers Paul and Barnabas' first missionary journey: the synagogue sermon at Pisidian Antioch, the congregation's reaction, the turn to the Gentiles, the expulsion, and the move to Iconium.
 - **Acts 12** (alluded to, not cited) — Peter's release from prison: James killed by Herod, Peter arrested, asleep chained between two guards, an angel strikes him and the chains fall off. The speaker calls it "the rudest wake-up" and notes Luke compresses decades, so "sometimes you have to give some creative license to the storytelling."
@@ -40,7 +41,9 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - **Hebrews 4:12** (alluded to, not cited) — "the word of God… is a double edged sword, it's piercing us, and God is stripping away all the evil in us."
 - **Genesis** (general mention) — the speaker notes Paul covers "the whole scope of all of scripture… from Genesis all the way down."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: the burden of the word
   - A beautiful song "places a lot of burden upon whoever stands up here."
@@ -104,7 +107,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
   - Keep sharing even through rejection: "even if they shake their fists at you or they turn away with indifference, continue to share the word of God, because there will be some who will believe, and they will inherit eternal life."
   - Closing image: "those chains that bind them will fall loose, just like for Peter in that cell."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Freedom through him (Acts 13:39)** — "through him everyone who believes is freed from all things from which you could not be freed through the law of Moses." The speaker cites this twice as the core of what the shared word accomplishes.
 - **Appointed to eternal life (Acts 13:48)** — quoted from the reading ("as many as had been appointed to eternal life believed"); the speaker offers no definition beyond the text itself.
@@ -112,7 +116,8 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - **Gifts for building up the body (Ephesians 4:11-13)** — apostles, prophets, evangelists, pastors, and teachers given "for the equipping of the saints, for the work of service, to the building up of the body of Christ." The speaker's stated view: only evangelists, pastors, and teachers remain today; apostles and prophets do not.
 - **Filled with joy and the Holy Spirit (Acts 13:52)** — the disciples' condition even after expulsion, presented not as a reward for success but as a companion to the mission.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Bring scripture and talk about the word of God when witnessing; you don't need Paul's exhaustive scope — "you can be brief about it."
 - Share a verse to start a spiritual conversation (the Matt example).
@@ -121,13 +126,16 @@ Core message: the gospel is shared by letting the word of God itself do the talk
 - Look people in the eye and remember: what you share "can be the difference between heaven and hell"; let your heart break for them and tell them the good news.
 - Share boldly regardless of persecution — and keep sharing even through indifference or rejection, "because there will be some who will believe, and they will inherit eternal life."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It must be the Lord's word that speaks, and not the speaker."
 - "He doesn't mention himself at all in this gospel message… he reads scripture to them, he quotes scripture, he brings the word of God before these people."
 - "Let the word of God do the talking, and see the magnificent things that happen in the way that the world responds."
 - "What you share with them could free them… that can be the difference between heaven and hell."
 - "Share the word of God boldly, no matter the persecution… so that more people will glorify the Lord, more people will be freed from all things."
+
+///
 
 
 ---

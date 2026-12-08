@@ -26,7 +26,8 @@ Notes from the opening:
 - He notes that love and respect (Ephesians 5:33) will be covered "in a later session."
 - Personal context: he states he and his wife have been married 20 years.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Primary passage read: Ephesians 5:22–33**
 
@@ -58,7 +59,9 @@ Notes from the opening:
 - **1 Peter 4:8** — "Love covers a multitude of sins" (alluded within the description of growth in sanctification).
 - **Communion language (John 6 imagery)** — "those who have eaten the flesh of Jesus Christ… have drunk his blood," united with him "in that mysterious way."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: an invitation to read Ephesians 5:22 with fresh eyes
   - Different prayers for different listeners:
@@ -132,7 +135,8 @@ Notes from the opening:
   - Thanks for being called "to be a part in each other's lives of this great drama of sanctification."
   - Thankful for the Holy Spirit: "when we feel so hopeless and helpless… that's when we're strong… you come along and pick us up."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctification** — "the ongoing process of dealing with the sin in our lives, our hearts, our souls… a never-ending process." Salvation opens the door; sanctification is what fixes us.
 - **Divine awakening** — the work of God that brings a spouse honestly to "I have a problem"; it must come "again and again and again," because we drift away from it.
@@ -144,7 +148,8 @@ Notes from the opening:
 - **Log and speck** — scripture's remedy for spouse-focused judgment: each deals with his or her own sin rather than trying to fix the wife or husband.
 - **Cat-and-dog marriage** — Ron's image for retaliatory marriages (wife foul → husband becomes a dog; husband a dog → wife becomes a cat): "elementary" and tragic.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Pray for the Lord's help and anointing to love your wife — "I can't do that on my own. I'll need your help… your spirit. You'll have to change me."
 - Wives: ask God for the quiet, undisturbed peace that only he gives; offer your husband beauty that is not "rattled and bent out of shape" by the chaos of life.
@@ -157,13 +162,16 @@ Notes from the opening:
 - Remember the source: this godly masculinity and femininity is not available to the world — only to those united with Christ at the cross (eaten his flesh, drunk his blood).
 - Expect repeated awakenings: divine awakenings and hemorrhages of the soul must recur in a marriage; when you feel hopeless and helpless, "that's when we're strong" — the Holy Spirit picks you up.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Only godly men make good husbands, only holy women make good wives."
 - "So salvation doesn't fix us. It just opens the door. Opens the door for what fixes us." (His answer, moments later: "Sanctification.")
 - "You never get anything out of loving yourself. That is what we're talking about investing in a tree that has no fruit."
 - "Masculinity is not defined by what a man does when he knows what to do, but what he does when he doesn't."
 - "I'm addicted to loving me. That's a default mode that not only do I struggle with it, but I knew under the authority of the word of God that you struggle with it as well."
+
+///
 
 
 ---

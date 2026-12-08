@@ -24,7 +24,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
 
 *Transcript note:* The speaker opens by saying "verse 11," corrects himself to Ephesians 5:8, but keeps referring to it as verse 11 at times; the exposition is on verse 8 ("You were formerly darkness, but now you are light in the Lord. Walk as children of light") and verse 10 ("trying to learn what is pleasing to the Lord"). The transcript appears complete from opening through closing prayer, but portions (especially around 2 Corinthians 5) are transcribed word-by-word, and a few scripture citations are paraphrased rather than quoted verbatim.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Primary text and immediate context
 - **Ephesians 5:8** — The main text: "You were formerly darkness, but now you are light in the Lord. Walk as children of light." The terminal-cancer-of-sin diagnosis reversed; the basis for walking.
@@ -88,7 +89,9 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - **Romans 10:13** — "Whosoever shall call upon the name of the Lord shall be saved" — the speaker did not know this verse when he first cried "Lord, save me," but he did it anyway.
 - **Joel 2:25** (alluded to; transcribed as "the years that the Lucas have eaten") — God cancels out the years the locusts have eaten and gives a new story.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: the terminal-cancer analogy**
   - Hypothetical: a doctor diagnoses terminal cancer — no cure, only comfort — then weeks later reports "we can't find any trace of that cancer; it's totally gone." (hypothetical illustration)
@@ -175,7 +178,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
   - "Let that be our portion: to be pleasing to him" — that is the celebration of being a child of the light.
   - Closing prayer: thanks for the emblems, the Word spoken in their midst, the present Lord; his death, resurrection, and the filling of the Holy Spirit; that our lives may be a sweet aroma to those still in darkness, that they may desire to know the Lord and Savior.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Darkness** — A threefold domain: ignorance (devoid of truth, blinded by the god of this world), sin (loved for its own sake), and the presence/power of Satan (sons of disobedience, children of the devil). Its final destination is the outer darkness of hell (Matthew 8:11).
 - **Light in the Lord** — The believer's new position: "the secret is being in Christ." The darkness of sin has been eradicated by the omniscient God's searching; there is nothing there now but light — washed, cleansed, justified, sanctified.
@@ -186,7 +190,8 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - **Walk** — The practical outworking of doctrine in Ephesians 4–6 (walk worthy, in love, in light, wisely). "Good doctrine should always change the way we walk."
 - **Pleasing the Lord** — The passion and ambition of a true child of light (Ephesians 5:10; 2 Corinthians 5:9); impossible on our own strength, enabled by the Spirit working in us (Hebrews 13:20–21, alluded to).
 
-## Practical Application
+/// details | Practical Application
+
 
 - See the difference between what you were in the past and who you are now in Christ — and let it cause you to "take a deep breath" and breathe freely.
 - Examine yourself: are you in Christ? Are you light in the Lord, or still in the world under the dominion of Satan, a slave of sin? (evangelistic appeal)
@@ -198,13 +203,16 @@ No title was spoken in the transcript; the title is inferred from the main verse
 - Live mindful of the judgment seat of Christ: no cup of water, kind word, or thought that pleased Him is forgotten or unrewarded.
 - Cultivate the passion, "trying to learn what is pleasing to the Lord" (Ephesians 5:10).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The eyes of an omniscient God cannot find one trace of sin in you. That should make us shout. Hallelujah."
 - "Good doctrine should always change the way we walk."
 - "What pleases me? Sin. It's just that simple."
 - "My life is no longer about me. It's about the one who loved me and gave himself for me."
 - "I can please him. I can be like him. I can speak like him. I can act like him. I can give like him. I can love like him."
+
+///
 
 
 ---

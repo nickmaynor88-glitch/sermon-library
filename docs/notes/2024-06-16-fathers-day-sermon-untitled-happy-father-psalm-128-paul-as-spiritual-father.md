@@ -25,7 +25,8 @@ source_file: Father's Day Sermon (Untitled — Happy Father, Psalm 128; Paul as 
 
 Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript; no title is stated). Core message: God's design for fatherhood — pictured as "a happy father" in Psalm 128 and modeled by the Apostle Paul as a spiritual father — calls every man to fear the Lord, father his family with both gentleness and strength, and "pull up" (change course) the moment his conscience warns he is on a crash course.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Psalm 128** — the primary Old Testament text; read "in light of being a father," with "blessed" understood as "happy."
   - **v. 1** — "How happy is the father who fears the Lord… who walks in his ways." The fear of the Lord is explained as reverential awe born at the cross, not dread of punishment.
@@ -42,7 +43,9 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - **1 Thessalonians 2:11** — "Exhorting and encouraging and imploring each one of you as a father would his own children."
 - Allusions (language used without citing the reference): Ephesians 6:4 / Colossians 3:21 ("I can't provoke this child to anger"); Revelation 21 ("the New Jerusalem"); the heart-words principle of Matthew 12:34 / Luke 6:45 ("what's in a man… determines what comes out of him").
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: Father's Day — prayer for divine enablement
   - Fathers (and married men aspiring to be fathers) stood and were recognized; "What a secret, solemn responsibility it is to be a father."
@@ -105,7 +108,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
   - Petition: a heart like Paul's — "the gentleness of a mother, the wisdom of a man"; only the Son can make this a reality; "he laid the foundation on the cross when he died for our sins."
   - Closing determination: to pull up in the areas needed, so that not only fathers but children can have a happy Father's Day.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The fear of the Lord** — not servile fear of punishment ("a good fear for that man" who is sinning against God), but "a reverence that comes from having come to the cross of Calvary": grace tasted, life changed, the Spirit awakened, producing a desire to follow, obey, and become like Him.
 - **Blessed = happy** — the speaker's reading of Psalm 128: "That little word blessed there really means happy… How happy is the father who fears the Lord."
@@ -114,7 +118,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - **Pull up** — to alter one's flight path when conscience or Scripture warns of a crash: repent, confess, change direction as husband and father.
 - **Letter of Christ (2 Corinthians 3)** — believers as "a letter… written in our hearts, known and read by all men"; spiritual children are the father's legacy and testimony, and he takes responsibility for their lives.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Listen to your conscience: when it says you are on a crash course — in attitude, heart, marriage, or fathering — "pull up" and make changes now, before you crash.
 - Fix the marriage first: the relationship with children will never be right until the relationship with your wife is right; love your mother where your children can see it.
@@ -127,7 +132,8 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - Confess failure with humility: ask God where you need to pull up; the goal is every man raising his hand — "yes, there's something I need to change about being a father, something I need to change about being a husband."
 - Invest in the church: be gathered among the Lord's people and grow with other fathers, mothers, and children; godly fathers are "the only thing that's making a difference in our nation."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Humanly speaking, we are not adequate, but we're thankful for divine enabling."
 - "There's a strength in a man that is gentle."
@@ -135,13 +141,16 @@ Father's Day sermon (June 16, 2024) by Ron (surname not given in the transcript;
 - "I can't tell you how much sin just my conscience saved me from."
 - "God says, listen, I'll take care of the finances. And if you'll give me your heart, if you'll fall in love with me again, and build your life around me, I'll give you a good family. I'll give you a future. That's a good deal."
 
-## Notes on the Transcript
+/// details | Notes on the Transcript
+
 
 - No title, church, or speaker surname is stated in the transcript; the date (2024-06-16, Father's Day) and speaker first name ("Ron") come from the filename.
 - The transcript is fragmentary (auto-transcription, one phrase per line) and a few passages are garbled — e.g., the "brain surgeon" anecdote and the transition at "We're going to stop there" — but the sermon runs complete from opening prayer through closing amen.
 - The John MacArthur plane-crash story is recounted secondhand; the speaker explicitly flags that he could not confirm it ("John MacArthur said it, so John MacArthur must be true, right? Not necessarily.").
 - The Tony Evans reference and the "millionaire who crashed" account are personal illustrations as the speaker recalls them; no names, dates, or sources are given.
 - The claim about Jewish marriage age (18–20) is the speaker's own note ("I didn't learn this until this week"), not presented as Scripture.
+
+///
 
 
 ---

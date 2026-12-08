@@ -27,7 +27,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 
 *Notes on this record: the title is stated explicitly in the transcript ("the title of today's Christmas message is From Condemnation to Justification"). The speaker is identified only as "Ron" (from the filename; no surname given in the transcript). The date 2023-12-17 is taken from the filename; the transcript itself does not state a date, though it refers to an event "last Sunday morning," consistent with a Sunday service on December 17, 2023. The transcript is partly garbled in places (noted at the end); where wording is unclear it is flagged rather than repaired.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 5:18** — Cited as the background of the title: through one man's one transgression, condemnation came on all men. (The speaker paraphrases the verse.)
 - **Romans 5:12** — Cited: "through one man, sin entered the world, and death through sin, and death spread to all men, because all sinned."
@@ -56,7 +57,9 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - **Leviticus 10 (alluded)** — Nadab and Abihu: the temple incense could not be duplicated or its ingredients changed "like Nadab and Abihu did, and it cost them their lives."
 - **"It's not God's will that any should perish" (alluded, no citation given)** — Stated twice as the speaker's own claim; language resembles 2 Peter 3:9, but no reference is given in the transcript.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **1. The reality of Christmas: a world under condemnation**
   - If Christmas lights remind us of the light of the world in a world dwelt in darkness, and gifts respond to God's indescribable gift, "I'm all for it" — but we must keep hold of the reality of Christ. (personal illustration / opening framing)
@@ -110,7 +113,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
   - That's the story of Christmas — it's all about light; among many gifts, it's really only about one gift: the gift of God — eternal life and the forgiveness of our sins.
   - Closing prayer: thankfulness for the indescribable gift; receiving him — his person, his work, his truth.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Justification** — "A gracious act of God declaring righteous a sinner who believes on Jesus Christ" (definition memorized by Wendy from a Warren Wiersbe book; transcript garbles the name as "Warren Wisby/Dewsby"). The speaker expands it: the gracious, loving declaration of a holy God to poor, helpless sinners — "I'll make you righteous… I'll wash away your sins… I'll prepare a home for you in heaven." It is more than a pardon: God looks at the justified as he looks at his Son, absolutely perfect, and seats us in the heavenly places in Christ Jesus (Ephesians 2:5).
 - **Condemnation** — The inherited state of every person born under the wrath of a holy God, resulting from Adam's one transgression (Romans 5:12, 18): born separated from God, dead in trespasses, without God and without hope, with the sentence of death hanging over us.
@@ -118,7 +122,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - **The shadow of death** — The condition of those sitting in darkness: "when we're living in darkness, death is only one heartbeat away."
 - **Believing God** — The speaker's summary of the whole Christmas story: believing that God was manifest in the flesh, that Christ is the Son of God, and that he died, was buried, rose again, and ascended.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Do not let Christmas become a years-long ritual without ever coming to the light: the tragedy is celebrating Christmas while never being transferred out of the kingdom of darkness into the kingdom of God's beloved Son.
 - The Christmas story is all about believing God — believe the person and work of Christ (God manifest in the flesh; died, buried, risen, ascended).
@@ -127,7 +132,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - John's message is still the preached message today: give people the knowledge of salvation by the forgiveness of their sins — turn to the Lord, have sins forgiven, be filled with the Holy Spirit.
 - Celebrate "the reality of Christmas this year" — receive his person, his work, his truth.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Now, beloved, we must keep hold of reality, the reality of Christ."
 - "Now, let me tell you, the Christmas story, from beginning to end, is all about believing God."
@@ -136,7 +142,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - "Justification is not just a pardon of sin… A pardon from sin would perhaps keep me out of hell… But justification does so much more than that. When God justifies us, he looks at us just like he looks at his son. Absolutely perfect."
 - "We need these words that you're speaking to us because we live in darkness." (quoted from the chief of the tribe he ministered to in Africa)
 
-## Transcript Notes (flagged, not repaired)
+/// details | Transcript Notes (flagged, not repaired)
+
 
 - The later portion of the transcript (roughly from "Now, nine months later") is broken into one-word-per-line fragments; the wording above follows the transcript's words but its sentence breaks are partly inferred from context.
 - "He wiped it out with the flock" — likely "with the flood" (Genesis flood account); left unrepaired.
@@ -144,6 +151,8 @@ source_file: From Condemnation to Justification - 2023-12-17.md
 - "Warren Wisby, Warren Dewsby" — almost certainly Warren Wiersbe; flagged rather than silently corrected.
 - The citation "2 Peter" for "he himself bore our sin in his own body on the cross" does not match any book of the Bible; the words are 1 Peter 2:24.
 - The speaker's paraphrase of Romans 5:18 ("one transgression… resulted in condemnation of all men") follows the first half of the verse; the transcript does not quote the verse's second half (justification of life), though it is clearly implied by the sermon's theme.
+
+///
 
 
 ---

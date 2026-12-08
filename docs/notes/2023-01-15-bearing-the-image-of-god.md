@@ -24,7 +24,8 @@ source_file: Bearing the Image of God.md
 
 *(Title and date are taken from the filename; the transcript itself states no title, speaker, or date. Speaker is given only as "Ron.")*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Genesis 1:1** — Quoted as the opening declaration; God then returns with details about the earth, showing the earth's central place in creation.
 - **Psalm 8 (esp. v. 6)** — "O Lord, our Lord, how majestic is your name in all the earth"; man is the one God is mindful of and made "ruler over the works of your hands" — the revelation of man's majestic place in creation.
@@ -58,7 +59,9 @@ source_file: Bearing the Image of God.md
   - "Husbands are to love our wives even as our own flesh" — wording of Ephesians 5:28.
   - "Your sins and iniquities I will remember no more" — wording of Jeremiah 31:34 / Hebrews 10:17.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **1. The earth is the center; man is the capstone (Psalm 8)**
   - The speaker was struck reading Genesis at the end of the year by the majestic, central place of the earth in God's creation, and man's high and lifted place upon it.
@@ -130,7 +133,8 @@ source_file: Bearing the Image of God.md
   - But in Christ Jesus "all that was lost, and even more, had been regained."
   - Petition: let these origins teach us and grow us; help us be men and women reflecting His glory.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Image and likeness of God (Genesis 1:26-27)** — Unique to man; no other aspect of creation bears it. The speaker declines to define it fully ("we don't really have an answer for this") but suggests elements that come into play: moral consciousness, thought, aesthetics, emotions, and God consciousness.
 - **Moral consciousness** — The capacity to know moral/immoral, grounded in a decree of God; man is made responsible to respond morally — obediently — to God's decree.
@@ -146,7 +150,8 @@ source_file: Bearing the Image of God.md
 - **The great drama of redemption** — Known and planned before the foundation of the world; the fall opened the door for it; in Christ all that was lost is regained, and even more.
 - **Standing in Christ** — The believer's standing does not depend on keeping an executive order; it is "in Christ," securing ultimate entry into a garden that will never be thrown out of.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Recognize your identity as image-bearers: "we bear the image and the likeness of God" — and live as guardians and keepers, learning from how Adam let his guard down.
 - Examine masculinity and femininity honestly: our masculinity and femininity do not reflect God's glory as meant to (Romans 3:23) — a confession that drives us to the redemption.
@@ -157,7 +162,8 @@ source_file: Bearing the Image of God.md
 - Hope in perfected spiritual nakedness: nothing to hide, sins and iniquities remembered no more — pray and long for it.
 - Learn from these origins: let the stories of Genesis teach, grow, and bless you, and ask God to help you be a man or woman reflecting His glory (from the closing prayer).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The earth… the center of God's creation, and man, the capstone of God's creation placed upon the earth."
 - "Then God said, let us make man in our image. Let us. There's counsel in the Godhead."
@@ -165,12 +171,15 @@ source_file: Bearing the Image of God.md
 - "A man is created in the likeness and the image of God, by the hand of God, to know God, to enjoy God, to serve God, to reflect God."
 - "We are guardians, we are keepers, we bear the image and the likeness of God."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - Title, date (2023-01-15), and speaker ("Ron") are taken from the filename; the transcript states none of these. Only the speaker's first name is available.
 - The transcript is an automatic-style transcription and is fragmented, especially from roughly the midpoint onward (many single-word lines). Meaning has been reconstructed from context; the speaker's Hebrew word-frequency figures for "fruitful/multiply" (19, 74, 40, 29, 12, 8, 3) are garbled in the transcript and are reported only loosely here.
 - Several scriptural allusions (Romans 5:12; John 12:24; Psalm 127:3; Ephesians 5:28; Jeremiah 31:34 / Hebrews 10:17; Revelation's white-robed multitude) are quoted or paraphrased by the speaker without naming the source; they are flagged as such above and their identifications are inferred, not stated.
 - Personal illustrations flagged in the outline: the horses not thinking, the peacocks Percy and Pearl, and the grandson Titus running out naked.
+
+///
 
 
 ---

@@ -26,7 +26,8 @@ source_file: The Marks of Justification.md
 
 *Note on this transcript:* the title is not stated aloud; it is derived from the phrase the speaker repeats throughout ("marks of justification"). The speaker is identified only as "Ron" (from the filename). The congregation appears to be the Pembroke Family Fellowship ("PFF"). The transcript is complete from opening to closing prayer, but the middle section (John 8 through Hebrews 10) is heavily fragmented — likely an auto-transcription artifact — with a few garbled words (e.g., "altar car" for "altar call," "Wolfly" for "willfully," "Myry pit" for "miry pit"). Where a phrase is clearly recoverable, it is quoted as such below.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **"I will dwell in the house of the Lord forever"** — Opening declaration; biblical language echoing Psalm 23:6 / 27:4, though no reference is cited by name in the transcript. Paired with the alternative: spending eternity in the lake of fire, separated from God.
 - **Romans 5:12–24** — The root passage for the previous three sessions on moving from condemnation to justification; the speaker hopes to return to it until it brings clarity.
@@ -53,7 +54,9 @@ source_file: The Marks of Justification.md
 - **2 Samuel 12:23** (alluded to) — David's words when God took his son: "I will go to him" — claimed as a reality for the speaker and his late brother.
 - **Matthew 7:22–23** (alluded to) — "In that day… Lord, Lord… I don't know you" — stopped at the door; the closing warning about family members.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the secret of a happy eternity** (personal illustration)
   - The speaker's brother lay dying; sitting by his bedside waiting for the Lord to take him home, knowing Christ means "He'll be waiting for us."
@@ -156,7 +159,8 @@ source_file: The Marks of Justification.md
   - Final question: "Do I bear the marks of justification?"
   - Closing prayer: thankfulness for the Word and the Spirit who convicts; "search us… and let us turn to Christ"; that the marks of Christ be reproduced in us, "maybe ever so slowly, but there they are"; committing the extended families — brothers, sisters, wives, children — "how it pains us to think of a circle being broken."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Justification** — The move from condemnation to justification (taught over three prior sessions from Romans 5:12–24). This sermon's focus: the evidence, or "marks," that this has genuinely occurred.
 - **Divine encounter** — "No man is ever justified until he has had a divine encounter with Jesus Christ, the Son of God." The Spirit convicts of sin, righteousness, and judgment, brings you face to face with your sin, and gives the vision of needing righteousness with a holy God and of the judgment to come.
@@ -169,7 +173,8 @@ source_file: The Marks of Justification.md
 - **True disciple** — "A true disciple is a slave of Jesus Christ. Nothing less."
 - **Transformation** — The word of God, quick and powerful, doing transformative work through the Holy Spirit; being transformed by submission to the word and Spirit rather than conformed (Rom. 12:2).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take the test personally and repeatedly: examine and probe your ways (2 Cor. 13:5; Lam. 3:40), praying Psalm 139:23–24 — "Search me, O God… lead me in the everlasting way."
 - Do not rest on outward credentials: family heritage, church attendance, Sunday school, camp, raising a hand, or saying a prayer are not evidence of salvation.
@@ -184,13 +189,16 @@ source_file: The Marks of Justification.md
 - Read William MacDonald's *True Discipleship* (the speaker has distributed copies).
 - Carry the burden for family: examine yourself so that the family circle is not "unbroken"; pray for extended families — brothers, sisters, wives, children.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "No man is ever justified until he has had a divine encounter with Jesus Christ, the Son of God."
 - "Let me put my life under the microscope of the Word of God. And be honest."
 - "There is a faith that does not save."
 - "A true disciple is a slave of Jesus Christ. Nothing less."
 - "You better spend some time taking this test. Prove yourselves. Test yourselves. Whether Christ be in you or not."
+
+///
 
 
 ---

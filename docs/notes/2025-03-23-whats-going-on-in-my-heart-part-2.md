@@ -21,7 +21,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 
 > Source notes: Title is stated in the sermon ("Today's message, what's going on in my heart, part 2"). Date (2025-03-23) and speaker ("Ron") are taken from the filename. This is an automatic transcription; the later portion of the transcript is heavily fragmented (often one or two words per line), so exact wording of some lines is approximate.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Main text & the "put on" theme**
 - **Colossians 3:12-13** — The main text. Identity ("chosen of God, holy and beloved") grounds the command to "put on" compassion, kindness, humility, gentleness, patience, forbearance, and forgiveness "just as the Lord forgave you."
@@ -81,7 +82,9 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - **Matthew 6:33** — Alluded to: "Seek ye first the kingdom of God and his righteousness."
 - **Malachi 3:10** — Alluded to ("if God opens the windows of heaven").
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction — identity before commands (Colossians 3:12)**
   - The "trilogy": God chose you, sent His Spirit to convict, opened your heart to see His Son, and you called on Him as Lord; He has made you holy, washed and cleansed you, taken your sins away — "you are mine, you're my beloved."
@@ -168,7 +171,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
   - "Let's get busy… whatever we need to do, whatever we need to undo."
   - Closing prayer: lay hearts on the table; "whatever you've laid your finger on this morning… purify, get rid of what needs to be gotten rid of, add whatever we need to add… that we might present to Thee a good heart, a pure heart."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Compassion** — "A heart that bleeds for others… we shed tears for them, we feel sorrow."
 - **Kindness** — "Just be kind."
@@ -186,7 +190,8 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - **Spiritual insanity** — The natural state of the heart (Eccl 9:3); "every disobedience of the word of God is a symptom of insanity," cured only by the Word applied and obedience.
 - **"Flashing yellow lights"** — The speaker's label for the scriptural warnings ("be careful," "see to it," "take heed"), e.g., Hebrews 12:15 on bitterness.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Lay your heart open before the Lord and pray Psalm 139: "Search me… show me what I need to change."
 - Examine yourself: what brings me joy, what do I treasure, what do I love and hate — for "where your treasure is, there your heart will be."
@@ -202,13 +207,16 @@ Because believers are God's chosen, holy, and beloved people, they are to "put o
 - Toward one another: "fervently love one another from the heart" (1 Pet 1:22).
 - Develop a taste for the Word and imitate Christ — study Him, walk like Him, speak like Him; behold His glory and be transformed (2 Cor 3:18).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "God's interested in our hearts."
 - "Pride is when you're looking down at people."
 - "There's only one remedy for sin. Forgiveness."
 - "The heart is the main thing in the eyes and the mind and the heart of God."
 - "Our hearts, by nature, are filled with insanity, and it's only the word of God applied to our hearts and obedience that moves us out of the realm of the insane into the realm of the sane."
+
+///
 
 
 ---

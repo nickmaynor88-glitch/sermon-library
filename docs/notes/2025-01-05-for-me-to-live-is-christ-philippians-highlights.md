@@ -20,7 +20,8 @@ Working title (editorial — no title is stated in the transcript): **For Me to 
 
 Main theme: On the first Sunday of 2025, the congregation sits at the feet of the apostle Paul in the book of Philippians, learning from its highlights that the Christian life is Christ-centered (Philippians 1:21), shaped by the humility of Christ (Philippians 2:5), pressing toward the prize of the upward call (Philippians 3:14), and guarded by joy, harmony, prayer, and disciplined thought (Philippians 4).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Quoted or cited explicitly:
 
@@ -62,7 +63,9 @@ Other quoted material (not Scripture):
 - "Two Broken Hearts" — the speaker says Roger Miller wrote it and Brooks & Dunn made it famous: "Two broken hearts… Two people each having so much pride inside that neither one forgives… Angry words spoken in haste, such a waste of two lives."
 - An unnamed lyric the speaker calls "the clincher": "It's my belief that pride is the chief cause in the decline… the number of husbands and wives."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: holidays, the church year, and time passing**
   - Light opening remarks: jokes about holding off on "coconut custard pies… pound cakes… sweet potato… banana bread"; the speaker says he will be away this week (Wilmington beach) — how this relates to this message is unclear in the transcript.
@@ -139,7 +142,8 @@ Other quoted material (not Scripture):
   - "Let us not be hearers only of the precious word of Christ. But let us be doers as well" (alluded: James 1:22).
   - Invitation: "If there is anyone here that is not in Christ… may their heart yearn and may their voice cry out, 'Oh Lord, be merciful to me, a sinner'" (alluded: Luke 18:13).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Holiday** — "literally means holy day"; the holy days are "meant to stir our minds and bring us back to tremendous truths," suggesting "that these holy days should help us make every day a holy day."
 - **Mind** — "one of the big words in the book of Philippians": "what happens between our ears up here? What we think about, where we allow our minds to go… that's the difference between life and death. It starts up here."
@@ -150,7 +154,8 @@ Other quoted material (not Scripture):
 - **The four joys** — living for Christ (1:21), loving like Christ (2:2), losing for Christ (3:7), leaning on Christ (4:13); joy is lost when we lean on self.
 - **Joy** — the signature of the book ("18 times thoughts of joy and rejoicing," as stated); "when a believer loses their joy, it's a catastrophe."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make the commitment of Philippians 1:21 a conscious, daily decision: "Lord, from this point on, for me to live is Christ… I belong to you. I'm not my own."
 - Examine for spiritual disease: "Are there some diseases in our souls that have been eating away at us for the last 20 years, 10 years, 5 years?" Then humble yourself, pray about it, seek God's face, and turn from it.
@@ -164,7 +169,8 @@ Other quoted material (not Scripture):
 - Re-measure what you live for: houses, trucks, and bank accounts will burn or pass away; "only what's done for Christ will last."
 - Do the word, not just hear it: the closing plea is to be "doers as well" (James 1:22).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "When a believer loses their joy, it's a catastrophe."
 - "What we think about, where we allow our minds to go, let me tell you, that's the difference between life and death."
@@ -172,7 +178,8 @@ Other quoted material (not Scripture):
 - "Me in Christ is Christ. When he's on the throne… it's not me, it's him."
 - "Only one life will soon be passed, only what's done for Christ will last."
 
-## Transcript & Source Notes
+/// details | Transcript & Source Notes
+
 
 - Source: `C:\Users\Admin\Desktop\Temp\1.5.25   Ron .txt`. The transcript is fragmentary, roughly one word or phrase per line — consistent with an automatic transcription; some lines are garbled or incomplete.
 - Date: January 5, 2025 — the speaker says "this fifth day of January, 2025"; the first Sunday gathering of the year.
@@ -183,6 +190,8 @@ Other quoted material (not Scripture):
 - "Christmas is 326 days away" (as stated): 326 days from January 5, 2025 lands on Thanksgiving (November 27, 2025); Christmas is 354 days away. Likely a misstatement or transcription slip; recorded as stated.
 - Philippians 3:13 is quoted once with "what lies behind" twice — an evident slip; the speaker's later correct quotation ("forgetting what lies behind and reaching forward to what lies ahead") is taken as his intent.
 - A few unclear fragments were left unused rather than filled in (e.g., "You bought me lock stock barrel," "The moms appear," and the opening "away this week" announcement).
+
+///
 
 
 ---

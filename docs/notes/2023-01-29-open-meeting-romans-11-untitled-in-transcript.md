@@ -22,7 +22,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 
 *Transcript notes:* The transcript states no title, speaker surname, or date; the date (2023-01-29) and speaker ("Scott") come from the filename "01.29.23 Scott Open-Meeting." The message appears complete (full chapter through the doxology and closing prayer), with a few apparent auto-caption errors noted inline (e.g., "riding their cocktails" for "coattails," "the same hat" for "the same lot").
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 11** — the primary passage, read verse by verse as the backbone of the message (vv. 1, 5–8, 11–18, 19–25, 26–32, 33–36).
 - **Romans 11:25** — "Lest you be wise in your own sight… a partial hardening has come upon Israel until the fullness of the Gentiles has come in" — read first; anchors the "do not be ignorant" theme and is returned to at the close.
@@ -37,7 +38,9 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - **Zephaniah 3** — cited by the speaker: "this Jacob that Zephaniah 3 says that he rejoices around" — used to show the God who rejoices over Jacob is the same God who showed mercy to the Gentiles through His Son.
 - **Romans 11:33–36** — the closing doxology ("O the depth of the riches…"), used to end the chapter and the message.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: things Paul says we should not be ignorant about
   - Kevin reads the opening passage (Lamentations text; see above).
@@ -89,7 +92,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
   - Prayer themes: confessing our ignorance ("what knowledge we would have… seems so shallow" that we could not brag about it); thanksgiving for the "lavishness of grace" poured out because of the unbelief of Israel, "the apple of Your eye"; the reminder that we have been grafted in and thrown into the same lot as God's chosen people; God will finish what He promised to us through our faith in the Lord Jesus Christ.
   - Benediction: "May we go out this morning aware. More aware. Than we were. Of how gracious You've been to us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The mystery (Rom. 11:25)** — "A partial hardening has come upon Israel until the fullness of the Gentiles has come in"; Paul's repeated warning: do not be unaware or ignorant of it.
 - **Remnant chosen by grace (Rom. 11:5)** — like Elijah's 7,000 who did not bow to Baal; grace is "no longer on the basis of worth. Otherwise, grace would no longer be grace."
@@ -99,7 +103,8 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - **Kindness and severity (Rom. 11:22)** — severity toward those who fail; kindness toward believers, "provided if we continue in His kindness. Otherwise, you too will be cut off."
 - **"All Israel will be saved" (Rom. 11:26–27)** — the Deliverer comes from Zion, banishes ungodliness from Jacob, and this is God's covenant: "when I take away their sins."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Be mindful of Israel this week — "that little speck on our globe called Israel."
 - Do not be arrogant toward the branches; watch out for "the political dogma of the day" (the speaker raises the PLO question as a test for anyone bearing the name of Christ).
@@ -109,13 +114,16 @@ An open-meeting message walking through Romans 11 verse by verse: God has **not*
 - Remember you were not always a believer — it was God's mercy that grafted you in.
 - Go out "more aware… of how gracious You've been to us."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Paul wants you and I to know who we really are."
 - "I can honestly say through my belief in the Lord Jesus Christ, based on what the Word of God says, that Abraham is my father. To the degree that I have faith that is reflective of the faith that he had."
 - "So God put us all in the same hat [lot]. Every one of us. That he could show mercy to all of us."
 - "Who would have ever thought that God would show mercy on me. A dog. And then on top of that to cleanse me."
 - "Jerusalem. Will always be God's. Always. The center of his universe."
+
+///
 
 
 ---

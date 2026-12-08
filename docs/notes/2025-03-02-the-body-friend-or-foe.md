@@ -32,7 +32,8 @@ Transcript notes:
 - The speaker is unsure of the exact King James wording of 1 Corinthians 9:27 ("I think the King James… says I keep under my body and bring it into subjection… or maybe I buffet my body — maybe that's the King James"). Flagged rather than resolved here.
 - In one later reading of Romans 6:13 the transcript renders "instruments of unrighteousness to God"; the earlier reading in the same sermon (and the verse itself) says "instruments of righteousness to God." Treated as a slip/transcription error.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 6:6** — The opening text: "Knowing this, that our old self was crucified with him in order that our body of sin might be done away with, so that we would no longer be slaves of sin." The phrase "done away with" is the sermon's key interpretive question.
 - **Romans 6:12** — "Do not let sin reign in your mortal body so that you obey its lusts" — applied as "just don't do it; the chain has been broken."
@@ -59,7 +60,9 @@ Transcript notes:
 - **Romans 5** — Referenced only as part of the "chain of verses" ("the highlights of Romans chapter 5, 6, 7, 8"); no specific verse from Romans 5 is read.
 - Allusions not cited by reference (noted for completeness, not quoted as sermons on these texts): "I've made you a new creature in Christ" (cf. 2 Corinthians 5:17); "I've sealed you with the spirit of God" (cf. Ephesians 1:13; 4:30). The speaker also notes the phrase "in Christ" is used thirteen times in Ephesians.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: "There are things you've just got to know, beloved" — truths we need to know for sanctification, not merely to live the Christian life (Romans 6:6, "knowing this")
   - A chain of texts read from the board, spanning Romans 6:6 to Romans 8:13: Rom 6:6; 6:12–13; 7:5; 7:23–24; 8:10–11; 8:13
@@ -117,7 +120,8 @@ Transcript notes:
   - For those present still in their sins, still slaves of sin, Christ not in them: "that even this day they will open their hearts to receive you as Lord and Savior"
   - For believers: let these truths grip the heart; glorify God in our bodies — "we need our feet to walk, our eyes to see, to have compassion upon others, to smile; our hands to do good; our minds to set our minds on things above… we need to claim them and glorify you with our bodies"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Body of sin (Romans 6:6)** — Not "destroyed" (KJV), not "brought to nothing" (ESV), not merely "annulled" (Darby) in the sense of eradication; the speaker's conclusion from Hebrews 2:14 (same Greek word) is "rendered powerless": the body of sin is still there and alive, but its power has been broken — the chain snapped at conversion, and the believer "no longer has to obey it." What changed is the believer's relationship to it.
 - **Law of sin (Romans 7:23)** — A law at work in the members of the body that "never changes, it never gives up"; the same before salvation, at birth, and after; it may grow "wiser, deeper, more deceptive" with age, and it is what makes "our bodies… our enemies."
@@ -129,7 +133,8 @@ Transcript notes:
 - **Identification (Ephesians 5:8)** — "I don't identify with who I used to be anymore; I identify with Christ, the light of the world, and I want to walk in the light."
 - **Sanctification** — The stated goal and result of this warfare: obeying sin less and Christ more "will be revolutionary… it will lead to our sanctification, and we'll become more and more holy unto God."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Know the truths: sanctification requires knowing, not just doing — "there are things you've just got to know, beloved" (Rom 6:6).
 - Move from tentative hope to certainty: "Oh, I think I am. I hope I am. No, no. I know" — rest on being a saved child of God with Christ in you (Rom 8:10).
@@ -141,7 +146,8 @@ Transcript notes:
 - Bible study habit (his own counsel for 1 Cor 9:27): look it up in your own Bible, make notes, underline it, call the verse to mind.
 - Pray for those still in sin — that "even this day" they open their hearts and receive Christ as Lord and Savior.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 (Transcribed from the word-per-line transcript; words are the speaker's, joined across line breaks for readability.)
 
@@ -152,6 +158,8 @@ Transcript notes:
 - "Take the very chains that were holding you, wrapping them around him… I've got a new Lord, a new master."
 - "We'll obey sin less often, we'll obey Christ more, and the result will be revolutionary."
 - "Our goal is to glorify God in our bodies."
+
+///
 
 
 ---

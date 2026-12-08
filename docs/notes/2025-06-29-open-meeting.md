@@ -25,7 +25,8 @@ Main theme: Jesus sees His disciples straining in a storm and comes to them — 
 
 Transcript note: the transcript opens mid-sentence ("very well-known passage…") and is heavily fragmented (one to a few words per line); sentences below have been joined for readability without adding content. The service contains two parts: the message by Kevin Scott, and closing remarks by another brother whose name is not given in the transcript.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Mark 6:45-52** — The primary passage read and preached: Jesus sends the disciples ahead to Bethsaida, departs to the mountain to pray, comes to them walking on the sea at the fourth watch, says "Take courage, it is I; do not be afraid," enters the boat and the wind stops; the disciples had not gained insight from the loaves, their heart was hardened (vv. 51-52).
 - **Matthew 14:13-14** — Read as background: Jesus, having just fed the 5,000 and hearing of John the Baptist's beheading, withdraws by boat to a lonely place; the multitude follows on foot and He heals their sick.
@@ -43,7 +44,9 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Ephesians 4:11-12** — Quoted in the closing remarks: Christ gave apostles, prophets, evangelists, shepherds, and teachers "for the equipping of the saints… for the work of ministry."
 - **The Lamb of God / the incarnation (alluded to)** — Closing summary: "He came to us as a babe and grew into a man and became the Lamb of God and was sacrificed on our behalf."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### Part 1 — Kevin Scott's message
 
@@ -125,7 +128,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Exhortation**: never diminish the work God is doing in their midst; be thankful and notice the equipping ("our pair of pliers this morning"); enjoy Ron while he's here rather than pining over his passing — God will provide; if God's church is on earth, there will be men equipping "pliers and hammers, and handing out bags of flour, whatever is needed for the household of God."
 - **Closing prayer**: thanks for the word shared; acknowledgment that we tend to miss God's great works because our eyes are on something else — whether in the very midst of a miracle or the troubles of life, if we keep our eyes on the Lord, all is of His great goodness and grace.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The fourth watch of the night** — Between 3 and 6 a.m. (as stated by the speaker); the time Christ came to the disciples on the sea.
 - **Fixing our eyes on Jesus** — From Hebrews 12:1-2; the sermon's central concept: Peter would have walked all the way to the Lord had his eyes been fixed on Him. Taking eyes off the Lord (onto wind, circumstances, self) causes sinking.
@@ -137,7 +141,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - **Sanctification (positional vs. progressive)** — Believers are sanctified in heaven by faith in Christ Jesus, but not completely sanctified in this life — "a work in progress," which is why equipping and reminding are needed.
 - **Compassion and mercy of Christ** — Seen first in healing the multitudes, then in coming to the straining disciples, then in entering the boat so the storm ended immediately.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Keep your eyes fixed on Jesus in the midst of storms; notice the moments you take them off — in your speech, in a fault, in putting yourself first.
 - When the word of God is shared or you are reproved and it produces no change, question your heart; follow up later — take a step back and text or call the person to say "you're right."
@@ -148,7 +153,8 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - Enjoy the Lord's servants while they are here (Ron Locklear), trusting God will raise up shepherds and provide for the household of God.
 - Expand what "ministry" looks like: daily work (e.g., at Pembroke Hardware) offered to please the Lord is part of the equipped life.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There's nothing on the face of this earth that will be an obstacle between me and you."
 - "How often do we take our eyes off the Lord and as a result begin to sink? We do it all the time. I know I do."
@@ -156,13 +162,16 @@ Transcript note: the transcript opens mid-sentence ("very well-known passage…"
 - "PFF has not been a Ron Locklear work; it's been a work of God, and Ron Locklear has been a servant." (closing speaker)
 - "We are an equipped people. Are we a perfect people? Absolutely not." (closing speaker)
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is a raw speech-to-text capture: no punctuation, one to a few words per line, and it begins mid-sentence and ends with the closing prayer ("amen").
 - The sermon's title is not stated aloud; "Open Meeting" comes from the filename. The date (June 29, 2025) also comes from the filename.
 - Two speakers: Kevin Scott (message) and an unnamed brother (closing remarks and prayer). The unnamed speaker references Ron Locklear, "PFF" (the local church, abbreviation not expanded), and his workplace "Pembroke Hardware."
 - The transcript renders "Hebrews" as "Bruce" once (Hebrews 12); read as Hebrews from the quoted text.
 - Where the speaker speculated (the fourth man in the furnace being Jesus; the Lord putting the disciples in the storm on purpose; Sproul's Moses comparison), those statements are flagged in the outline and not presented as doctrine.
+
+///
 
 
 ---

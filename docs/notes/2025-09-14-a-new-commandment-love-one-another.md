@@ -37,7 +37,8 @@ Christ's repeated, thrice-urged charge — love one another even as He has loved
 
 Notes on the transcript: rough speech-to-text with many fragmented lines. No title, full speaker name, or formal date appears in the transcript itself; date and speaker are taken from the filename (09.14.25 – Ron). The series label "Relationships" comes from the speaker's opening remark ("we've been looking at relationships"). One reference (John 15:17) is inferred from a garbled line and flagged below.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 13:34** — "A new commandment I give to you, that you love one another; that you also love one another." Christ's parting charge, spoken knowing His departure was near; the anchor text of the sermon.
 - **John 13:35 (implied in v. 34's quotation)** — "By this all will know that you are my disciples, if you have loved one another" — the identifying mark of discipleship.
@@ -56,7 +57,9 @@ Notes on the transcript: rough speech-to-text with many fragmented lines. No tit
 - **Galatians 6:2 (alluded)** — "We carry each other's burdens." Phrase quoted without citation.
 - **Matthew 5:44 / Luke 6:27 (alluded, in the closing prayer)** — "Love your enemies," spoken of those who have harmed us.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening remarks (personal)**
   - The speaker will be away in England for 12 days; asks the church to pray for him and his team — England is "even more liberal than the United States." (personal remark)
@@ -100,7 +103,8 @@ Notes on the transcript: rough speech-to-text with many fragmented lines. No tit
   - Gazing at Calvary: the Son of God, nails in hands and feet, blood from His brow, the hole in His side — "Christ died for our sins. We should have been hanging there. But He took our place." (Eph. 5:25 alluded.)
   - Petition: drive out every vestige of hardness, impatience, bitterness, anger, and unforgiveness; let love overflow — not just here, but at work, at Walmart, and toward those who have harmed us — "Love your enemies" (Matt. 5:44 / Luke 6:27 alluded).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Propitiation** (1 John 4:10) — the speaker's explanation: "to satisfy God. To satisfy God's justice… God's holiness, in every way, in relation to our sins." Christ's sending is love's origin because it satisfied God against our sins.
 - **"Just as"** (John 13:34; 15:12) — the pattern of Christian love is Christ's own love: causeless, unearned. "No one should have to earn our love, beloved. No one."
@@ -109,7 +113,8 @@ Notes on the transcript: rough speech-to-text with many fragmented lines. No tit
 - **God abides in us / love perfected** (1 John 4:12) — when we love one another, God Himself is in us manifesting Himself; His love is perfected in us — it grows, goes out, expands, encompasses, and does a work that starts right there.
 - **The emblems** — the loaf and cup left upon the table so that hearts hear the Lord's teaching; they speak of His life and death, and give believers what the disciples lacked at the giving of the commandment: the cross already seen.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Pray for the speaker and his team during his 12-day trip to England.
 - Hear the Lord's teaching through the emblems — keep the loaf and cup on the table; don't let the importance of the loaf and the cup grow dim.
@@ -120,7 +125,8 @@ Notes on the transcript: rough speech-to-text with many fragmented lines. No tit
 - Treat the church as actual family: eat together, celebrate, grieve, rejoice; carry each other's burdens; if one is down, the whole church is down; meet needs; and when sin occurs, let this love come into play.
 - Let love overflow beyond the service — at work ("at Walmart") and even toward enemies and those embittered against us ("Love your enemies").
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "No one should have to earn our love, beloved. No one."
 - "That's the story of Calvary. Isn't it? Just repeating itself."
@@ -128,6 +134,8 @@ Notes on the transcript: rough speech-to-text with many fragmented lines. No tit
 - "You'll never learn how to love on your own. That's why there's marriage. That's why there's families. That's why there's churches."
 - "If one of us is down, the whole church is down."
 - "We should have been hanging there. But He took our place."
+
+///
 
 
 ---

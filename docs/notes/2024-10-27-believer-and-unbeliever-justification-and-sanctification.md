@@ -25,7 +25,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 
 *Transcript notes:* the recording is informal and covers announcements at the open (the church's 30th anniversary, 1994–2024; baptisms immediately following on the back porch). It closes mid-topic — "we'll start there next time" — followed by a prayer, so the final point (growth through the Word) is clearly a setup for the next message. Quotations follow the NASB closely throughout.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 2** — The unbeliever's mind is set purely on the flesh; "you're not even able to think the thoughts of God" (paraphrase). Every unbeliever's thought ultimately serves self.
 - **Titus 2:11** — "The grace of God… brings salvation and has appeared to all men" — the basis for God's desire to save every unbeliever.
@@ -54,7 +55,9 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - **Romans 12:1–2** *(cited as "chapter 12 verses 1 and 2" in Romans context)* — "Do not be conformed to this world, but be transformed by the renewing of your mind."
 - **Matthew 18:3** *(alluded to, not named)* — "You got to become like a little child" — applied to the children being baptized today.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening announcements** *(not doctrine)*
   - 30th anniversary (1994–2024): a leather binder with open pages for visitors to write what happened in each year — "a chronology of the Lord's blessing upon us for the last 30 years."
@@ -127,7 +130,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
   - The children being baptized: "God has already accomplished justification in their lives… the work of sanctification is just beginning in their little hearts and lives."
   - Prayer: open minds and hearts to receive and act upon the pure milk of the Word; for the little ones just beginning their walk; and for one another's sanctification.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Justification** — What God has done for the unbeliever, stated through the board parallel: "My Son hung on the cross for you, He took your place" — received by coming, believing, and receiving Him as Lord and Savior. Paired with sanctification as the two tracks of God's will: justification for every unbeliever, sanctification for every believer.
 - **Sanctification** — "God's will for us as believers… to live sanctified lives." The work of the Holy Spirit making the believer's freedom from sin (Rom. 6:22) a reality in his life: purifying, washing, cleansing from "the ravages and impurities and defilements… of sin"; the putting off of the old man and the putting on of the new man; pursued by presenting our members to God and depending on the Spirit's power.
@@ -138,7 +142,8 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - **Calvinism** *(as described and rejected by the speaker)* — "Automatic salvation: if you're one of the elect, no matter what happens you're going to get saved." The speaker's explicit response: "We don't teach that here at PM" — salvation requires the Word received, believed, acted upon, and obeyed.
 - **Divine enabling** — "Without Me you can't do anything… you can't change, you can't live the Christian life" (John 15:5 allusion). Holiness and victory over sin are impossible "humanly speaking"; "it takes a divine power."
 
-## Practical Application
+/// details | Practical Application
+
 
 - If you are an unbeliever: God's will for you is that you be saved — repent, turn from your sins, and believe (Titus 2:11; John 3:15–16; 2 Peter 3:9). Then start reading the Word of God, receive it, believe it, and act upon it.
 - If you are a believer: make sanctification your goal and ambition — "Lord, I want to be just like You" (Heb. 12:14).
@@ -151,13 +156,16 @@ God's will runs on two tracks: for every unbeliever, that he be saved (justifica
 - Receive the Word as authenticated and true: "receive it as the Word of God… believe it… act upon it."
 - Celebrate and pray for new believers: the children baptized today have justification accomplished and sanctification just begun — "we need to pray for them as well as for one another."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There is an incredible difference between an unbeliever and a believer."
 - "God's will for us as believers is to live sanctified lives."
 - "I can say no, but I can't defeat it. I can't defeat the sin that's in me — not on my own."
 - "All sin carries a stench. The sin that seems to beautify us initially will destroy us and make us ugly in the end."
 - "The battle over sin starts here. Winning the victory over sin starts here."
+
+///
 
 
 ---

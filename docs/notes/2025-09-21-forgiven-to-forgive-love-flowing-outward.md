@@ -27,7 +27,8 @@ Transcript completeness and quality notes:
 - The source is an auto-transcription with garbles. Quotes below are given as spoken, with only punctuation and capitalization cleaned. A few passages are flagged where the wording is incomplete or unclear rather than filled in.
 - An unexplained term "pff" appears twice (possibly a mistranscription of a group or church name); its meaning is not stated in the transcript.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **"Love one another as I have loved you"** — the transcript opens mid-sentence quoting this command (echoes John 13:34 / 15:12; no citation given).
 - **The unforgiving servant (parable)** — told at length: a slave forgiven a debt he "would never pay in a hundred lifetimes" seizes a fellow slave over a small debt and is handed to the dungeon by the master. Used to show "how important it is that we forgive one another as Christ has forgiven us." No chapter/verse cited (the parallel account is Matthew 18:23-35, not cited by the speaker).
@@ -50,7 +51,9 @@ Transcript completeness and quality notes:
 - **"King of kings and lords of lords"** — allusive title for Christ in the judgment-seat imagery; no citation given.
 - **The unforgiveness warning — "he who does not forgive… my Father in heaven will not forgive him"** — paraphrase of "that very daunting passage that kevin shared" (cf. Matthew 6:14-15 / Mark 11:25; no citation given in this transcript).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: forgiveness is the mark of the forgiven (transcript begins mid-sentence; the opening portion is missing)
   - The unforgiving servant parable (speaker's retelling)
@@ -91,7 +94,8 @@ Transcript completeness and quality notes:
   - Request: growth in love and "discernment in what sins to cover and what sins to expose"
   - Prayer: "that this week… we will be better forgivers and lovers" — in Jesus' name, amen
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Earnest love (1 Peter 4:8)** — "Make it a desire, not a feeling": a deliberate resolve to speak loving words and do loving acts even when you would rather be doing something else.
 - **Love covers a multitude of sins** — tied directly to forgiveness ("it starts with f"): the forgiven sinner covers the sins of others the way God covers the confessed sins of the believer.
@@ -99,7 +103,8 @@ Transcript completeness and quality notes:
 - **Confession** — the remedy for sin is a person, not a process: "the doctor is Jesus"; "He is faithful and just to forgive my sins and to cleanse me from unrighteousness" (1 John 1:9, quoted without citation).
 - **Wrestling with sin** — the speaker's image of Jacob wrestling with the Lord: taking every thought captive to the obedience of Christ; "it's a real battle, you never arrive."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Forgive others as Christ forgave you; treat a grudge as an emergency — "if that doesn't just almost make your skin melt off your bones, then you got a problem."
 - Be honest with God now: confess sin — even frightening thoughts — in the dark of the night, so that standing before the judgment seat will not be "a shock."
@@ -109,13 +114,16 @@ Transcript completeness and quality notes:
 - Ask God for discernment: "what sins to cover and what sins to expose."
 - The stated aim for the week (the speaker's own as well as the congregation's): "that we will be better forgivers and lovers."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The only way we're going to be better lovers is to be better confessors."
 - "You show me a bad lover, I'll show you somebody that knows very, very, very little about being loved by God."
 - "I didn't make the connection — Jesus did."
 - "We can be honest now or be honest later."
 - "It's a real battle, you never arrive."
+
+///
 
 
 ---

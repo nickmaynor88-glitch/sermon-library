@@ -19,7 +19,8 @@ source_file: The Joyful Christian.md
 
 Note on source: the title and speaker name come from the filename; the transcript itself does not state them aloud. The transcript appears complete, from opening greeting through the closing prayer. Venue (Pembroke Family Fellowship) is stated in the sermon.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Psalm 16** — The main passage, read in full (vv. 1–11). The speaker calls it "the psalm of the happy believer," written by David. Special focus on verse 11, "one of my favorite verses in all the Bible."
 - **Psalm 23** — Mentioned at the start (Ron had preached it in the first service: "close is only good in horseshoes"); later quoted twice: "The Lord is my shepherd, I shall not want," and "though I walk through the valley of the shadow of death, I will fear no evil… for you are with me."
@@ -38,7 +39,9 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - **Romans 8:38–39 (alluded to, not named)** — "I will never, never be separated from the love of God, which is in Christ Jesus my Lord."
 - **Hymn (not Scripture): "I'd Rather Have Jesus"** — Sung in the congregation's memory and central to the King George VI story.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: Psalm 16 — "the psalm of the happy believer"**
   - Written by David; read aloud vv. 1–11.
@@ -100,7 +103,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
   - Invitation: "the Lord comes to give you joy… you've got to trust in Jesus, because he's the joy giver."
   - Closing prayer: joy as remembrance of the cross, present communion, and anticipation of the Lord's coming.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Joy** — An emotion and feeling: "gladness of heart… exhilaration… excitement… pleasure." The speaker insists joy and happiness describe the same feeling (Psalm 1:1's "blessed" can mean happy), against the saying that only Christians have joy.
 - **Natural joy vs. spiritual joy** — Natural joy: unsaved people can enjoy life's natural goods. Spiritual joy: from heaven, supernatural, "a fruit of the Holy Spirit" (Galatians 5:22), experienced when believers are "in sync with the Lord God."
@@ -110,7 +114,8 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - **The Joy-Giver** — Jesus, who "wants to fill your life with joy" and give happiness forever; apart from him, joy ends in sorrow forever.
 - **God as an emotional God** — The speaker's teaching that God genuinely has feelings: love, compassion, jealousy, sorrow, anger, and joy (Ephesians 4:30 cited for the Spirit's sorrow).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Celebrate the life of Christ in one another: when you meet a fellow believer, look for Christ in them and rejoice in the Spirit's work — "start seeing Christ in one another, and start celebrating that."
 - Treat non-Christians as empty containers to be loved and prayed into ("God, you love this person… please fill them") — a pre-evangelistic posture in everyday relationships and counseling.
@@ -120,13 +125,16 @@ Note on source: the title and speaker name come from the filename; the transcrip
 - Don't postpone joy until heaven: "You will fill me with joy in your presence" is present tense — joy is available today.
 - Examine whether you have only natural joy or also supernatural joy through knowing Jesus; trust in Jesus as the Joy-Giver.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Christians can have sorrow. But they should always have joy."
 - "Joy should be the constant experience of a Christian's heart."
 - "The joy of the Lord is always a supernatural experience. It's a fruit of the Holy Spirit."
 - "Don't look at the negatives. Look at the Lord first."
 - "Without Christ, there will be an end to your joy forever… you've got to trust in Jesus, because he's the joy giver."
+
+///
 
 
 ---

@@ -21,7 +21,8 @@ source_file: A Man After God's Own Heart.md
 
 *Note: no explicit title was given in the transcript; this working title is drawn from the message's central theme and the song Kevin reads aloud. Speaker and date come from the filename.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Explicitly cited by the speaker:**
 
@@ -47,7 +48,9 @@ source_file: A Man After God's Own Heart.md
 - **Psalm 121:2 (alluded to in closing prayer)** — "Our help comes from the Lord."
 - **Song lyrics echoing the Psalms** — Kevin reads a song titled "A Man After Your Own Heart" and notes it weaves in phrases from the Psalms: "deep calls to deep over water" (cf. Psalm 42:7), "lead me by the still waters" (cf. Psalm 23:2), "just as a deer runs to water, so does my soul to You" (cf. Psalm 42:1-2). These are lyric echoes, not citations the speaker made.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **The framing problem: one snapshot is not a life**
   - It is unfair to characterize David by the Bathsheba story without first reading Psalm 51 (and reading it again after).
@@ -96,7 +99,8 @@ source_file: A Man After God's Own Heart.md
   - Learn "the valley" of confessing sin: sorrow, being broken, humbling ourselves before the God who washes and cleanses.
   - "Let us walk in David's ways… the way of Your Son" (Jesus) — men, women, young people, children — "that You might look down upon us and smile."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"A man after God's own heart"** — Not feeling-driven; defined by obedience: a man who "will do all my will" (Acts 13:22). Obedience is why God gave David the label.
 - **The heart** — The object of God's gaze: "Man looks at the outer appearance, but the Lord looks upon the heart" (1 Samuel 16:7). God's huge emphasis falls on the heart of man.
@@ -104,7 +108,8 @@ source_file: A Man After God's Own Heart.md
 - **Perspective** — David saw Goliath not as a giant but as "this mortal" taunting the armies of the most high God; Saul's and David's clouded perspective (rooftop, not battle) preceded the fall; Uriah had the right perspective.
 - **"Wisdom makes knowledge acceptable"** — Quoted by the speaker (without a citation) in the context of Nathan's confrontation of David.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Do not characterize a person — or yourself — by one snapshot of sin; read the whole life, and read the Psalms alongside it.
 - When confronted with sin, respond like David in Psalm 51: broken and repentant, not defensive. "May that be my response."
@@ -115,7 +120,8 @@ source_file: A Man After God's Own Heart.md
 - This week: walk in absolute dependence upon God's word, knowing His promises and the power released through the word and Spirit are true; keep a song in your mouth (worship).
 - Learn the valley of confessing sin — sorrow, brokenness, humility — calling on the God who is able to wash and cleanse.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Because he's obedient. Because David is obedient, he's a man after my own heart."
 - "It wasn't David's pride or his arrogance that gave him the strength to stand before the Philistine. It was his faith in his God."
@@ -123,12 +129,15 @@ source_file: A Man After God's Own Heart.md
 - "He's repentant. And he's broken. And that's the response that we should have when we're confronted with our sin."
 - "May God be able to say the same about all of us, that we are a people after His own heart."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is a line-broken speech-to-text rendering (one phrase per line). It is largely complete for the message body.
 - The closing prayer (from roughly line 748 to the end) is fragmentary, with several garbled phrases (e.g., "Great glory through me. See my thanks, Messiah, and the great Jesus"). Its meaning is captured above only where the sense is clear; nothing has been filled in by guesswork.
 - No title is stated in the transcript; speaker ("Kevin") and date (2023-10-29) are taken from the filename.
 - The song "A Man After Your Own Heart" is quoted as lyrics Kevin reads aloud, not sung; treat its lines as illustration, not doctrine.
+
+///
 
 
 ---

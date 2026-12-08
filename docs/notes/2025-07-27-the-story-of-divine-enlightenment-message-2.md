@@ -22,7 +22,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 
 *Transcript completeness note:* the transcript begins mid-thought (it opens by referencing Isaiah's "send me" response without prior context) and runs through the closing prayer; it appears to capture the full second message of the series.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Isaiah (the "send me" call; chapter not explicitly cited)** — Alluded to in the opening as the model response to glimpsing the King in his glory: "My Lord, send me, wherever you want me to go, whatever you want me to do."
 - **John 9:6** — Background recap: Jesus made clay of his spittle, applied it to the blind man's eyes, and told him to wash in the pool of Siloam; he washed and came back seeing.
@@ -57,7 +58,9 @@ Core message: Divine enlightenment — God granting light concerning his holines
 
 *Allusions without explicit citation:* "light of the world" (Jesus first, then believers); "poor, wretched, blind, and naked" (a hymn the congregation sang that morning — not a Scripture quotation); "conceived in sin, born in iniquity" (the speaker's own description of the human condition).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the only response to beholding the King**
   - When we glimpse the King in all his glory and come face to face with Jesus Christ as Lord, "we realize that we are not our own."
@@ -146,7 +149,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
   - Closing prayer: thankfulness for the glorious light of the gospel; "you brought us face to face with the cross of Calvary… dying for our sins; you brought us face to face with our own sins"; "unless we look at him, unless we believe in him, we shall surely die in our sins"; a plea that those who have not looked to the Savior would look now and be gloriously saved.
   - Final aspiration (from the special music): "Oh that we might see him as King, that we might see him as Lord — surrender our lives to him, that we might go where he would send us and do what he would command us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine enlightenment** — God blessing us with light concerning his holiness, our sin, and his purposes and will for us; God speaking his word into our minds, hearts, and souls. The speaker's repeated thesis: "It's only divine enlightenment that delivers us from ourselves."
 - **The eternal Logos** — "the eternal word" who spoke in the midst of the darkness at creation: "let there be light. And there was light… there can only be light when God speaks."
@@ -157,7 +161,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 - **Radiance of his glory / exact representation of his nature** — titles of the Son from Hebrews 1:3, presented as the crowning point: God now speaking to us through the person and work of Christ.
 - **The iron curtain (illustration)** — Churchill's phrase for the post-WWII divide, used by the speaker as an analogy for the gulf between Genesis 1 (garden, God's light) and Genesis 3 (sin-infested world, Satan's darkness).
 
-## Practical Application
+/// details | Practical Application
+
 
 - **Surrender as the response to seeing the King** — "We have been bought with the price"; the Isaiah response — "My Lord, send me, wherever you want me to go, whatever you want me to do" — is to be "the response of every single one of our lives."
 - **Measure your own darkness** — the story of divine enlightenment only interests us to the degree we see the blindness of our own hearts, souls, minds, and eyes; examine whether your eyes and mind are blind, unbelieving, and hostile toward God.
@@ -168,7 +173,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 - **Live as lights of the world** — as Paul was commissioned to open eyes, every believer carries a divine commission: people are to have their eyes opened to the person and work of Christ through us.
 - **Surrender daily** — "surrender our lives to him, that we might go where he would send us and do what he would command us."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "When we do get a glimpse of the King in all of his glory, when we come face to face with Jesus Christ as our Lord, then we realize that we are not our own. We have been bought with the price, and it calls for an absolute surrender to his kingship, a surrender to his lordship."
 - "The story of divine enlightenment will only interest us to the degree that we see and understand the profound darkness that exists in our own hearts, souls, minds, and eyes."
@@ -176,6 +182,8 @@ Core message: Divine enlightenment — God granting light concerning his holines
 - "It's only divine enlightenment that delivers us from ourselves." (repeated twice in the message)
 - "I have come as a light into the world… What have we done with that light?"
 - "At that moment, the scales fell from his eyes for the first time… the second time, the spiritual scales fell from his eyes, and he saw Jesus Christ as Lord."
+
+///
 
 
 ---

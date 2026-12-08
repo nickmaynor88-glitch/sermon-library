@@ -24,7 +24,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 
 *Note: no title is stated in the transcript; the title, date, and speaker are taken from the filename and the speaker's self-references ("Scott Kitchens... at 585 Pine Lake Park"; "I better not put Scott Kitchens in there more than I should"). The transcript ends abruptly mid-sentence.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Philippians 2:9-11** — Quoted/opening text: "God has highly exalted him and bestowed on him the name that is above every name"; every knee shall bow and every tongue confess that Jesus Christ is Lord.
 - **2 Corinthians 10:3-5** — Quoted twice (opening and final point): though we walk in the flesh we do not wage war according to the flesh; the weapons of our warfare have divine power to destroy strongholds, destroy arguments and lofty opinions, and take every thought captive to obey Christ.
@@ -45,7 +46,9 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **Daniel, Ezra, Nehemiah** — Named as men who "saw themselves as sinners amongst sinful people even though God had called them."
 - **Non-scriptural references mentioned:** Roe v. Wade; Griswold v. Connecticut; "Righteous among the nations" (Holocaust honor); PFF (the local congregation); Pembroke Hardware; "Uncle Brian"; Kevin (construction); 585 Pine Lake Park.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the exalted Christ (Philippians 2)**
   - "Therefore, God has highly exalted him and bestowed on him the name that is above every name."
@@ -118,7 +121,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **Closing**
   - The transcript ends abruptly mid-sentence ("I got to save them to les d") — the conclusion is incomplete.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Stronghold** — Arguments and every lofty opinion raised against the knowledge of God (2 Cor. 10:4-5); "rooted and bound in sin." Examples given: the lie that a lawyer's paper can end a marriage; abortion ("the stronghold of death"); divorce culture.
 - **Foundation of every stronghold opposing God** — "Sin. Men and women defying the rule of God" ("You will not be my king").
@@ -127,7 +131,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - **Resisting the devil** — Submission to God first ("Submit yourselves therefore to God"), then resistance: "resist the devil and he will flee from you" (James 4:7). Believers "don't fight the devil," they resist him while living by the word of God.
 - **Righteous among the nations** — The title given to gentiles who saved Jews during the Holocaust (used as a historical illustration, not a biblical term as presented).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Confess your sins privately — in a place where "it's you and God" and no one else knows — then confess to your wife, children, or a brother.
 - Acknowledge corporate complicity: "until just a year ago our hands were dirty" — believers are sinners amongst sinful people (Daniel, Ezra, Nehemiah pattern).
@@ -140,7 +145,8 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - Do not neglect meeting together; the people you talk to ought to be in the church, "all the more as you see the day drawing near."
 - Study the Manasseh/Jeremiah connection as a pattern of national judgment.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We will stand in the shadow of Christ. That is by the design of a loving, almighty, holy God and Father."
 - "God will receive the glory due. He's not going to get a bad name, God, because God sent his best."
@@ -148,12 +154,15 @@ God will receive the glory due Him because His Son was "the only man to get it r
 - "Jesus destroyed death so that you and I would not breathe our last without hope."
 - "I'm 61 now. I need to pray all the time... this verse reminds me why. So I don't lose heart."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The file is labeled "Open Meeting" rather than a sermon; notes were produced with the sermon-notes skill at the user's direction.
 - No title is stated in the transcript; title, date (2023-09-17), and speaker (Scott Kitchens) derive from the filename and self-references.
 - The transcript ends abruptly mid-sentence at line 1139 ("I got to save them to les d"); the closing is incomplete and no conclusion was captured.
 - Several references are alluded to without the book being named (voice from heaven in the Gospels/John; Revelation 5; Zacchaeus in Luke 19; forgiveness in 1 John 1:9; husband/church in Ephesians 5). These are flagged above rather than asserted as citations.
+
+///
 
 
 ---

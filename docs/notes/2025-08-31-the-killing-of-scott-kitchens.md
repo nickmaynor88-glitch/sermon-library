@@ -25,7 +25,8 @@ Notes on this transcript:
 - The speaker identifies himself: "I'm Scott Kitchens." He says this October will mark 36 years since he was saved.
 - The transcript ends abruptly with garbled repetition — the closing section is cut off or corrupted.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 12:1** — "I appeal to you, therefore, brothers, by the mercies of God, to present your bodies as a living sacrifice, holy and acceptable to God, which is your spiritual worship." Paul is appealing to believers, not evangelizing heathen unbelievers; the living sacrifice is our spiritual act of worship — knowing worship requires knowing killing.
 - **Romans 12:2** — "Do not be conformed to this world, but be transformed by the renewal of your mind…" What we kill must be replaced; transformation is likened to metamorphosis (caterpillar → butterfly).
@@ -39,7 +40,9 @@ Notes on this transcript:
 - **Psalm (number not given)** — the psalm read that morning; David "picked up" on the fact that our Lord would entrust himself to him who judges justly (cf. 1 Peter 2:23). The speaker does not identify which psalm.
 - **Allusion (no citation given)** — Jesus' words "It is finished" on the cross, used to explain that positional holiness is "done" in heaven at the moment of genuine belief.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: writing since he was saved (personal)
   - Ron is in the room — the only living person with a copy of Scott's early writings (personal illustration)
@@ -87,7 +90,8 @@ Notes on this transcript:
   - Personal testimony: it took him a long time to stop "an awful disaster, a tremendous horrendous sin against God and one of his children" (the sin is not specified in the transcript)
   - Levi dancing in the church hallway (personal illustration): Levi has "probably done some dying over the past three or odd years" — dying produces joy; "be encouraged, brothers and sisters"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Known "too well"** — verses memorized so young that they resounded many times a day; at first meant for deep meaning, later misused by the flesh to prop up self.
 - **Living sacrifice / spiritual worship** — Romans 12:1; the believer's whole body presented to God is the true act of worship, not confined to the weekly worship hour.
@@ -98,7 +102,8 @@ Notes on this transcript:
 - **Agonizomai** — the Greek word behind "strive" (Luke 13); "one letter short of agony" — agonize your way through the narrow door.
 - **Entrusting himself to him who judges justly** — 1 Peter 2:23; the posture of faith when Scott and Jesus compete for the throne.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Write your own chapter — "The Killing of ___" — and write the words down.
 - Memorize Romans 12:1-2: "read these verses, memorize these verses, and learn to live these verses."
@@ -110,13 +115,16 @@ Notes on this transcript:
 - Those young in the faith: "learn to kill yourself, learn to do it now."
 - Expect joy on the other side of dying: "you will never taste life until you come to some semblance of getting somewhat comfortable with killing yourself."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "You will never taste life until you come to some semblance of getting somewhat comfortable with killing yourself."
 - "If you and I are going to know something about worship, we will have to know something about killing."
 - "If you've walked with the Lord, you should be able to look behind you and the road should be littered with tombstones with your name on it."
 - "You can't do that in the flesh. You can try. But it'll never happen. It can only be done in Christ."
 - "Learn to kill yourself, learn to do it now, and as shocking as it sounds, learn to get good at it."
+
+///
 
 
 ---

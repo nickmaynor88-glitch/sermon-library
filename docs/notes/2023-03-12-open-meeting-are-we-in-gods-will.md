@@ -24,7 +24,8 @@ Source notes:
 - Date **2023-03-12** inferred from the filename ("03.12.23").
 - This is an open meeting / Bible discussion format rather than a formal sermon, and the transcript ends garbled and incomplete (final lines, 403–409).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Colossians 1:1–2** — The salutation, read aloud: "Paul, an apostle of Jesus Christ, by the will of God, and Timothy, our brother, to the saints and faithful brethren in Christ… Grace to you and peace from God, our Father." Used to establish that Paul is an apostle *by God's will* and is accomplishing God's will even in writing the letter.
 - **Colossians 1:3–8** — The thanksgiving section, read aloud in full: faith in Christ Jesus, love for all the saints, hope laid up in heaven, the word of truth / the gospel, bearing fruit and increasing, understanding the grace of God in truth, Epaphras, and love in the Spirit.
@@ -44,7 +45,9 @@ Source notes:
 
 Note: the quoted wording ("bondservant," "attaining of all steadfastness and patience," "qualified us to share in the inheritance") matches an NASB-style translation.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the framing question — "Are we in the will of God?"**
   - The speaker's classification of Paul's letters:
@@ -116,7 +119,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
   - "Giving thanks, being joyful… There is nothing that should give us… that we should give thanks more and be more joyful about than knowing that we are accomplishing God's will in our lives."
   - The transcript ends mid-thought and garbled (lines 403–409, apparently garbling the "inheritance of the saints in light" phrase); the closing is incomplete.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **God's will (for believers)** — To be filled with the knowledge of His will in all spiritual wisdom and understanding, so as to walk in a manner worthy of the Lord and please Him in all respects (Colossians 1:9–12 as summarized by the speaker); also "to be patient… to grow."
 - **Walking worthy of the Lord** — Not just hearing and understanding the word, but practically applying it in everyday responses; becoming more like Christ.
@@ -125,7 +129,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - **Types of Paul's letters** (speaker's framing) — general (Ephesians, Philippians), personal (Timothy, Titus, Philemon), specific (Colossians, written for a particular reason).
 - **Stamp of approval** — Whom we endorse and surround ourselves with shapes us: "the more we spend time with them, the more we become like them."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask God's will for your specific roles — child, brother/sister, mother/father, aunt/uncle — not only vocational calls (teacher, preacher, deacon).
 - Move past hearing and understanding to application: "There has to be the practical application of what we're reading to our lives."
@@ -136,7 +141,8 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - Examine your influences: if an environment leaves you spiritually stagnant, remove yourself (as the speaker did at 21); surround yourself with believers so you can be a better light to your family.
 - Give thanks and be joyful — above all, for knowing you are accomplishing God's will.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It's one thing to hear it, to understand it, but it takes wisdom to apply it."
 - "We have to walk in it. We have to live. We have to breathe it."
@@ -144,13 +150,16 @@ Note: the quoted wording ("bondservant," "attaining of all steadfastness and pat
 - "I want to enter into a relationship with this person, not so I can get something from them, but so I could be a light to them."
 - "There is nothing that should give us, that we should give thanks more and be more joyful about than knowing that we are accomplishing God's will in our lives."
 
-## Transcript Notes (Completeness & Fidelity)
+/// details | Transcript Notes (Completeness & Fidelity)
+
 
 - The transcript ends abruptly and garbled (lines 403–409: "We judWeed and feel we are presence of the sinners of the saints in our lives") — apparently a corrupted rendering of "share in the inheritance of the saints in light" (Colossians 1:12). The closing is therefore incomplete.
 - Likely transcription errors preserved as-is: "Epiphras" (Epaphras), "Larnberg" (place name, unclear), "in life" (likely "in light"), "We judWeed."
 - Four sayings are quoted without the speaker naming their references (discipleship/abide, pure religion, bad company, quick to hear/slow to speak). They are listed above with wording matches flagged as probable, not asserted.
 - The quoted passage wording matches an NASB-style translation.
 - No formal title is stated in the transcript; title, speaker, and date are derived from the filename and opening question.
+
+///
 
 
 ---

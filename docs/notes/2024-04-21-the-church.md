@@ -21,7 +21,8 @@ source_file: The Church.md
 
 Notes on identification: the title "The Church" is stated in the sermon (line 18 of the transcript refers to it as the given title). The date comes from the source filename (04.21.24 — a Sunday). The speaker is given only as "Ron" in the filename; his surname is not stated in the transcript. The congregation is referred to by the abbreviation "PFF," which the transcript never expands.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 16:13-18** — The first time the word "church" (Greek *ekklesia*) is ever used in Scripture. At Caesarea Philippi Jesus asks, "Who do you say that I am?" and Peter answers, "You are the Christ, the Son of the living God." Jesus replies, "Upon this rock I will build my church," and "the gates of Hades will not overpower it." Used as the foundational text for the whole message.
 - **Exodus 25:8-9** — "Let them construct a sanctuary for me, that I may dwell amongst them… according to all that I am going to show you… Just so, you will construct it." The pattern of the tabernacle; used to show that God gave exact specifics for His worship, and that He has likewise written exactly how He builds His church.
@@ -43,7 +44,9 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
   - The book of Ephesians generally, for the church's metaphors (temple/building, body, bride).
   - The loaf and the cup (the Lord's Supper) — observed by the guest couple, but no verse cited.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **The church is not a building — learning to speak truthfully**
   - "I went to church" is imprecise; a better, biblical phrase is "I gathered with the church."
@@ -115,7 +118,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
   - Every Sunday they should lay their lives on the altar again for Him, when they realize what it took to build that church.
   - Closing prayer: thanks for the glorious truths concerning His church; they at PFF are part of the one true church of God; thankfulness for every brother and sister around the globe who are true believers — recognized as God's children, received as becometh saints, all who are in fellowship and walk worthy of the calling; thanks for being brought into His church.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Ekklesia (Greek)** — "Those that are called out" (*ek*, out of); the gathered. The Lord calls people out of this world to be His church. First used in Matthew 16:18. (Lines 72-84)
 - **Ecclesiology** — The study of the *ecclesia*; the study of the church. (Lines 76-79)
@@ -127,7 +131,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - **Sanctified / saints by calling** — From Paul's address to the church at Corinth: set-apart ones called out, together with all who in every place call on the name of the Lord Jesus Christ.
 - **Living stones** — Believers in Christ are the stones of His church (John 7:37-39; the "build" language of Matthew 16:18).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Speak truthfully and accurately about the church: say "I gathered with the church," not "I went to church" as though the building were the church.
 - Know your history biblically — the church's history is Scripture alone, and it should shape why you do what you do.
@@ -138,7 +143,8 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - Every Sunday, lay your lives on the altar again for Him, remembering what it took to build the church.
 - Self-examination (as stated in the sermon): if you do not have the Spirit of God, you do not belong to Christ.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It's not these walls, it's not this building, this building is not the church."
 - "We don't have any history apart from the Scriptures."
@@ -146,13 +152,16 @@ Notes on identification: the title "The Church" is stated in the sermon (line 18
 - "The place doesn't matter. The name means everything."
 - "Every Sunday we should lay our lives on the altar again for him, when we realize what it took to build that church."
 
-## Transcript Notes & Gaps
+/// details | Transcript Notes & Gaps
+
 
 - The transcript is fragmented (very short lines, likely auto-transcribed) with some garbled or unclear passages, e.g.: "His own received the knot" (likely an allusion to John 1:11, unclear), "Terror" (line 140, unclear context), "We're told very infactly" (word unclear — the doctrine stated is that lacking the Spirit means not belonging to Christ), and "Zechariah, who was it that was turned leprous in the temple?" (the speaker himself was unsure of the name).
 - Time-of-day references are inconsistent ("this afternoon" in line 1 vs. "this morning" in lines 5, 34, 56); the meeting is presented as a didactic session on the Lord's Day.
 - "PFF" is used as the congregation's abbreviation (lines 954, 1062) but is never expanded in the transcript.
 - The speaker's figure of "45,000" denominations is presented as something he Googled that morning; it is reported here as his claim, not verified.
 - The transcript ends with a long run of "Amen" repetitions (lines 1080-1107), suggesting the recording continued past the prayer; no content follows the prayer.
+
+///
 
 
 ---

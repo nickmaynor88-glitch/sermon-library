@@ -19,7 +19,8 @@ source_file: Fighting the Battle of Sin.md
 
 The speaker frames this message not as a devotion but as "an effort to dig a little bit deeper into the word of God," teaching on sanctification from the classic passage Romans 5:12 through Romans 8, with a detailed focus on Romans 6.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Explicitly cited in the sermon
 
@@ -61,7 +62,9 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - Self-righteousness "like filthy rags" attributed to Isaiah — likely Isaiah 64:6.
 - Life "burned up… saved as by fire" at the judgment seat of Christ — likely 1 Corinthians 3:15.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **The battle of sin is the believer's default mode**
   - Before salvation the speaker "was carried along by sin"; "the moment I got saved sin became a problem" and he began fighting it.
@@ -132,7 +135,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
   - The ask: commit "to engage in the battle in the way that we've never engaged before" — "May the Lord bind our hearts together to fight this battle together."
   - Closing prayer: for open eyes and ears, for the church to grow and mature.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctification** — The believer's growth in holiness; "the battle that saves us from self"; built on truth like justification; "where there's no sanctification, there is no justification"; without it "no one will see the Lord" (Hebrews 12:14, alluded to).
 - **Justification** — Salvation from sin's penalty; secure and unlosable for the believer ("we are as saved as we will ever be"); founded on Romans 5 and the truth of substitution; "the doorway to sanctification."
@@ -146,7 +150,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - **Reviler (speaker's definition)** — "Someone just tears someone down… even if it's the truth."
 - **Freed from sin** — The phrase Paul uses three times in Romans 6; the teaching's goal is to get believers "out of jail" — no longer prisoners of lust, tongue, or indifference.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Treat the battle of sin as default mode: be indifferent to no sin — "it's your enemy, you go after it, you destroy it."
 - Repeat and act on the reckoning: "dead to sin, alive to God in Christ Jesus" — knowledge must come out in obedience, or it only produces pride.
@@ -159,7 +164,8 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - Make the Romans 7 commitment: "Lord, I want to deal with the sin that is dwelling in me" — unthankfulness, unkindness, uncontrolled eyes and tongue, sins of omission.
 - If justified, want what this teaching offers: transformation, bearing Christ's image, becoming the good spouse/parent/friend you want to be — and commit to fight "the way we've never engaged before," together with the church.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The moment I got saved sin became a problem and I began fighting the battle of sin."
 - "Dead to sin, alive to God. Oh, that's got to come to us over and over again."
@@ -167,13 +173,16 @@ The speaker frames this message not as a devotion but as "an effort to dig a lit
 - "Justification saves us from sin… sanctification is the battle that saves us from self."
 - "Justification is the doorway to sanctification. And if you don't go through that second door, you haven't been through the first door either."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - Source file: `C:\Users\Admin\Desktop\Temp\8.18.24 - Ron Fighting the Battle of Sin .txt` (894 lines). The transcript appears essentially complete (opening remarks through closing prayer and amen), but it is a raw auto-transcript with disfluencies and a few garbled spots.
 - Title taken from the message itself ("the title of today's message: fighting the battle of sin"); date inferred from the filename (8.18.24) and consistent with the opening line "counting down the days of August, only one more Sunday in the month."
 - Speaker identified only as "Ron" (from the filename); no surname, church, or series name is given. "Nathan" is mentioned as assisting with board diagrams.
 - Garbled/unclear spots, stated plainly rather than filled in: the Romans 8 citation ("Verse 28. Verse 9." — context matches Romans 8:38–39); "when she sees a Joseph" (meaning unclear); "Locke's character" (unclear who is meant); "PFF" (abbreviation never defined); "Romans 3 elaborates some sin a little bit" (likely Romans 3:23).
 - Allusions without stated references are marked as such above; likely passages are offered only as suggestions and are not the speaker's explicit citations.
+
+///
 
 
 ---

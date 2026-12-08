@@ -30,7 +30,8 @@ source_file: Developing a Thirst for the Sacred — Part 2.md
 
 > **Source note:** These notes are built from a raw auto-generated transcript. The date (2024-07-28) and the speaker's name ("Ron") come from the filename; the speaker is not named within the transcript itself. The transcript opens mid-conversation (a brief aside about "all wives"), refers several times to slides and charts that are not visible in the text, and ends with a repeated "let us…" that appears to be a transcription artifact. Gaps are noted rather than filled in.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 12** (chapter-level citation) — Exhorts believers to present their bodies as a living and holy sacrifice; paired with the illustration of living sacrifices that crawl off the altar.
 - **1 Timothy 6** (chapter-level citation) — Cited to show the Lord would have us enjoy many of the pleasures of this world; used to distinguish worldly (sinful) pleasures from ordinary pleasures of this world.
@@ -52,7 +53,9 @@ source_file: Developing a Thirst for the Sacred — Part 2.md
 
 Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung just before the message) and the hymn "All to Jesus I surrender."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: the constant prayer to be made like Christ
   - Linked to the song just sung — "shape and fashion us in your likeness" — and to last message's title, "Developing a thirst for the sacred": "Lord, I want you to work in my life and shape my life so that I'm more like your son."
@@ -128,7 +131,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
   - "Holiness is a process of cleansing from the pollution of sin… a moral renovation of our natures whereby we are made more and more like Christ."
   - Closing prayer: confession that "we are not what we need to be… we're not what we should be"; "fan these flames" — that the Spirit of God work afresh in their hearts, and that the songs they sing become reality in heart and life.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctification (word study)** — Used in Scripture in multiple senses: to set apart, to cleanse, to make holy, to purify; context and usage determine the meaning.
 - **Hagiasmos (Greek; transcribed "hageosmos")** — Ten occurrences in the KJV: five times "holiness," five times "sanctification" — the two words are used synonymously in Scripture.
@@ -141,7 +145,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
 - **Worldly pleasures vs. pleasures of this world** — Pleasures of this world (a good glass of wine, a meal, a steak) are not sinful — 1 Timothy 6 has us enjoy many of them; "worldly pleasures" must be understood as sinful pleasures.
 - **The litmus test** — Desire for the loaf and the cup measures the state of one's sanctification: "when sanctification is low in our lives, our desire for this loaf and this cup will be low as well."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make "all to Jesus I surrender" an actual prayer: "Lord, whatever you have to do in my life — to humble me, to shape me, to break me, to make me more like your son" — the speaker presses this with the illustration of whether he would pray for a brain tumor if that were the only way to become more like Christ.
 - Cultivate the table: let breaking the loaf and drinking the cup produce the desire to know, love, and serve the Lord more, and to be more like His Son — and let that desire carry out of the service into the desk, the armchair, and the morning coffee-and-Scripture time.
@@ -152,7 +157,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
 - "Make no mistake about it" — do not allow yourself to become indifferent about sanctification; it really does matter.
 - Spur one another on toward a revival where hearts are stirred and we hunger and thirst for righteousness — the speaker wants this to be a reality in his own life first.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "That's the problem with living sacrifices. They don't stay on the altar. They crawl off."
 - "We can't be more justified. Either we're justified or we're not. But, beloved, we can be more sanctified."
@@ -160,6 +166,8 @@ Songs referenced (not Scripture): "Shape and fashion us in your likeness" (sung 
 - "I want to be what I am in Christ. I don't want to be what I am in myself."
 - "Good theology never separates faith from obedience and never separates justification from sanctification."
 - "When sanctification is low in our lives, our desire for this loaf and this cup will be low as well."
+
+///
 
 
 ---

@@ -21,7 +21,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 
 **The Problem of Being Big, Fat, Moly People** — an Open Meeting message by Scott (Jan 14, 2024) that uses a comic self-diagnosis ("big, fat, moly people" = sinners) to drive home the Bible's diagnosis of universal sin in Romans 3 and the remedy God alone provides: justification by grace as a gift, redemption in Christ, and God publicly displaying His Son as the mercy seat — the place where we find mercy by His blood.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 3:10–18** — Read aloud as the diagnosis of the human condition ("none is righteous, no, not one… no one seeks for God… there is no fear of God before their eyes"). Scott says he "meant to write down" the reference (vv. 10 and 18) and didn't, but reads the passage from the text.
 - **Romans 3:19–20** — "…every mouth may be stopped and the whole world may be held accountable to God… by works of the law no human being will be justified… since through the law comes knowledge of sin." Scott's summary: God encapsulates this so we understand "we are all in the same sinking boat."
@@ -38,7 +39,9 @@ source_file: The Problem of Being Big, Fat, Moly People.md
   - **Ephesians 1:7 / Colossians 1:14** — "He redeemed us in Christ Jesus" (wording used; reference not given).
   - **Psalm 139** — the closing prayer's language ("The darkness cannot hide us… You know us wholly and completely") echoes Psalm 139; no citation given.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: how the message's books came to him (personal stories)**
   - Scott's conversion; Daryl became a fast friend — Scott had "a small part in the play in leading him to the Lord"; Daryl and Kathy later followed him to "a church that was remembering the Lord" (details unclear in the transcript).
@@ -96,7 +99,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
   - "Lord, with all of our failings, you have grace. You have forgiveness. You have patience."
   - Petitions: to learn from how God deals with us and deal with one another "considering how much we have been forgiven"; to forgive "considering how much grace we have been shown"; to handle brothers, sisters, children, mothers, and fathers "with grace and humility, lovingly, hoping to build up and not tear down"; to speak words that build up "the other children in Christ around us"; and to go forth "obedient to your scripture, obedient to your truth and loving to all those around us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"Big, fat, moly people"** — Scott's humorous stand-in for "sinner," borrowed from a comedian's doctor joke; the "moles" and "weight" stand for sin, not physical blemishes.
 - **Propitiation / mercy seat** — Scott's study of Romans 3:25: the word rendered "propitiation" (ESV) is the same word as "mercy seat" (Hebrews 9:5). He calls the ESV rendering a bad translation and proposes: "Whom God publicly displayed as the mercy seat by his blood" — i.e., God publicly displayed His Son as the place of mercy, by His blood. He challenges the congregation to look the word up in the Greek themselves.
@@ -105,7 +109,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - **"Love covers a multitude of sins"** — a verse Scott studied; he notes it appears only one other time in Scripture (citations not given in the transcript).
 - **The garden / the expulsion** — Scott's reflection: a holy and loving God declaring "It is finished. We are done," expelling from the garden and posting a guard; the garden is gone ("The flood took care of that"), "But God put eternity in our hearts."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Read Dietrich Bonhoeffer's *Life Together* (120 pages) — especially men who love their wives and children; "Read it in the mornings. Read it at night."
 - Look up hard words in the Greek yourself — Scott's challenge regarding "propitiation" (Romans 3:25).
@@ -115,7 +120,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - Remember the Lord's Supper ("We remembered his son this morning") and let it shape how you treat others.
 - Forgive and love others as God in Christ has met and forgiven you — the thread running from the Bonhoeffer quotes through the closing prayer.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We're not just declared not guilty. But God declares us as innocent."
 - "Makeup will not cover this. The best exercise program won't take care of it. Hair plugs won't cover it up either. We need the Lord."
@@ -123,7 +129,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - "It wasn't enough for Jesus to be on the cross. His blood was the stamp."
 - "We have one another only through Christ. But through Christ, we do have one another." — Dietrich Bonhoeffer, *Life Together*, quoted by Scott
 
-## Transcript Notes (fidelity flags)
+/// details | Transcript Notes (fidelity flags)
+
 
 - Title, date, and speaker come from the filename ("01.14.24 Open Meeting - Scott") and Scott's self-reference ("hey, there's a mole there, Scott"); the transcript itself states the title aloud: "The title of my message is this, The Problem of Being Big, Fat, Moly People."
 - The transcript appears machine-generated: duplicated lines (one Bonhoeffer quote is repeated), garbled fragments ("Romans 325," "525," "he was eaten wrong," "where / who fly / their eyes / do not / find us"), and missing punctuation. Quotes above preserve the speaker's wording, cleaning only obvious duplication/garble.
@@ -133,6 +140,8 @@ source_file: The Problem of Being Big, Fat, Moly People.md
 - No church name, series title, or scripture-reading plan is given; the occasion is an "Open Meeting."
 - Personal names mentioned without full context: Daryl, Kathy, Danny Martin, Ron, Brian, Holly.
 - The closing prayer echoes Psalm 139 language without citing it.
+
+///
 
 
 ---

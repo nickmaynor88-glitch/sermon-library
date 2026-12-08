@@ -21,7 +21,8 @@ Main text: Colossians 3:12–13 (with the parallel command in Ephesians 4:32).
 
 Transcript note: the transcript is incomplete — it ends abruptly during the announcement of a special song, with garbled repeated text ("anthony…" ×15) and no conclusion to the exposition of the text. Everything below reflects only what is actually in the transcript.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 1:16** — Opening "one of my favorite verses": the gospel is the power of God unto salvation.
 - **Luke 24:49 / Acts 1:8** (alluded to, not named) — "I'm going to send you a helper… you'll be clothed with power": the Holy Spirit resident in every believer.
@@ -42,7 +43,9 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - **Psalm 103:2–3** (alluded to, not named) — "He heals all our diseases," applied by the speaker to diseases of the heart, not physical ailments.
 - **Jeremiah 17:9** (alluded to, not named) — "The heart of men is desperately sick and wicked."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the power of the gospel and of the Spirit**
   - Romans 1:16 — the gospel "is able to snatch a man out of the darkness of sin, free him from its slavery, clothe him with righteousness and plant him in the kingdom of God."
@@ -102,7 +105,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
   - "The Lord wants us to take a look at that… He wants to touch us and heal us, and He wants us to come out of this with beautiful hearts."
   - Announcement of a special song; the transcript degrades into garbled repeated text and stops — the sermon is not concluded in this file.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Gospel power (Rom. 1:16)** — The gospel as God's power to rescue: snatching out of darkness, freeing from slavery to sin, clothing with righteousness, planting into the kingdom of God.
 - **The indwelling Spirit** — The "helper" Christ sent; power "clothing" every believer, resident in the heart; the enabling power without which the battle against sin "can't do this on our own."
@@ -115,7 +119,8 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - **Healing of the heart** — The Lord's healing of "diseases of the heart" (Ps. 103), distinct from physical healing; the heart is "desperately sick and wicked" by nature and by life's damage, and the Lord wants to heal it and give a beautiful heart.
 - **The battle against sin (Rom. 6–8)** — At salvation sin becomes the believer's enemy; a tremendous battle begins in the soul, won not on own power but by the Spirit's enabling power, making the body "an instrument of righteousness before holy God."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Change the default greeting: instead of jobs and houses, ask "Is it well with your soul — your walk with the Lord?"
 - Pray the search prayer: "Lord, search me, know me. See if there's something unclean in me" — ask God to expose and heal what's inside.
@@ -128,13 +133,16 @@ Transcript note: the transcript is incomplete — it ends abruptly during the an
 - Bring wounded memories and abuses to the Lord for healing rather than letting them root into bitterness.
 - Aim for hearts that "beat together" with Christ's — "is my heart throbbing with the heart of Christ?"
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The gospel, the power of God is able to snatch a man out of the darkness of sin, free him from its slavery, clothe him with righteousness and plant him in the kingdom of God."
 - "Man looks at the outward appearance. But the Lord looks at the heart."
 - "I want you to put your hearts on the scale. I want to know how much of me is in your heart."
 - "Disobedient children are no excuse for an angry heart. Anger always makes the heart ugly. Always."
 - "Bitterness is a terrible, defiling thing."
+
+///
 
 
 ---

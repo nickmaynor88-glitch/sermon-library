@@ -23,7 +23,8 @@ source_file: The Story of Divine Enlightenment - 2025-07-20.md
 
 Note: the speaker's surname is not given in the transcript, and no date is stated in the message itself — the date above is taken from the filename (07.20.25). The transcript runs from the opening statement through the closing prayer and appears complete, though it contains transcription artifacts (noted at the end).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Luke 1:76-79** — Read as the starting point: John the Baptist, "the prophet of the most high," sent to give "his people the knowledge of salvation by the forgiveness of their sins," because of the tender mercy of our God, the sunrise from on high visiting those who sit in darkness and the shadow of death. (The transcript's "verse 38" for the tender-mercy verse appears to be a transcription error for verse 78.)
 - **John 3:19** — "This is the judgment that light has come into the world, and men loved the darkness rather than the light, for their deeds were evil" — used to explain why people resist divine enlightenment.
@@ -57,7 +58,9 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - "Today is the day of salvation" — the closing appeal to unbelievers (2 Corinthians 6:2 is not cited by name).
 - Closing prayer: the Spirit of God moving over the face of the earth at creation (Genesis 1 alluded to), and believers being "light" to those around them.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — "If it's new, it's not true"
   - Opening maxim: "If it's new, it's not true. And if it's true, it's not new." Truth is "the gold in this book" — no older than the book, no newer than the book.
@@ -141,7 +144,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
   - Petitions: to be instruments used to take this light to a lost and dying world; to remember that we are light to those around us — at work, at Walmart, just walking down the streets — and that through us the lost world is to receive divine enlightenment; that the Lord would expand their minds and hearts in all these areas.
   - Closed in the name of the Lord Jesus Christ. Amen.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine enlightenment** — God making Himself known: revealing His mind, His heart, His will, His word, and His commandments to mankind; it brings us face-to-face with God.
 - **Divine enlightenment of creation** — the light every person receives through creation and God's voice in it (Romans 1); sufficient to bring everyone face-to-face with God, but not to bring them face-to-face with the Lord Jesus Christ.
@@ -152,7 +156,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - **The 10/40 window** — a geographical square roughly between 10 and 40 degrees north latitude across North Africa, the Middle East, and Asia, containing the majority of the 17,400 unreached people groups.
 - **PFF** — the mission-support ministry referenced in the sermon (purpose: supporting missionaries carrying the word of God in the name of the Lord Jesus Christ); the acronym is not expanded in the transcript.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Expect and pursue day-by-day divine enlightenment: no believer is completely enlightened; lives must be enlightened daily by the truth of the Word, and that enlightenment should be increasing (Ephesians 1:18 preview).
 - Practice the truth: come to the light so that your deeds may be manifested as wrought in God (John 3:21) — do not suppress the light or resist conviction.
@@ -163,7 +168,8 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - Urgency in evangelism: "Today is the day of salvation. You'll never get saved tomorrow."
 - Recognize your privilege: roughly 42% of the world has never heard the gospel, while the church holds the whole counsel of God in a completed book.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "If it's new, it's not true. And if it's true, it's not new."
 - "There is no other divine enlightenment... there's no enlightenment outside of this book."
@@ -172,13 +178,16 @@ Alluded to without a reference cited in the sermon (listed as allusions only, no
 - "When those are unbridled in any people, it is savagery, brethren, savagery."
 - "Today is the day of salvation. You'll never get saved tomorrow."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is complete from opening to closing prayer, but has visible transcription artifacts: lines split mid-sentence (especially the middle third), some verse numbers garbled (e.g., "verse 38" where Luke 1:78 is meant; "Acts chapter 26... verse 19" then back-tracking to verses 17-18), and place names spelled phonetically (Zambeza, Kabampu, Lungabunga, Chitokaloki, Lumberton, Pembroke, Preston, Maxton).
 - The speaker's remark "39 chapters in the Old Testament, 27 chapters in the New Testament" is recorded as spoken; he evidently meant books (66 total).
 - In the closing prayer the phrase "we want to be instruments of vine" is unclear as transcribed; it is left uninterpreted here.
 - The statistics on unreached people (1 billion, 2–3.4 billion, 42%, 17,400 people groups) are the speaker's own figures cited from online research in the sermon, not independently verified.
 - Speaker surname and any series title are not stated in the transcript; this message appears to be the introduction to a longer study on divine enlightenment (seven further passages are previewed).
+
+///
 
 
 ---

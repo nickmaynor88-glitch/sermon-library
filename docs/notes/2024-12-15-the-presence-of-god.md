@@ -27,7 +27,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 
 *Transcript note: the date 2024-12-15 is taken from the source filename (12.15.24). The transcript reads as complete (opening remarks through closing blessing), but it is an informal spoken transcript with fragmented lines. Speaker's full name is not given ("Scott" / "Mr. Scott").*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Cited with references in the sermon
 
@@ -70,7 +71,9 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - **Psalm 51 / Hebrews 10:17** — contrast drawn between David saying his sin was "ever before me" and God saying "I've forgotten him" of confessed sins.
 - **1 John 1:9** — "If we confess our sins, He's faithful and just to forgive us our sins and to cleanse us from all unrighteousness" — quoted near-verbatim as the closing verse.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: the series and the subject**
   - Family Christmas devotions: "Back to Bethlehem" — started in Revelation so that by Bethlehem, hearts would be moved at how far the Lord stooped to save our souls.
@@ -162,7 +165,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
   - Contrast: David said his sin was ever before him; God says of confessed sin, "I've forgotten him."
   - Final verse (1 John 1:9, quoted): "If we confess our sins, He's faithful and just to forgive us our sins and to cleanse us from all unrighteousness" — that is the work of the Spirit of God and the truth of God in our lives; "it will bring us back to Him over and over again."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The presence of God** — the heart of Christmas: God's desire to dwell with man, broken by sin (Genesis 3) and pursued through Scripture to its fulfillment; now realized in believers through the Spirit and the Word.
 - **Helper / Advocate / Counselor** — titles of the Holy Spirit in John 14; the speaker prefers "counselor" because the Spirit's counsel always comes through truth, never through feelings or omens.
@@ -175,7 +179,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - **Conviction** — part of the Spirit's work is convicting the world of sin, righteousness, and judgment; without it no man would be saved (John 16:8, alluded; Acts 2:37).
 - **Confession and forgiveness** — the Spirit and truth bring confession; God is faithful to forgive and cleanse (1 John 1:9, quoted), and "it will bring us back to Him over and over again."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Read the Bible daily — don't be like the "busy" young man who couldn't name when he last read it; the Spirit's presence is kept through the Word.
 - When God feels a million miles away, don't trust feelings — open the Scripture, read the promise, and affirm it: "He's forgiven my sins."
@@ -188,7 +193,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - Pursue the presence of God in ordinary places: your life, your marriage, your personal devotions.
 - Enter the Christmas season consciously: "It would be a shame if any of us did not feel the presence of God this Christmas."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Today I want to talk to you about the presence of God. That's what Christmas is all about, really."
 - "God is going to do what He intended to do and that is dwell with people."
@@ -197,6 +203,8 @@ Core message: God's desire to dwell with His people — broken by sin but fully 
 - "He doesn't pull up a chair at our house. He comes and lives in us."
 - "I want God near me, even if it's uncomfortable."
 - "It would be a shame if any of us did not feel the presence of God this Christmas."
+
+///
 
 
 ---

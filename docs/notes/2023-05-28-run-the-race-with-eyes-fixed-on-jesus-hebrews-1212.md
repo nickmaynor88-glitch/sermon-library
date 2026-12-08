@@ -25,7 +25,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - Time ran out: the speaker read only Hebrews 12:1–2 and said he would not get to verse 4 ("we're not going to get as far as verse four").
 - The speaker attributes the epistle to the Apostle Paul (authorship is not discussed; this is his stated view).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Named in the sermon
 - **Hebrews 12:1–2** — The main text read. "Let us… run the race" with the encumbrance/weight and the sin that easily entangles laid aside, "looking unto Jesus" (KJV) / fixing our eyes on Jesus.
@@ -49,7 +50,9 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - **"In the last days… difficult times / terrible times (NIV)"; "men will be lovers of…" (self/stuff, money, pleasure)** — The three marks of the last days (2 Tim 3:1–4 wording). The transcript renders the first as "lovers of stuff," which appears to be a transcription error for "lovers of self."
 - **Sung refrain "If you love me…"** — Used as the acid test: if that love is true, the proof is responding to the Lord's word (echoes John 14:15 wording). Delivered as a sung refrain, not a cited verse.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Background: the letter to the Hebrews**
   - Written to Jews — a religious people — facing tremendous problems: oppression by an evil government, persecution, job losses, being kicked out, hounded.
@@ -116,7 +119,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
   - "Let us get rid of some weight. Let's deal with the sin. Let's get our eyes… on Jesus" (closing sentences garbled in transcript).
   - Prayer: that every man, woman, young person, and child would desire to run the race; "we are not our own"; lives put on the altar, running "for your glory… because you love us and gave yourself for us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Profession vs. possession** — Professing Jesus as Lord versus Christ being a reality in the heart; one is verbal (and outward, including baptism and church membership), the other is real.
 - **The acid test** — The criterion that distinguishes true possession from mere profession: "how you respond to my word."
@@ -129,7 +133,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - **The adversary** — The devil as "roaring lion" (1 Peter 5:8), the arch-enemy of every child of God, "seeking to knock you out of the race."
 - **The Lord's Supper as vision-restorer** — The breaking of bread and the cup as the appointed means by which "our vision [is] restored" and Christ becomes a spiritual reality ("eat my flesh").
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself at the Lord's table: "Am I running? Do I have both feet in? Are my eyes on Him?"
 - Identify and lay aside weights — including good things that have become hindrances (education, career demands, possessions, status).
@@ -141,7 +146,8 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - Counsel is found in the Word: "you want counsel? You better study the word of God" (with others helping you do that).
 - "Let us" — press toward unity with other believers; every church is a mixed multitude, and everyone is called to get on board.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 *Quotes are taken from the auto-generated transcript; fragmented lines are lightly joined with punctuation only, wording preserved.*
 
@@ -151,13 +157,16 @@ source_file: Run the Race with Eyes Fixed on Jesus (Hebrews 12 - 1–2).md
 - "If that doesn't restore our vision, nothing else will."
 - "My goal is so that I can lay my life on the altar for Jesus Christ."
 
-## Transcript Quality & Omissions
+/// details | Transcript Quality & Omissions
+
 
 - The transcript is auto-generated and shows heavy fragmentation and repetition; several passages are garbled or incomplete (notably: the "let us" synopsis around lines 122–156, the "Debbie Cakes" runner analogy, the endurance/verse-12 remark, the closing sentences before the prayer, and the "lovers of stuff" rendering in the last-days section).
 - No title, series name, or church name is stated. Speaker ("Ron") and date (5.28.23 → 2023-05-28) come from the filename.
 - Only Hebrews 12:1–2 was read; the speaker explicitly did not reach verse 4, and the warning passages (Heb 3, 10, 12:25–28) were listed but not preached through — "our time is right out."
 - The speaker's citation "Hebrews 4:1" for the cloud-of-witnesses quote appears to be a misstatement for Hebrews 12:1.
 - Current-affairs claims (religious-belief survey percentages, government oppression predictions) and the education/gender remarks are the speaker's opinions and are recorded as stated, not verified.
+
+///
 
 
 ---

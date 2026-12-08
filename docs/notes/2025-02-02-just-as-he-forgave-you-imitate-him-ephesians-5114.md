@@ -19,7 +19,8 @@ source_file: Just As He Forgave You, Imitate Him (Ephesians 5 - 1–14).md
 
 A New Year call to spiritual resolution and holiness, drawn mainly from Ephesians 5:1–14: because God has forgiven you "just as" in Christ, imitate Him — walk in love, flee immorality, impurity and greed, and live as children of light so that people might say of you, "he's just like Jesus."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Ephesians 5:1–14** — The main passage; the speaker labels this section "sanctification" and works through it verse by verse.
 - **Ephesians 5:15–16, 18, 19–20, 21** — Previewed at the end but not yet covered: walk wisely / redeeming the time; be filled with the Spirit; singing; submitting to one another.
@@ -36,7 +37,9 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - **The mount of Transfiguration** (alluded to, reference not stated) — The Son glowing in righteousness; "oh this is my son beloved."
 - **Hebrews 10:25** (alluded to, reference not stated) — "A command not to forsake the gathering ourselves together."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: a spiritual resolution for 2025
   - The festivities are over; the church must "buckle up" and apply itself to the Apostles' Doctrine (Acts 2:42)
@@ -113,7 +116,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
   - The goal: "until people will look at us and I say, look, there — he's just like Jesus"
   - Prayer for the unsaved present: that they call upon the name of the Lord now
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Greed** — "Just the desire for more than I have... it's not being satisfied with what I have"; "that cancer called more" — a cancer that never satisfies the more you get into it.
 - **Imitate / mimic** — The word behind "be imitators of God" (Eph 5:1): "mimic him in this. Do it just like him."
@@ -123,7 +127,8 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - **Fruit of the light** — Ephesians 5:9: "all that is goodness and righteousness and truth" — the cleansing character of light versus the works of darkness.
 - **Assurance of salvation** — The speaker's teaching: believers will struggle with sin, but when the *practice* of sin characterizes who we are, "there can be absolutely no assurance of salvation."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make a spiritual resolution for 2025: devote yourself to being changed into the person God wants you to be, and to end the year in better spiritual shape.
 - Take your place in the church — "we don't grow alone"; give yourself to the church as never before.
@@ -138,13 +143,16 @@ A New Year call to spiritual resolution and holiness, drawn mainly from Ephesian
 - Submit to one another by serving — "I'm here to serve you."
 - Do not forsake the gathering together; the church will not shut down again.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We don't grow alone. We grow together as the children of God."
 - "I'm going to make 2025 the year of Christ and his church."
 - "What is greed? Just the desire for more than I have... that cancer called more."
 - "When the practice of sin characterizes who we are, there can be absolutely no assurance of salvation."
 - "Until people will look at us and I say, look, there — he's just like Jesus."
+
+///
 
 
 ---

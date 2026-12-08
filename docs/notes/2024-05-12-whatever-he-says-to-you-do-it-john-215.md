@@ -29,7 +29,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 
 *Transcript notes:* The transcript runs from the opening greeting through a closing prayer ("amen") and appears substantially complete, but it is an informal dictated transcript with some garbled or fragmentary lines. One passage around the stone jars and the wine/water is unclear in the transcript ("I'm full with a fluid liquid… it changes in the middle of the story") and is flagged rather than filled in. The second speaker's name is not given anywhere in the transcript; the first speaker is identified only when the second says "In that same vein of what Gordon shared." Speaker omissions are noted, not invented.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 2:1-5 (the wedding at Cana)** — The main text of the first speaker's message. Jesus, his mother, and his disciples are invited to a wedding in Cana of Galilee; the wine runs out; Mary says "They have no wine"; Jesus answers "Woman, what does that have to do with us? My hour has not yet come"; Mary tells the servants, "Whatever he says to you, do it." The speaker calls this "the mother's command" — her advice, given to servants, not her own children — and builds the whole message on it.
 - **John 2:5 (NIV rendering)** — Quoted as "the NIV has it a little more succinctly": "Do whatever he tells you."
@@ -44,7 +45,9 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - **Luke 2:51 (with 2:52 paraphrased)** — "He went down with them to Nazareth and was submissive to them" — Jesus after the temple episode. The speaker also paraphrases the next verse: Jesus "grew… increased in wisdom and in stature and in favor with God and man," and asks how — answer: by this very submission to his mother and father.
 - **John 19:26-27** — Quoted in full: "Jesus saw his mother and the disciple whom he loved standing nearby, he said to his mother, 'Woman, behold your son,' then he said to the disciple, 'Behold your mother,' and from that hour the disciple took her into his own home." Used as one of the very last things Jesus did before his death — honoring his mother by arranging her care even in the agony of the cross.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### Part 1 — First speaker (Gordon): John 2, the wedding at Cana
 
@@ -127,7 +130,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
   - Thanksgiving for "the example that your Son gave us of how to honor, how to obey his mother."
   - Petition: "this week… help us to find opportunities to honor and to obey our parents… our physical parents and our spiritual parents as well."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"The mother's command" (John 2:5)** — "Whatever he says to you, do it" (NIV: "Do whatever he tells you"). Mary's instruction to the servants at Cana, held up by the speaker as the most important thing a mother can teach her children — and the aim of all Christian instruction: obedience to the Lord.
 - **Father's instruction vs. mother's teaching (Proverbs 1:8)** — The speaker notes the two words are "obviously different" but does not settle the difference; his tentative impression (flagged as personal): fathers are "more forceful… more instructive generally," while mothers "come alongside… talking to you and teaching you as you go through life."
@@ -138,7 +142,8 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - **Godly woman / godly mother (Proverbs 31)** — The composite portrait the speaker draws: precious above jewels; trustworthy; industrious; other-focused (family, then the poor and needy); prepared for the future; elegant; wise and kind in speech; a fearer of the Lord whose works praise her.
 - **Spiritual mothers (from the closing prayer)** — For those without godly biological mothers: godly women in the church who "come alongside… show tenderness… exemplify godly motherhood."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Mothers: make "whatever he says to you, do it" the primary message of your instruction to your children — every day, in every conversation, including big decisions like careers and callings.
 - Mothers: let obedience be visible in your life "just as loudly as it comes from your lips"; your actions teach all day long.
@@ -150,13 +155,16 @@ No title was stated in the transcript; the filename ("5.12.24 - Open Meeting") a
 - Everyone: this week, look for opportunities to honor and obey your physical parents and your spiritual parents (the closing petition of the prayer).
 - Those without godly mothers: give thanks for spiritual mothers God has placed in the church.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Whatever he says to you, do it."
 - "My child's a successful banker or lawyer or doctor, but he doesn't obey the Lord… I've failed."
 - "Let it come from your life just as loudly as it comes from your lips."
 - "She's not a holy Mary. She's just a normal woman with all her shortcomings. And yet, the Lord knew she was to be honored."
 - "Honor her by being obedient to her."
+
+///
 
 
 ---

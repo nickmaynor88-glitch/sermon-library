@@ -24,7 +24,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 
 # Untitled Sermon — Sanctification & the 30th Anniversary
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Deuteronomy 14:22-26** — Read as the anniversary text: tithe all the produce yearly (v. 22); eat in the presence of the Lord at the place He chooses, "that you may learn to fear the Lord your God always" (v. 23); if the journey is too great, convert to money and buy whatever your heart desires, then eat and rejoice with your household (vv. 24-26). The speaker tentatively identifies this as the "third tithe" feast held every three years.
 - **Luke 10:27** — "You shall love the Lord your God with all your heart, and with all your soul, and with all your strength, and with all your mind." The central text: the speaker calls this "one of the definitions that we have of sanctification — learning to love the Lord our God."
@@ -47,7 +48,9 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - **Gethsemane (alluded to)** — "Not My will, but Thine be done" — the grown will of the believer.
 - **Jonathan Edwards, "Sinners in the Hands of an Angry God"** — Not Scripture; referenced as a picture of what life would be like under God's holiness with heaven silent.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Announcements and occasion
   - A baptism is anticipated next Lord's Day; believers who have never been baptized are invited to obey the Lord and speak to the speaker.
@@ -100,7 +103,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
   - Illustration (personal): Wendy's 80-year-old sister — "the most awful news that we could ever give would be… that she had died without Christ, without any hope, and gone to a godless eternity in hell." The congregation is urged to call her and speak to her.
   - Closing prayer: thanksgiving for salvation "so rich, so free"; the goal — knowing God, loving Him, serving Him. "What greater joy can there be this side of heaven?"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sanctification** — "That process by which every sinner that comes to Calvary and is justified — that is, saved and made new — [and] the work of sanctification begins in his heart and his life." One of its definitions: learning to love the Lord our God (Luke 10:27). It is the growth of the mind to know God, the heart to love Him, and the will to serve Him.
 - **Justification** — Mentioned alongside sanctification as being "saved and made new" at Calvary; not developed further in this sermon.
@@ -110,7 +114,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - **The third-tithe feast** — The speaker's tentative identification of the Deuteronomy 14 feast: "I think this was the third tithe. Every three years, I think this feast was held."
 - **The diagrams** — Teaching aids used in the sanctification series; limited, useful only "for the purpose of trying to peer into these… doctrines of salvation, and justification, and sanctification a little bit better."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Prepare for the 30th anniversary: bring pies, cakes, and offerings — "let not one of us come empty handed"; plan it to be the best celebration the church has ever had; think over how the Lord has blessed.
 - Regarding baptism: believers who have never been baptized should speak to the speaker; parents may lay baptism before young people who have professed faith.
@@ -123,7 +128,8 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - To the unsaved: "you don't know God. It's just that simple. You have to be born again." You may know facts about God or quote verses, but you do not know Him.
 - Reach out to the unsaved: the speaker urged the congregation to call Wendy's 80-year-old sister and speak to her about her soul.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "In a nutshell, beloved, here it is. We learn to love God… we can make that one of the definitions that we have of sanctification, learning to love the Lord our God."
 - "Understanding that I am a poor, hopeless, helpless, hell-deserving sinner. And that there's a God who loves me and wants me to learn about what is good and holy. Now, that's clarity of mind."
@@ -133,11 +139,14 @@ The transcript states no title; the heading below is descriptive. Date and speak
 - "When we said Lord, we were putting our lives on the altar and giving our wills to him."
 - "What greater joy can there be this side of heaven?"
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript carries no stated title; date (2024-10-20) and speaker ("Ron") are derived from the filename. A "Nathan" is mentioned as a fellow leader ("Are you ready to start, Nathan?… Nathan and I…").
 - From roughly the middle of the second scripture reading onward, the transcript is formatted one word per line and becomes partially garbled (the Isaiah/Edwards reflection and the account of the night of conversion); the meaning above is reconstructed from the recoverable text, and one fragment ("the soul that sins must…") could not be reliably identified.
 - The speaker's identification of the Deuteronomy 14 feast as the "third tithe" is given as personal recollection ("I think"), not as a stated fact.
+
+///
 
 
 ---

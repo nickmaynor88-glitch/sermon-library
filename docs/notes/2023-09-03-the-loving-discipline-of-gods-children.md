@@ -27,7 +27,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 
 **Source notes:** The transcript is a verbatim, line-by-line recording (likely speech-to-text) and appears to cover the full message, ending with a closing prayer; a few stray words at the very end ("that's a man…") appear to be post-service chatter. The sermon continues a series on discipling children, recalling earlier messages on Adonijah (1 Kings 1) and Hebrews 12.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Ephesians 6:1-4** — The opening text. Children obey and honor parents ("the first commandment with a promise" — so that it may be well with you and you may live long); fathers are warned not to provoke children to anger but to bring them up in "the discipline and instruction of the Lord."
 - **Colossians 3:20-21** — Parallel exhortation: children obedient "in all things"; fathers told not to exasperate children "so that they will not lose heart" — "don't take the life out of them."
@@ -49,7 +50,9 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - **1 Thessalonians 5:9** — "God has not destined us for wrath, but for obtaining salvation through our Lord Jesus Christ."
 - **Proverbs** (alluded to; reference not cited by the speaker) — "He who loves his son disciplines him diligently" (wording matches Proverbs 13:24, but the transcript does not name the reference).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: the discipline text — Ephesians 6 and Colossians 3
   - Children: obey and honor parents — affects both quality of life ("that it may be well with you") and quantity of life ("live long on the earth").
@@ -106,7 +109,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
   - To take harsh remedial words to heart rather than being so hard-hearted that God must bring weakness, sickness, and death.
   - For fathers and mothers with "the sacred responsibility" of bringing up children in the fear and admonition of the Lord — that both parents and children may share the holiness of God.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Paideia** — The Greek word translated "discipline" (Eph 6:4); the series' "big word." Child training; the father-son discipline by which God raises His children.
 - **Nouthesia / noutheteo** — "Instruction" (Eph 6:4); "to put in mind, to put in the right mind, to help someone have the mind of Christ."
@@ -116,7 +120,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - **Discipline vs. judicial wrath** — God never brings judicial judgment on the believer's sin; He disciplines as a Father. Sinners face retributive wrath; sons face only the father's loving hand.
 - **Self-judging (1 Cor 11:31)** — Judging ourselves rightly so that we never come under the Lord's chastising judgment; "the best remedial correction is when we correct ourselves."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Parents: make the two questions clear — a profound "yes" to "Do you love me?" and an unambiguous "no" to "Can I get my own way?" — with the parent standing as God-given authority.
 - Set the goal for children beyond practical milestones: that they would share the holiness of God (Hebrews 12).
@@ -128,7 +133,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - When God's Word comes "ever so harsh," take it to heart rather than hardening; hear His voice in small things (the red-light illustration).
 - Fathers and mothers: learn from God's discipline of you, and bring up your children in the fear and admonition of the Lord.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The perverted passion to be king is only broken at the cross."
 - "No child should ever question the love of a parent."
@@ -136,6 +142,8 @@ No title is stated in the transcript; the speaker's name ("Ron") and the date (S
 - "There's no son without discipline."
 - "God's hand in a sinner's life is retributive; in the life of one of his children it's remedial, it may be punitive… God's hand in our lives flows from a heart of love."
 - "Everything that happens to us in life is discipline… it's the hand of God disciplining us, instructing us."
+
+///
 
 
 ---

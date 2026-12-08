@@ -21,7 +21,8 @@ No formal title is stated in the transcript; the speaker announces his topic dir
 
 Note on omissions: the transcript states no title, and the speaker's name ("Ron") and date (November 17, 2024) are taken from the filename; the transcript itself does not name the speaker (it mentions "Nathan," who is putting up the slides).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by the speaker:
 
@@ -52,7 +53,9 @@ Alluded to (speaker does not give citations; references identified from his word
 - **Psalm 19:1** — "All creation declares the glory of God" (alluded to, no citation given).
 - **The Gospels (Peter's denial)** — Alluded to without citation: Peter, after three years with the Lord, denies him when asked by a servant girl, "Weren't you a disciple of the Lord Jesus?" cursing and swearing, "I don't know this man."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - I. Believer and unbeliever (contrast slide, put up by Nathan)
   - The unbeliever:
@@ -124,7 +127,8 @@ Alluded to (speaker does not give citations; references identified from his word
   - The study will be carried on, dovetailing back into Romans 5-8
   - Closing prayer: thanks to the Father, the Son, and the Holy Spirit for His presence to help, lead, guide, and empower; requests to be conscious of Him, to yield ourselves, and to "do nothing without knowing that we are moved by the spirit of God"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine presence** — The speaker's central term: the Holy Spirit Himself, taking up residence in the heart of every believer (contrasted with the Spirit's general presence throughout creation).
 - **Justification** — Founded upon the person and the work of the Lord Jesus Christ; Christ's death on Calvary brought salvation to us.
@@ -136,7 +140,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - **Pentecost** — "The crowning day" toward which the whole of redemptive history (incarnation, life, death, resurrection, ascension) was preparatory; the coming of the divine presence to take up residence in believers' hearts.
 - **Triune God** — God the Father, God the Son, and God the Holy Spirit, each to be worshiped; the Spirit is "the forgotten member of the Godhead."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Set your minds on things above and on the Spirit (Colossians 3); walk in the Spirit; do not quench or grieve the Spirit; be filled with the Spirit.
 - Spend real time thinking about the person and work of the Holy Spirit — come to know Him, sense Him, and be able to discern His voice, for He is our teacher.
@@ -146,7 +151,8 @@ Alluded to (speaker does not give citations; references identified from his word
 - Remember that without the Spirit you remain "poor, and helpless, and pitiful"; with Him, you receive power (Acts 1).
 - The speaker's own practice: he starts every day with a daily devotional meditation (transcribed as "Grace Jim," a daily writing resource he recommends).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Justification is founded upon the person and the work of the Lord Jesus Christ. But sanctification is grounded upon the person and the work of the Holy Spirit."
 - "The gift of the Spirit is the crowning mercy of God in Christ Jesus... It was for this all the rest was." (quoted by the speaker from Samuel Chadwick)
@@ -154,11 +160,14 @@ Alluded to (speaker does not give citations; references identified from his word
 - "The Son can do nothing of himself. He lived a Holy Spirit-dependent life. And we'll never live until we learn how to depend upon the Spirit of God the way He depended upon the Spirit of God."
 - "The book of Acts is a misnomer. It's not the acts of the apostles. It's the acts of the Holy Spirit."
 
-## Notes on the Transcript
+/// details | Notes on the Transcript
+
 
 - The transcript appears to be machine-generated: short fragmented lines, heavy repetition (e.g., "sanctification" repeated a dozen-plus times in one stretch), and at least one garbled sequence (the Colossians 3 / Romans 6 / Romans 8 passage) and one apparent slip ("the only thing that can come out of a believer are the fruits of the flesh," where the context plainly means the unbeliever). Key claims are nonetheless recoverable.
 - Two citation discrepancies are flagged where the speaker's wording matches a different verse than the one he names (Matthew 16 → Mark 16:14; Acts 1:3 → Acts 1:8). Both are recorded as cited, with the observation noted.
 - The message ends with a full prayer and closes the session, but the speaker states the study will be carried on; this is one installment of a series through Romans 5-8 and the doctrine of the Holy Spirit.
+
+///
 
 
 ---

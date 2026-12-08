@@ -30,7 +30,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 
 - Main theme: Why does God spend so much of Leviticus on laws about clean and unclean things that the church does not practice? The answer: nothing in Scripture is casual (Romans 15:4), and these laws are typological — they picture God's people being called out of the world (Egypt = the world) to be distinct and separate, a pattern the church must apply by cleansing itself from every defilement of body and spirit.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Leviticus (whole book, especially the offerings and the clean/unclean material)** — The subject of the message: whole chapters on unclean animals, uncleanness in childbirth, diseases like leprosy, and even houses becoming unclean. Israel does not practice these laws today (pork, lobster, shrimp, etc.), which raises the question the message answers.
 - **Romans 14:13** — Quoted at the opening without a citation ("let us not pass judgment on one another any longer, but rather decide not to put a stumbling block or hindrance in the way of a brother"); used to retract an offense he had hinted at in a planned message about Valentine's Day.
@@ -44,7 +45,9 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - **Passover / the death of the lamb / the Lamb of God (alluded to)** — In the typology section: Egypt is the world, God calls Israel out by a mighty work, the Passover lamb is a picture, and "the church… is brought out of the world by the death of the Lamb of God." No specific citation given.
 - Note: the speaker's mention of his own reading plan (Genesis through Exodus, "the law of the firstborn," into Leviticus) is personal anecdote, not exposition of a passage.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction (personal)
   - He had prepared a message on "the wickedness of Valentine's Day," but was warned by a brother that a group of women were already offended, so he held it back (personal illustration).
@@ -89,7 +92,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
   - Thanks that God gives the church as fellowship, encouragement, and a group in whom our children can be entrusted.
   - Petition: help us be discerning, see where there is uncleanness and cast it out, purify ourselves into a more sanctified church that is greater light and greater truth in this world.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Typology** — The speaker's explanation: "this is where we apply it to ourselves because of what we read and what God did." Egypt = the world; Israel called out of Egypt by a mighty work (with the Passover lamb as a picture) types the church brought out of the world by the death of the Lamb of God.
 - **Clean and unclean laws** — God's laws to Israel covering foods, childbirth, diseases like leprosy, and even houses. Binding on Israel as a nation, not on the church: "We aren't bound by these laws here because we're not Israel," yet "it does all have meaning" and is profitable for instruction.
@@ -97,7 +101,8 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - **Separation from the world** — Being distinct not by artificial outward markers, but by following different laws of God: different pursuits, love, practices, and speech. "We should look different simply because we… are following different rules."
 - **Influence** — The world always influences us, so God kept Israel distinct from the nations to protect their faithfulness; believers are to influence one another (inside the church) rather than be shaped by those outside God's people.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Regularly stop and take stock: "What is influencing me? What is consuming my time? Is it drawing me away from God? From my service to the Lord? From my time in the Word of God?"
 - Cleanse yourself from every defilement of body and spirit, bringing holiness to completion in the fear of God (2 Corinthians 7:1); "Touch no unclean thing."
@@ -107,13 +112,16 @@ source_file: Clean and Unclean - The Typology of Leviticus.md
 - Use the church for mutual encouragement, fellowship, and even entrusting one another's children (from the closing prayer).
 - Don't pass judgment on one another or put a stumbling block or hindrance in a brother's way (Romans 14:13, from the opening).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There's nothing written there that is just casual, that God doesn't intend for us to read."
 - "And all of it is a type, it's a picture for us, for the church of this generation to learn from."
 - "The world will always influence us."
 - "Be called out from the world. Be separate. Touch no unclean thing."
 - "What is influencing me? … Is it drawing me away from God? Is it drawing me away from my service to the Lord? Is it drawing me away from my time in the Word of God?"
+
+///
 
 
 ---

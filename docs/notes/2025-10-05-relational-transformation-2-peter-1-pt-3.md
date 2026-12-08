@@ -21,7 +21,8 @@ Core message: true relational transformation is not the reshaping of relationshi
 
 Note on completeness: the date is taken from the filename (10.05.25); the speaker is not named in the transcript. The transcript is rough in places (see Transcript Notes at the end) — unclear passages are flagged rather than filled in.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Peter 1:5** — cited explicitly; the ladder of qualities begins: "applying all diligence, in your faith, supply moral excellence, knowledge…"
 - **2 Peter 1:6–7** — the ladder continues (self-control, perseverance, godliness) and peaks in "brotherly kindness" and love — the chapter's "key word," "the glue of relationship."
@@ -42,7 +43,9 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - **James (exhortation, reference not given)** — "James' exhortation" about being slow to speak; the transcript garbles it as "don't be so slow to speak" (the wording most closely matches James 1:19, though the transcript does not state it).
 - **The Lord's Supper (allusion, no citation)** — "break the loaf and drink the cup," "this cup" — the weekly means by which believers are to be overcome with the love of God again.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Relational transformation defined (2 Peter 1:5–11)**
   - Not relationships merely "changing shapes" or "putting our best foot forward."
@@ -130,7 +133,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
   - Closing: renew the commitment "to being transformed in every single one of our relationships"; this book changes my relationship with God and with others.
   - Closing prayer: thankfulness for the love poured out so that we might become children of God; a plea that this love be applied to our hearts "in such a way that it's played out in every relationship that we have."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Relational transformation** — change that begins in the heart: "movement in us that is energized by the Spirit of God" as we look at the Word of God; "when we are changed, our relationship is changing." Not behavior-shaping or "putting our best foot forward."
 - **Love** — "the glue of relationship" (the speaker's repeated phrase); the summit quality of the 2 Peter 1 ladder, where the chain of virtues "plays out."
@@ -140,7 +144,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - **Sacrificial love** — "my type of love… a sacrificial love… a love that bleeds" — the love believers are to pass on to others (the love test).
 - **"A broken spirit"** — the transcript is garbled here ("the word there is a broken spirit. It's just a bad spirit."); the intended reference cannot be confirmed from the transcript and is not asserted.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask the searching question: "Are the relationships in my life being transformed? Are they changing? Are they shifting?"
 - Examine whether you are growing or decaying — "there's no such thing as static Christianity."
@@ -154,7 +159,8 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - Pass on the love poured into you (Romans 5:5): "Just give them what I have given you."
 - Renew your commitment "to being transformed in every single one of our relationships."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Transformation, relational transformation begins, and ends, if you will, with cataclysmic changes taking place in our own hearts."
 - "There's no such thing as static Christianity."
@@ -162,12 +168,15 @@ Note on completeness: the date is taken from the filename (10.05.25); the speake
 - "You cannot love without believing, and you can't believe without loving, and you can't separate these two things."
 - "Unbelievers are self-centered, believers are cross-centered."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is an imperfect auto-transcription: several passages are heavily garbled or contain repeated fragments, notably (a) the section around the word "brethren" (repeated "I'm…" fragments), (b) the discussion of anger and being hurt, (c) the family/resemblance section citing "chapter 8," and (d) the closing reference to "Romans 5, verse 1." Where the sense could not be recovered, it is flagged above rather than reconstructed.
 - The speaker is not named in the transcript; the date (2025-10-05) is taken from the filename.
 - The setting appears to include the Lord's Supper ("break the loaf and drink the cup") and closes with a prayer.
 - The speaker references a prior Friday evening message on covenant relationships (context not elaborated).
+
+///
 
 
 ---

@@ -27,7 +27,8 @@ source_file: Jeroboam's Warning - The Cost of Faithlessness.md
 - No title is stated in the transcript (placeholder used). Speaker and date are taken from the filename ("10.13.24 Gordon"); the transcript itself names neither. The transcript begins abruptly mid-thought (a wordplay on the spelling of "omission"), suggesting the sermon was already underway; it ends cleanly with "thank you." Slides are referenced throughout ("Slide.") but are not part of the transcript.
 - Main theme: Jeroboam's story (1 Kings 11–15) is a devastating warning about faithlessness — the sin of omission and the sin of commission, both of which amount to calling God a liar — because God is always faithful to His promises, including faithful to punish those who are faithless.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by the speaker:
 
@@ -51,7 +52,9 @@ Alluded to without a citation given (flagged so the omission is visible):
 - **Matthew 6:33–34** — Quoted without citation: "Seek first his kingdom and his righteousness and all of these things will be added unto you… so do not worry about tomorrow, for tomorrow will care for itself, each day has enough trouble of its own."
 - **Joseph's dreams** — Joseph as "the foil of Jeroboam": he never received a prophet's token, his two dreams "seemed to tell him the opposite of what was happening" (slave and prisoner in Egypt), yet he remained faithful (no citation given).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening teaching device: the word "omission" has only one M (the speaker admits typing two M's)
   - Definitions set up: omission = he did not do what he should have done; commission = he did what he should not have done
@@ -113,7 +116,8 @@ Alluded to without a citation given (flagged so the omission is visible):
   - "Believe God, do not call him a liar. It has disastrous results"
   - "Believe God and obey him, and all of those blessings — all the blessings that Jeroboam lost, those blessings of obedience to God — are available to all of us if we believe and are faithful"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sin of omission** — "He did not do what he should have done" (Jeroboam: failing to do what God commanded — the first sin, breaking faith with God).
 - **Sin of commission** — "He did what he should not have done" (Jeroboam: making golden calves and leading Israel into idolatry — "equally wrong and equally disastrous").
@@ -123,7 +127,8 @@ Alluded to without a citation given (flagged so the omission is visible):
 - **Calling God a liar** — The heart-posture behind both sins: disbelieving His word ("God, you're a liar" / "I cannot believe you on your second promise").
 - **Forgetfulness is no defense** — If Jeroboam is excused for forgetting, "then we have no defense"; the story warns us never to forget God's word and promises (Joshua 1:8 as the remedy).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Go home and find your own "Jeroboam statement" — the if/then thought that doubts God's word ("God, you're a liar" in disguise) — and refuse it.
 - Do not forget God's word: meditate on Scripture day and night (Joshua 1:8); "it slipped my mind" is not an available defense.
@@ -134,13 +139,16 @@ Alluded to without a citation given (flagged so the omission is visible):
 - If you are not a Christian: come to Him now — "there is no way for you to be rejected by God if you come to him now"; believe the trustworthy statement that Christ Jesus came into the world to save sinners, of whom Paul (and the speaker) is the foremost.
 - Believe God at His word and obey Him — the blessings Jeroboam lost through obedience are available to all who believe and are faithful.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Omission is he did not do what he should have done, and commission is he did what he should not have done."
 - "Jeroboam is a terrible example about what happens when we call God a liar."
 - "Jeroboam demonstrates how God is faithful to his promises, and in Jeroboam's case, God is faithful to punish those who are faithless."
 - "It is as if Jeroboam decided to jump into sin with both feet, abandoning all pretenses of godliness."
 - "Believe God and obey him, and all of those blessings, all the blessings that Jeroboam lost, those blessings of obedience to God, are available to all of us if we believe and are faithful."
+
+///
 
 
 ---

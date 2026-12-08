@@ -22,7 +22,8 @@ source_file: Adorn the Doctrine of God.md
 - The sermon appears to sit within an ongoing series on "growing in our faith" (the speaker says this has been the focus "for the last little while," and that Psalm 90 and another verse were used in a previous message).
 - Transcript completeness: the message runs to a natural close (it ends with a prayer and "Amen"), but it opens mid-thought, referring to a visual diagram ("the circle," "the illustration of a believer") that is not captured in the text. The transcript contains several speech-to-text artifacts, flagged below where they affect meaning.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Explicitly cited in the sermon:
 
@@ -73,7 +74,9 @@ Alluded to (mentioned without a citation):
 - **1 Peter 2:12** — "Live such good lives amongst the pagans… even if they accuse you of doing wrong, they may see your good deeds and glorify your God" (attributed to Peter without chapter/verse).
 - **2 Corinthians 5:21** — in the closing prayer: "God made Him who knew no sin to be sin for us."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: home and assurance
   - "It is well with my soul" — the reality of knowing it is well with our soul no matter what circumstances bring.
@@ -162,7 +165,8 @@ Alluded to (mentioned without a citation):
   - "Only then does that wonderful transformation begin to take place in our lives… Only then will the beauty of the Lord Jesus Christ be upon us. May that be a reality for us this week."
   - Closing prayer: thanks for the Word and for "the glorious work of salvation, the dynamite that exploded… at Calvary… when God made Him who knew no sin to be sin for us" (2 Corinthians 5:21 allusion); thanks for the tremendous work God is doing today as we yield ourselves, as He breaks the power of sin and transforms us; the Spirit's finger putting things off and showing the glory of the Son, putting things on — "let the beauty of the Lord Jesus Christ be upon us all." Amen.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Born again (the new birth)** — A radical work that "has to take place right there in the center of your being, in the center of your soul"; God *causes* it (1 Peter 1:3) by convicting of sin, opening eyes to see ourselves as hell-deserving sinners and the Son on the cross, and awakening the cry for mercy; it is through the imperishable Word of God (1 Peter 1:23).
 - **The sanctifying work of the Spirit** (1 Peter 1:2) — The Spirit of God who "drew us to the cross of Calvary and opened our eyes to see the beauty of the Lord Jesus Christ," and who leads us to obey Him, hear His voice, acknowledge Him as Lord and Savior, and follow Him.
@@ -176,7 +180,8 @@ Alluded to (mentioned without a citation):
 - **Chosen race / royal priesthood / holy nation** (1 Peter 2:9) — The identity of every believer: set apart "to function and act on behalf of God," a holy nation because "God is saving men from every nation," with the mission to proclaim the excellences of the One who called us out of darkness.
 - **Sin against God** — The right grasp of confession, following David (Psalm 51) and the prodigal: sin is ultimately "against You, You alone, have I sinned" — not a glib "I've sinned" (Pharaoh, Saul) but a broken seeing of sin against a holy God.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself today: "Are you a believer… Is He your Lord, your Savior?" If not, "don't leave this place today without that being a reality. Put your faith in the Lord Jesus Christ."
 - Prepare to share your testimony at the 30-year celebration on October 31 — "how you came to be at PFF" — giving thanks to the Lord.
@@ -191,7 +196,8 @@ Alluded to (mentioned without a citation):
 - Put your life on the altar: "Here am I. Lord, I'm putting my life on the altar for you… Do with me what You will. Change me into whatever You would have me to become."
 - Remember that reflecting God's glory "takes a mighty work… I can't do it myself" — cry out to God, "You've opened my eyes to see it," and yield.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Something radical has to take place right there. In the center of your being, in the center of your soul. You have to be born again."
 - "We've emphasized to believe is to obey. You can never separate those two things… If you think you've got a faith in Christ and no obedience to him, I don't know what you've got. But it'll never get you to heaven."
@@ -199,7 +205,8 @@ Alluded to (mentioned without a citation):
 - "The point is, how can I sin against God?"
 - "It takes a mighty work for us to reflect the glory of God, a mighty work. I can't do it myself."
 
-## Transcript Fidelity Notes
+/// details | Transcript Fidelity Notes
+
 
 - Title not stated; speaker ("Ron") and date (2024-10-06) come from the filename. Church named only as "PFF."
 - The sermon opens mid-thought, referencing a visual illustration ("the circle," "the illustration of a believer") that is not preserved in the text.
@@ -208,6 +215,8 @@ Alluded to (mentioned without a citation):
 - "John Root, in his gospel" is an artifact for "John, in his gospel" (John 1:14); "Paul, riding from prison" is an artifact (Ephesians was written by Paul in prison).
 - "Ephesians 3, 4, and Colossians 2" is the speaker's imprecise citation for the put-off/put-on passages; the transcript also contains a garbled phrase ("He'll never be able to akna") whose meaning is unclear and is not reconstructed here.
 - The Steve Lawson material is reported by the speaker as news he heard; details are as stated in the sermon and were not independently verified.
+
+///
 
 
 ---

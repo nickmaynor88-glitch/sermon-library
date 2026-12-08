@@ -25,7 +25,8 @@ source_file: He's Done It.md
 - Delivered at Pembroke (the speaker says "here at Pembroke" and "I come down to Pembroke"); he is a visiting guest preacher, 80 years old, traveling with his wife Kathy and having come from Charleston the Friday before.
 - The speaker's background (personal): Christian parents who taught him to read by reading the King James Bible; "fed the word of God... all 80 years of my life."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Passages quoted and expounded
 
@@ -60,7 +61,9 @@ source_file: He's Done It.md
 - The day of Pentecost: Peter preaches the gospel and 3,000 Jews come to Christ (cf. Acts 2).
 - The resurrection appearances — Ron's earlier message counted 14 references.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: gathered around Christ and around the Bible
   - The Bible's common theme from beginning to end, Old and New Testament: "the Lord Jesus Christ, revealed from God to man as God's Savior."
@@ -148,7 +151,8 @@ source_file: He's Done It.md
   - "All we have to do is just come to the feast, because he's done it."
   - Closing prayer: thanksgiving to the Father for Jesus; "that Jesus has done it, it is finished, he has paid the price for our sins"; that every soul may know "they have a ticket for that feast, that they have a place at the table, because they have trusted in the Lord Jesus Christ."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Spiritual death** — separation from God; the first of Christ's two deaths on the cross, "the terrible death."
 - **Physical death** — "He gave up His spirit and died physically."
@@ -162,7 +166,8 @@ source_file: He's Done It.md
 - **Pericardial effusion / pleural effusion** — medical terms the speaker used: fluid gathering around the heart and lungs during great physical anguish; the "poured out like water" and the blood and water from the spear. (Transcript renders "pleural" as "plural.")
 - **The feast of the Lord** — the coming celebration of Christ's victory, to which the poor, the outcasts, and all nations are invited; missed only by unbelief.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine whether you are trusting the Lord Jesus as Lord and Savior — "there's a way to miss the feast," and that is unbelief.
 - Yield and submit to the Lord — the message is simple, but yielding is the hard part of the human heart.
@@ -172,13 +177,16 @@ source_file: He's Done It.md
 - Do not let Christ be "just a sign passing on the highway of your life" — know Him.
 - Proclaim His righteousness "to a people yet unborn" (Psalm 22:31) — declare "He's done it."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "He didn't just feel forsaken. He was forsaken."
 - "There was a cataclysm. There was an earthquake in the Godhead."
 - "Jesus died twice so that we will never have to die again."
 - "Do you know him, or is he just a sign passing on the highway of your life?"
 - "It is finished. It's finished. He's done it."
+
+///
 
 
 ---

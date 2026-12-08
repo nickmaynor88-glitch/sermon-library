@@ -24,7 +24,8 @@ source_file: A Contrite Sinner's Prayer for Pardon (Psalm 51).md
 
 Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Pardon" — is the model of repentance: David, confronted by the prophet Nathan after his sin with Bathsheba, looks backward at his sin with total honesty (sin above all against a holy God) and pleads for pardon "according to" God's unchanging lovingkindness; midway the psalm turns forward to a clean heart, restored joy, and right sacrifice. Illustrated throughout by John Newton — who wrote "Amazing Grace" the same week he preached on this psalm — the sermon warns that custom, example, and interest keep sinners in self-deception about unconfessed sin, and calls the congregation to seek out its own "prophet Nathan."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Psalm 51** — The main passage; read in full at the start. Superscription: "for the choir director, a psalm of David… when Nathan the prophet came to him after he had gone into Bathsheba." The sermon follows its movement: looking backward at sin (first half), then looking forward from "Create in me a clean heart" onward.
 - **2 Samuel 12** — The historical context of the psalm: Nathan confronts David after the adultery with Bathsheba (Uriah's wife) and the murder of Uriah. Nathan's question is quoted (v. 9): "Why have you despised the word of the Lord by doing evil in his sight?" and the indictment of Uriah the Hittite struck down with the sword, his wife taken, and killed "with the sword of the sons of Ammon."
@@ -37,7 +38,9 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - **Nathan's assurance to David** (alluded to in the closing prayer, reference not stated) — "the prophet was able to tell him, God has forgiven you your sin."
 - **The throne of grace / Christ at the Father's right hand** (alluded to in the closing prayer, references not stated) — forgiveness at the throne of grace; the one seated at God's right hand "who loved us… shed his precious blood" by which we can be cleansed.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: reading of Psalm 51 ("A Contrite Sinner's Prayer for Pardon")
   - Why this psalm: John Newton wrote "Amazing Grace" the same week he preached on Psalm 51 — he tried to write a new hymn every time he preached, and this hymn was meant to reinforce the message of the psalm
@@ -117,7 +120,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
   - The message's scope: what the Lord did for John Newton, what he has done for millions and millions of others, what he can do for us — "he can wash us and cleanse us from our sins"
   - Closing prayer: thanksgiving that there is forgiveness at the throne of grace, and that one sits at the Father's right hand who loved us and shed his precious blood, by which we can be cleansed; thanks that God brought David to his senses and opened his eyes to see his sin, and the prophet was able to tell him "God has forgiven you your sin"; "the Spirit of God is able to say that same thing to us when we confess our sin, that we can know that our sin will [be forgiven]"; a call to renew devotion to the Lord, to go out having confessed our sin and bring more to his name by bearing the testimony of the Lord Jesus Christ; committing ourselves to his loving grace
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"According to" (Psalm 51:1)** — The speaker's explanation: "because of God's lovingkindness, his character that does not change, because of God's compassion, we can plead for our sins to be forgiven and forgotten." Forgiveness is grounded not in the sinner but in God's unchanging nature — "he is there and ready to forgive because that is in his character."
 - **Sin against God vs. sin against others** — Every violation of God's law is sin against God ("every time we violate God's law, we have sinned against him"); sins against other people (Uriah, Bathsheba) are real too — "murder is still a sin" — but David's cry "against you, you only" recognizes that the highest offense is against God.
@@ -130,7 +134,8 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - **Looking backward / looking forward** — The structure of Psalm 51 and of "Amazing Grace": backward toward sin with the certainty of pardon ("I once was lost, but now am found"), forward toward the clean heart, right sacrifice, and the glory to come ("ten thousand years… no less days to sing God's praise").
 - **The Spirit's assurance** — From the closing prayer: "The Spirit of God is able to say that same thing to us when we confess our sin, that we can know that our sin will [be forgiven]" — as Nathan was able to tell David, "God has forgiven you your sin."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Look backward honestly at your own sin: "what sin have we kept unconfessed, undealt with?" Do not point to anything hopeful in yourself — hope is only in Christ's death on the cross.
 - Seek out a prophet Nathan: find the person who will confront you; "seek them out. Don't let yourself stay in self-deception because of custom and example and interest."
@@ -142,13 +147,16 @@ Psalm 51 — titled in the speaker's version "A Contrite Sinner's Prayer for Par
 - Use your testimony: like David and Newton, teach transgressors God's ways so that sinners be converted; "I am not ashamed of the gospel… I am a product of his grace, I cannot be quiet about it."
 - Sing it: be thankful for the amazing grace of God — "thank all of us can sing amazing grace, and there was a reality to that amazing grace."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The point is not a sin against a person. The point is a sin against God."
 - "Custom, example, and interest allowed me to continue in self-deception. I could lie to myself and keep myself blind to my sin." (Newton, as quoted by the speaker)
 - "When God does the cleaning, we are clean indeed. Nothing I could do would wash me; my hands can't make me whiter than snow, but God can."
 - "Seek out a prophet Nathan. Seek them out. Don't let yourself stay in self-deception because of custom and example and interest."
 - "We have a way of getting our feet dirty, and when we do that, the Lord wants us to come, and he wants to wash our feet fresh, cleanse us."
+
+///
 
 
 ---

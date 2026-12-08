@@ -31,7 +31,8 @@ source_file: Bearing the Image of God — Part 2.md
 
 *Transcript note:* the source is a verbatim line-by-line transcript (one phrase per line); it runs complete from the opening invocation through the closing prayer.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Cited or read by the speaker:**
 
@@ -71,7 +72,9 @@ source_file: Bearing the Image of God — Part 2.md
 - **Genesis 3:19** — Alluded to: "Adam, you'll die."
 - **2 Corinthians 4:4** — Alluded to: the devil as "the God of this world."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### 1 · Introduction — the height of God's plans for masculinity, femininity, and marriage
 
@@ -186,7 +189,8 @@ source_file: Bearing the Image of God — Part 2.md
 - Thanksgiving that God is restoring masculinity and femininity at Pembroke Family Fellowship.
 - Petition: help us recognize the devil's crafty voice, not be taken captive by the lust of the flesh, the lust of the eyes, and the boastful pride of life; show us these things so we might repent and turn to Him.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The image of God** — Male and female created in God's image (Genesis 1:26–31); God gave them "the program, the plan" for their lives. The standard for masculinity and femininity.
 - **Created order** — Before the fall, man and woman stood side by side; Eve was taken from Adam's side (a rib in its flesh) and stands by his side. After the fall, all that order is marred.
@@ -197,7 +201,8 @@ source_file: Bearing the Image of God — Part 2.md
 - **The only cure for sin** — "The only solution for sin is God"; the ultimate cure was brought about through His Son on the cross of Calvary. Programs, psychiatry, and self-effort (fig leaves) cannot cure sin.
 - **Restoration in Christ** — Through His death and resurrection, Christ restores masculinity, femininity, and marriage to their proper order; in the church the wife is by the husband's side, honored as a fellow heir of the grace of life, not under his ruling or abuse.
 
-## Practical Application
+/// details | Practical Application
+
 
 - **Recognize** the devil's crafty voice and his search for weak spots when we let our guard down; do not be taken captive by the lust of the flesh, the lust of the eyes, and the boastful pride of life.
 - **Guard** your words — let them be few; do not add to or take away from the word of God.
@@ -208,7 +213,8 @@ source_file: Bearing the Image of God — Part 2.md
 - **The gospel invitation:** "If you confess with your mouth Jesus is Lord and believe in your heart that God has raised Him from the dead, you shall be saved" (Romans 10:9).
 - **Learn** from God's original plan and embrace the plans He has for you — for masculinity, femininity, marriage, and the family.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 > "Masculinity today is slithering through the mud. You can hardly find any vestige of masculinity."
 
@@ -219,6 +225,8 @@ source_file: Bearing the Image of God — Part 2.md
 > "The only cure for sin is God, who brought about the cure, the ultimate cure, through his son on the cross of Calvary."
 
 > "Elaboration that leads to justification — we're in trouble. The only answer is yes."
+
+///
 
 
 ---

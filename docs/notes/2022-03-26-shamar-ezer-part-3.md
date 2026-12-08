@@ -29,7 +29,8 @@ source_file: Shamar & Ezer — Part 3.md
 
 *Transcript notes:* this is an auto-generated transcript with heavily fragmented lines and several speech-to-text artifacts (e.g. "shamer"/"azer" for shamar/ezer; "We got princes there" near 1 Timothy 5:14; the speaker first misspeaks "1 Peter chapter 5, verse 9" for 1 Timothy 5:9-10, then corrects himself). Title, date, and speaker are taken from the filename; the transcript itself states the title ("the shamar and the azer") but no date or speaker name. The speaker's wife is named Wendy; the church abbreviation "PFF" appears but is never expanded. The opening sentence — "The keeper and the helper are two sessions on the role of a man" — is garbled; the likely sense is that the prior two sessions covered the man's role (keeper) and this session turns to the woman's role (helper). Note also that the filename date (03.26.22) predates the existing Part 1 (02.26.23) and Part 2 (03.19.23) notes in the same folder, so it may be a typo for 03.26.23; the filename is preserved as given. Completeness: the message runs from an introduction through a closing prayer and appears complete, though several passages are fragmentary.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Genesis 2:18** — "Then the Lord God said, it is not good for the man to be alone. I will make him a helper… I will make him an azer." The title text; the woman's role as helper is established "all the way back to Genesis," and the speaker stresses the phraseology "I will make him a helper."
 - **Genesis 1:28 (alluded)** — Adam and Eve together charged to "subdue, rule, be fruitful, multiply" — their world faced together on equal terms.
@@ -59,7 +60,9 @@ source_file: Shamar & Ezer — Part 3.md
 - **Book of Ruth — Ruth, Naomi, Boaz (alluded in prayer)** — "there are Ruth's with no godly men in their lives. And yet she had her mother-in-law and she sought the God of Israel and you brought her… to a Boaz." God either removes (as with Nabal) or provides (as with Boaz).
 - **Priscilla (alluded, no reference given)** — listed with Abigail and Sapphira as one who "should have" come out from headship when the oracles of God are usurped.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: the raging battle — the destruction of gender**
   - "What is the raging battle today in our culture? And that is the destruction of gender": eliminate masculinity, eliminate femininity, eradicate male, eradicate female.
@@ -134,7 +137,8 @@ source_file: Shamar & Ezer — Part 3.md
     - Women stuck in hard marriages (1 Peter 3) — "there's a God in heaven pleading her case… you will set the boundary for [the] godless man in her life. And he won't be able to cross over it."
     - "Impress these things upon our minds, give us understanding, to comprehend them. We know that they take time and effort."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Shamar (keeper)** — the man, "from beginning to the end… entrusted with the oracles of God"; keeper of the word of God "to order the world in which he lives" — first in his home (fathers order their children; husbands instruct and guide their wives). Every man is a shamar by creation and calling, "but he may abdicate that role" (Nabal). The transcript spells it "shamer."
 - **Ezer / Azer (helper)** — the woman's role "all the way back to Genesis": "she is an azer for the shamar. She's a helper for the keeper." Created to come beside the man "to prosecute that… to live that out" — the oracles of God entrusted to him.
@@ -146,7 +150,8 @@ source_file: Shamar & Ezer — Part 3.md
 - **Loss and distortion** — the speaker's diagnosis of pursuing roles not clearly elaborated in Scripture: first "loss… something wonderful and precious," then "distortion… femininity… diminished," then "all kinds of bizarre stuff."
 - **Role by default** — when men default as keepers, women assume roles "they were never meant to occupy" (Deborah); they "do the best that they can. But they'd like to shift the responsibility to where the responsibility lies."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Women: recognize and pursue the spiritual direction God has provided — "who is my shamar?" In a godly world: father, then husband, then overseer in the church. "If one fails as Nabal failed, she goes to the next." Do not remain without spiritual direction; it exposes her to "great danger and abuse."
 - Wives: "willingly submit to the headship of your husband" — even when he is wrong in treatment or kindness, unless he sets aside or usurps the oracles of God.
@@ -158,7 +163,8 @@ source_file: Shamar & Ezer — Part 3.md
 - Every woman: "sit down with her Bible, with the word of God" and ask the Lord to draw her "closer and closer… to the role that you have for me." These roles "take time and effort."
 - The church's goal: to be "a church that understands what it means to be a male and a female" — men and women living in the roles God has designed.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "What is the raging battle today in our culture? And that is the destruction of gender."
 - "God created the male and female in his own image. Destroy the image. Destroy the image. What do you have left?"
@@ -166,6 +172,8 @@ source_file: Shamar & Ezer — Part 3.md
 - "When a woman submits, she should know exactly what she is doing. She should know that she is submitting to the oracles of God."
 - "The scriptures encourage every woman to pursue roles in relation to men. Not independence from men, but dependence upon men."
 - "There is a shamar with spiritual direction that God has provided for you."
+
+///
 
 
 ---

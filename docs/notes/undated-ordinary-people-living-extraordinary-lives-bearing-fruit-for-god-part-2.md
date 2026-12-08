@@ -21,7 +21,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - Title and speaker are taken from the filename; the transcript itself states no title, date, or speaker name. A date appears nowhere in the transcript.
 - The speaker quotes the hymn line: "Only one life will soon be passed. Only what's done for Christ will last." (hymn, not Scripture)
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 15** — The main passage (Part 2 of the series). Jesus, about to return to heaven, beseeches His disciples — all true believers — to bear much fruit.
   - **John 15:2** — "Every branch in me that does not bear fruit he takes away." The speaker suggests reading it as "every branch in me that is bearing *no* fruit" — branches in Christ that once bore fruit but became fruitless.
@@ -55,7 +56,9 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **Matthew 25 (quoted, not cited)** — "Well done, you good and faithful servant. Come on in."
 - **Christ's return as King (described, no citation given)** — Clothed as a king, riding a war horse, coming back to make war and reclaim a rebellious planet/kingdom.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: God sings over ordinary people**
   - "You have to be very special for this world to sing over you" — athletes, the gifted; but God loves to sing over ordinary people like us living extraordinary lives bearing fruit for God.
@@ -160,7 +163,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
   - "Let us hearken, and let us examine ourselves… what we're living for, and who we're living for, and what we hope to get out of this life."
   - (During the Lord's-table context the speaker mentions "Brian" bringing the king imagery to mind; the closing prayer's reference to "Steve" is garbled in the transcript.)
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Abiding** — The speaker's chosen gloss: "one of the ways that we'll look at this word abiding is to have fellowship with. To be in union with." The vital, inseparable connection to Christ without which no fruit is possible; the repeated exhortation of John 15:4–7. "Where there is abiding, fruit."
 - **Fruit of the Spirit vs. fruit of the flesh** — Every person bears fruit. Fruit of the flesh is what "ordinary people do"; fruit of the Spirit is "something extraordinary" requiring "a divine encounter with the Lord Jesus Christ… a mysterious union" (eat His flesh, drink His blood — John 6 alluded to).
@@ -170,7 +174,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **The buffer zone** — The self-protective distance kept from Christ to retain cherished sin: "I want there to be a buffer zone because there's some things that I want to include in my life… they all go in that buffer zone and separate us from abiding in him."
 - **Bearing fruit as the Christian's calling** — "Bearing fruit is our calling… I'm going to suggest there's no other calling that we have in life." The phrase occurs six times in John 15 (per the speaker).
 
-## Practical Application
+/// details | Practical Application
+
 
 - **Start with the question "Am I in Christ?"** — John 15 is written to disciples, true believers. If unconverted — still in the kingdom of darkness — this message is not yet yours; meet Him as the lamb, not as king/judge.
 - **Examine your connection to Christ** — "Am I connected this morning? Have those connections been… loose connections?" Remove the buffer zone; do not follow at a distance as Peter did.
@@ -185,7 +190,8 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - **Wash feet before the table** — "Before we broke that loaf this morning, before we drank that cup, we needed our feet washed" — continual cleansing through the word.
 - **Evaluate your life now** — "Let's take bearing fruit seriously… let us examine ourselves… what we're living for, and who we're living for, and what we hope to get out of this life." The goal: hearing "well done" rather than shedding tears of regret.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We're either ordinary people living extraordinary lives bearing fruit for God, or we are ordinary people living ordinary lives, slaves of sin."
 - "I want you to bear much fruit. I don't want you to waste your life in insignificance."
@@ -193,13 +199,16 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 - "Bearing fruit is painfully slow. Day after day, week after week, stay in the course."
 - "It would be a terrifying thing not to be in Christ and your first encounter of him will be as King."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is complete end-to-end (opening through closing prayer) but is an automatic-speech-recording capture of uneven quality: long stretches (especially the Ephesians 4–5 section) are broken into one-fragment-per-line; several words are garbled — e.g., "untrueful" (context strongly indicates "fruitless"), "divine ablement" ("divine enablement"), "Lumson" (a place/church name that cannot be recovered), and one expletive line near Ephesians 5 that appears to be an artifact and is not quoted in these notes.
 - **Date:** none stated anywhere in the transcript; the filename prefix "05425" does not yield a reliable date, so the date field is left as "Unknown."
 - **Speaker:** "Ron" is taken from the filename; the transcript itself names no speaker (it mentions "Brian" and, in the prayer, "Steve," in the Lord's-table context).
 - **Citation discrepancies recorded as spoken, not corrected:** the sanctify/cleanse quotation is cited as Ephesians 4:25–26 but the words match Ephesians 5:25–27; Lot being called righteous is cited to Hebrews 11 without a verse.
 - The speaker notes this is Part 2 of the series; Part 1 covered the same passage (John 15) the previous week, and a Part 3 was "not planned" but expected.
+
+///
 
 
 ---

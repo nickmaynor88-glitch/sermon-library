@@ -22,7 +22,8 @@ A brief open-meeting talk (no formal title given in the transcript) built on Lam
 
 Note on completeness: this is a short, partial transcript. The speaker states at the outset he will not be long and will hand off to someone else; the file ends as he finishes a second reading of the passage. No title is stated in the talk itself, and the speaker's name comes only from the filename.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Lamentations 3 (main passage, esp. vv. 19–25)** — Read and expounded as the anchor text; introduced via a song drawn from the chapter and a Bible synopsis of the book.
   - **Lamentations 3:19–20** — "Remember my affliction and my wandering, the wormwood and bitterness… my soul is bowed down within me"; paired with the speaker's remark "it brings me to my knees," then turned to "But this I recall to my mind, therefore I have hope."
@@ -33,7 +34,9 @@ Note on completeness: this is a short, partial transcript. The speaker states at
 - **"In Him there is no shifting shadow" (phrase quoted, no reference cited)** — The speaker says he loves "the verse that talks about, in Him there is no shifting shadow," but does not cite the reference in the transcript. He uses it to teach God's consistency against shifting shadows.
 - **Songs referenced (not Scripture, but tied to it)** — An unnamed opening song drawn from Lamentations 3; and "Sometimes He Comes in the Clouds," whose chorus the speaker quotes at length.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: a song from Lamentations 3, and the speaker's tears
   - Personal illustration: his father died suddenly in 2009 (femoral aneurysm at 7:30, death at 11:30 that night); while planning the funeral, the pastor asked for verses, and Lamentations 3 came to mind.
@@ -62,14 +65,16 @@ Note on completeness: this is a short, partial transcript. The speaker states at
   - "But now with the Lord, there's no shifting shadow. He's the same today. He's the same tomorrow."
 - Closing: a second reading of Lamentations 3:22–24, then handing off to another speaker.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Lamentations (as described by the Bible synopsis he read)** — The most melancholy book in the prophets, born of overwhelming grief over Jerusalem's destruction and sin; yet containing "one of the most beautiful expressions of hope and trust in the Old Testament."
 - **Hope by remembrance** — Hope is not felt in the moment of grief; it is reclaimed by consciously recalling ("this I recall to my mind") the Lord's lovingkindness and faithfulness.
 - **No shifting shadow** — The Lord's unchanging consistency, contrasted with physical shadows that shift with the sun and the seasons; God is "the same today… the same tomorrow."
 - **Mercies that are new every morning** — God's compassions are not stale stock but fresh each sunrise ("When the sun rises, they're new").
 
-## Practical Application
+/// details | Practical Application
+
 
 - In dark seasons, deliberately remember and recite God's character (affliction, compassions, faithfulness) rather than waiting to feel hope first — "But this I recall to my mind. Therefore, I have hope."
 - Make praise amid loss your anthem: "It doesn't matter what we're going through."
@@ -77,13 +82,16 @@ Note on completeness: this is a short, partial transcript. The speaker states at
 - Wait for the Lord and seek Him, with the promise that "The Lord is good to those who wait for Him."
 - Anchor consistency in God, not in changing circumstances — unlike shadows that must be chased in summer and avoided in winter.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It's in the midst of the storms that He comes. We may not see it at the time. But when we look back, we can see that the Lord was there the whole time."
 - "I could not tell you that then. I can tell you that now. Because I've experienced it."
 - "Oh, it brings me to my knees. But this I recall to my mind. Therefore, I have hope."
 - "Sometimes our faith can only grow when we can't see." (quoted from the song)
 - "But now with the Lord, there's no shifting shadow. He's the same today. He's the same tomorrow."
+
+///
 
 
 ---

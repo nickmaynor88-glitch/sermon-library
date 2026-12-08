@@ -23,7 +23,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 
 *Notes on the transcript:* the date is taken from the file name (6.9.24); the speaker is identified only as "Kevin" in the file name, with no surname given in the transcript; the title was suggested by the speaker rather than formally announced. The transcript appears complete (it ends with "Thank you").
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 7:1** — "Do not judge, lest you be judged." Quoted at Sophie and Lance's wedding (via Ron) and read as a verse "so often taken out of context"; standing alone it would forbid any conversation between believers, but that is "nothing further from the truth."
 - **Matthew 7:2** — "For in the way you judge, you will be judged; and by your standard of measure, it will be measured to you." Believers judge according to the Word of God, and one day will be judged by God's Word.
@@ -35,7 +36,9 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - **Unspecified allusion** — "Forgiving each other just as I have forgiven you" (the speaker's rendering of the Lord's teaching in this context; he gives no citation, so none is supplied here).
 - **Emblems / the Lord's Supper (alluded to, not a citation)** — "Every single Sunday morning when we gather around the emblems" is where the congregation is reminded of its sin and the cost of salvation.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction and context**
   - Ron quoted Matthew 7 the other night at Sophie and Lance's wedding.
@@ -81,7 +84,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
   - "(personal reflection)" Thinking back on all the times he corrected his children: "I'm dealing with something that, in them, that I haven't truly dealt with in my own life."
   - Closing plea: "So may the Lord have mercy on us. May he help us to be foresters for him. That we truly see the logs in our own eyes. And we deal with them, but we deal with them before we try and attempt to deal with the specks in other people's eyes."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Log and speck** — The log is the analogy of one's own sin (huge, blinding, requiring laborious axe-work to remove); the speck is a brother's sin (small). The word "log" is to be reserved for ourselves and never applied to someone else.
 - **Judging by the Word of God** — Believers do judge; the standard is Scripture ("We judge according to the Word of God, and that's how I want to be judged. And one day we will, by God's Word"). Matthew 7:1 does not abolish judgment or correction.
@@ -90,7 +94,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - **Daily inventory at the mirror** — An honest, daily accounting of one's own sin, not merely the periodic reminder at the emblems (the Lord's Supper).
 - **Two-directional mercy** — Toward our own sin: "no mercy … no mercy at all." Toward others' sin: "mercy, grace, compassion."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take an honest inventory of your sin every day — "look in the mirror" — not only when gathering around the emblems on Sunday.
 - Deal with sin in your life in general before attempting to address anyone else's; confession and removal of the log must come first.
@@ -101,7 +106,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - For fathers and parents specifically: watch for the tendency to correct in your children the very things they learned from you; examine yourself first.
 - Be no mercy at all toward your own sin, but full of mercy, grace, and compassion toward the sin of others.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "I think this passage, especially for parents, and I speak more for fathers, we have a tendency to correct the things in our children that they learn from us."
 - "Our own sin should be the filter in which we look at other people's sin."
@@ -109,6 +115,8 @@ Core message: a believer's own sin should loom so large in his eyes that it beco
 - "We have to love one another in such a way that we are speaking to one another about the things that we see in each other's lives."
 - "That word is reserved for ourselves. … The word log is the analogy of our own sin. Not someone else's."
 - "We should never deal with someone's sin or even speak to them about it unless we are those who deal with our own sin."
+
+///
 
 
 ---

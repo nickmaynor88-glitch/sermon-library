@@ -21,7 +21,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 
 *Source note:* The transcript runs from the opening greeting through the closing prayer and is complete, but it has line-split artifacts and a few garbled names/terms (e.g., "Mother Song"). The title comes from the text itself — the speaker says, "If you like writing titles, there's a title for you," pointing to 1 Peter 4:7. Speaker name and date are taken from the filename. The sermon continues a theme "Ron" taught recently on how to think about time (past, present, future); Peter here addresses what we do with that time.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Peter 4:1–19** — The reading and teaching text. Verses 1–11 cover ceasing from sin and the uses of our remaining time; verses 12–19 cover the fiery ordeal and suffering. "The end of all things is near" (v. 7) gives the sermon its title.
 - **1 Peter 4:3** — "The time has already passed… sufficient for you to have carried out the desires of the Gentiles"; the speaker's opening struggle to explain what "sufficient" means.
@@ -34,7 +35,9 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - **Ephesians 4:14–16** — Quoted twice: no longer children tossed by waves and every wind of doctrine; speaking the truth in love, growing up into Christ the head; the whole body fitted and held together by what every joint supplies.
 - **The prodigal son** — Alluded to in the teaching on love ("Enduring love made the father rejoice even more when he saw the prodigal son returning"); the speaker does not cite the reference (the parable is in Luke 15).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: context and visual recap of 1 Peter 4**
   - Theme similar to Ron's recent message on time — think about your past, present, and future; Peter here says what we need to do about that time.
@@ -90,7 +93,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
   - "We have only a little time left, and after that we leave this world" — spend those precious few years, weeks, days, hours in prayer, loving one another, being hospitable to the saints, speaking the word of God to one another, serving, and, if we suffer, trusting our souls to God.
   - "With this, there is no reproach since we are doing what is right." Closing prayer.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"Sufficient" time (1 Peter 4:3)** — The time for fleshly desire is over: "It's done. It's enough. Stop." The speaker struggles to find an analogy (an alarm clock, kids brushing their teeth, being caned on a timer) because "sin is such a unique and horrible and wicked thing that there's nothing that I can really say that's comparable."
 - **Sober spirit / self-control (1 Peter 4:7)** — "Spirit" is an added word for context; the real command is "be sober" — equated with self-control: knowing you are speaking with the eternal, holy, omnipotent God, with the due respect we owe Him.
@@ -100,7 +104,8 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - **Fiery ordeal / testing (1 Peter 4:12)** — Expected suffering for believers, "not some strange thing"; guaranteed if you are living the applications of this chapter.
 - **Entrusting souls to a faithful Creator (1 Peter 4:19)** — The proper response to suffering according to God's will, while doing what is right.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Fill prayers with the important things that matter — not frivolous requests.
 - Pray without ceasing, because you don't have much time.
@@ -111,13 +116,16 @@ Because "the end of all things is near" (1 Peter 4:7), the believer's remaining 
 - Serve in specific ways (your unique gifts, e.g., welding, counseling) and in general ways (sweeping, plates, coffee) — God supplies the strength.
 - When suffering comes: don't be surprised, rejoice, don't be ashamed, and entrust your soul to God while doing what is right.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The time is sufficient. It's enough. Because the good news of Christ's work on the cross has come. The time of the flesh is over for us."
 - "When you bow down to pray, know that you are speaking with the eternal God."
 - "It's not a blind love, but one that understands the sin and considers how love can cover it."
 - "Why without ceasing? You don't have much time."
 - "If you are living the applications of this chapter, you will experience the sufferings."
+
+///
 
 
 ---

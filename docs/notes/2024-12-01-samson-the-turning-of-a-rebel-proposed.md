@@ -27,7 +27,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 
 **Transcript completeness:** The transcript is a rough auto-transcription (uneven line breaks, false starts). Several gaps are noted plainly below rather than filled in: Judges 13:24–25 is introduced but its text is not quoted; Galatians 6:7–8 is cited but the quoted text is missing; the speaker says "I missed a verse there" during the riddle account; and a name in one illustration is rendered "Eric Little" (apparently garbled — the story described is of a runner glorifying God by running, commonly associated with Eric Liddell of *Chariots of Fire*, but this is uncertain).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans (specific chapter/verse not given)** — Old Testament events are "written for our instruction"; the stated basis for studying Samson's life.
 - **Judges 13:5** — The Lord reveals to Samson's parents why he is raising him up: "He shall begin to save Israel from the hand of the Philistines."
@@ -54,7 +55,9 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - **Galatians 6:7–8** — Cited by the speaker ("says this"), but the verse text is missing from the transcript. The surrounding commentary: what one sows, this one will also reap; faithfulness to God's calling determines the outcome.
 - **"Well done, good and faithful servant"** — Alluded to at the close as the believer's final hope (no citation given in the sermon).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Recap: Samson in the history of Israel**
   - The cycle of Judges: the Egypt generation rebelled and died in the wilderness; the next generation was faithful through Moses and Joshua; after Joshua, Israel forgot God, was handed over to enemies, cried out, and God raised up judges. Samson is one of the last of those judges.
@@ -142,7 +145,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
   - Willful obedience to God and following his word results in a rich life — "that was not Samson's story."
   - Closing charge: may our lives be lived in contrast to Samson — not so that we are saved "as through fire," but willingly submitting to follow God's calling, fulfilling our calling, bringing glory to God, and enjoying his blessing until we hear "Well done, good and faithful servant."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Nazarite** — "Devoted, or… separated to the Lord." Three laws: (1) no grapes or grape products (no wine, no strong drink) — application: separation from the pleasures and delights of this world; (2) no cutting of hair, with the vow's hair placed in the fire of the peace offering at its end — application: separation from the fashions and practices of this world; (3) not going near a dead body, even a parent's — application: separation from the defilement of this world. Samson's vow was unique: not voluntary, given by God, and for life. (The speaker describes the laws without citing a source passage.)
 - **"It was from the Lord" (Judges 14:4)** — Not the same as "this was God's will." God can use people's sins for his own purposes; it is never God's will for anyone to sin. Example: Joseph's brothers.
@@ -153,7 +157,8 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - **Blessing without sorrow (Proverbs 10:22)** — The Lord's blessing "makes rich and he adds no sorrow to it"; rebellion trades that blessing for sorrow and bitterness, though God can still use the sorrow to accomplish his purpose.
 - **Works burned up (1 Corinthians 3:15)** — Works not done for the glory of God are burned up at the judgment; the person is still saved, "but only as through fire."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Avoid people — friends and family — who are careless about sin; sin spreads and will cause you to be defiled (drawn from Samson giving his parents honey from the carcass).
 - Make the word of God the absolute standard and guide of life; otherwise life is unstable, "filled with foolish decisions and torments."
@@ -164,13 +169,16 @@ source_file: Samson - The Turning of a Rebel (proposed).md
 - Do your mighty deeds and daily service for the glory of God, not your own agenda — otherwise the work is burned up though you yourself are saved.
 - Submit willingly to God's calling now, while it is earth and life, so the outcome is joy rather than misery, and so you may hear "Well done, good and faithful servant."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "His life is given to us as a tragedy of failing to be what he should have been."
 - "It is never God's will for anyone to sin. But God can use people's sins for his own purposes."
 - "Our joy in life is directly proportional to our obedience to God."
 - "Don't ever be deceived. The world is the enemy of the Christian."
 - "How faithful we are to God's calling in our lives will determine the outcome of our lives."
+
+///
 
 
 ---

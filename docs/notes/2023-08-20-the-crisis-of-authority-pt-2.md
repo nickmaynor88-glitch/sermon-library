@@ -20,7 +20,8 @@ source_file: The Crisis of Authority pt 2.md
 
 *Provenance note: title and date come from the source filename ("08.20.23"); the speaker is identified only as "Ron" (his full name is not stated in the transcript). The transcript runs from opening announcements through the closing prayer and appears complete, but it is an auto-transcription with artifacts (e.g., a hymn title garbled as "All hell, the power of Jesus' name," and repeated "Amen" at the end).*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Kings 1:5–6** — The primary passage. Adonijah "exalted himself, saying, I will be king," preparing chariots, horsemen, and 50 men to run before him (v. 5); his father "never crossed him at any time," never rebuked or displeased him (v. 6). Used as the portrait of the self-exalting heart and a warning to parents.
 - **2 Timothy 3** — "In the last days, men will be… lovers of self," cited as the hallmark of the passion to be king (the speaker notes there was no time to comment on the chapter further).
@@ -42,7 +43,9 @@ source_file: The Crisis of Authority pt 2.md
   - Paul's conversion: "Lord… why are you persecuting me?" / "Saul… who art thou?" (cf. Acts 9).
   - The prodigal son (Luke 15; the speaker tells the story without stating the reference).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: missionary offering announcements
   - Funds are available and ready to send; contacting Ray Gonzalez (Ohio) to get funds into the need in Mexico as quickly as possible; prayer that the Lord opens the door.
@@ -98,7 +101,8 @@ source_file: The Crisis of Authority pt 2.md
 - Closing prayer
   - "I surrender all… I don't want to be king anymore… crown Christ as Lord of our lives."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Perverted passion to be king** — The speaker's term for the fallen heart's desire, active "24-7," to exalt oneself ("I will be king"); the biggest hindrance to Christ's kingship. It manifests as self-love (2 Tim. 3), disobedience and rebellion, bitterness, abusive husbandry, provoking children, self-made plans, and the arrogance of "I did it my way."
 - **The battle of the two kingships** — "The battle is whether he will be King. Or, whether I will be King" — waged individually, personally, and positionally in every life; unconsciousness of the battle means losing it.
@@ -108,7 +112,8 @@ source_file: The Crisis of Authority pt 2.md
 - **Kingship vs. slavery** — To acknowledge Christ as Lord is to confess oneself His slave; self-throne produces only "sorry kings" who make "a mess out of ourselves."
 - **Mephibosheth analogy** — "Just like Mephibosheth. I fell on my face" (cf. 2 Samuel 9): the posture of one who has encountered the King's grace.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Live every moment "praying, pleading, asking for help" that Christ would be King in your heart and your life.
 - Self-examine the songs you sing: "Am I crowning him as my Lord and King?" — the reality behind the words.
@@ -124,13 +129,16 @@ source_file: The Crisis of Authority pt 2.md
 - Reclaim the confession daily: "It was yesterday. But is it today?" — "Lord, I'm giving you my life today."
 - If you have never confessed Christ as Lord, do it now: "Come to me. Let me be your king" (Romans 10:9).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The battle is whether he will be King. Or, whether I will be King."
 - "If you're not conscious of that battle. Then, you're losing it."
 - "You've got children. You better interfere. You better cross them. Or you'll have a king on your hands. That will make you their slave."
 - "I believe that the greatest hindrance to that passion rising up in us is right on that table before us."
 - "You are my Lord. You're my king. I am your slave."
+
+///
 
 
 ---

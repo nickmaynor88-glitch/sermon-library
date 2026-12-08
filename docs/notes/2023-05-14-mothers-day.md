@@ -36,7 +36,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - The transcript runs from opening Mother's Day greetings through the closing prayer ("Amen") and appears complete, but the line-by-line transcription is choppy and several phrases are garbled. Garbled spots are flagged below rather than corrected.
 - The speaker refers to "this series" (he will "come back to" a mother's love for her husband), but no series name is given.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Kings 3:16-27** — The two harlots and the disputed living child; Solomon's judgment ("Divide the living child in two"). The true mother's natural love is exposed when she would rather give up her child than see him killed. Used to show that natural affection persists even in fallen women — and mirrored against mothers who say "kill him" (linked by the speaker to abortion).
 - **2 Timothy 3:1-3** — "In the last days difficult times will come…" with the character list including the unloving one; verse 3's "unloving" (KJV: "without natural affection"). The hinge between natural and spiritual affection.
@@ -53,7 +54,9 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - **Acts 9 (Tabitha/Dorcas)** — A disciple "doing good and helping the poor," who died, and after whom Peter was shown the robes and clothing she had made. Cited as an example of a working spiritual woman.
 - **The three Marys at the cross** — Alluded to without a verse citation. The speaker says at least two of them were mothers (one was the Lord's mother), and that they were different women — different mothers — when they left that cross.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: Mother's Day greetings (personal remarks)
   - Acknowledgments of the youngest mother (Anna Maria — the speaker is unsure), the oldest mother (Martha, who "kicked Wendy right out to the side"), and the most prolific mother (Holly) (personal illustration)
@@ -130,7 +133,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
   - Thanks for "the difference that the cross has made in our lives as men and women and fathers and mothers"; blessing on homes
   - Prayer that children who still have their mothers present "rise up and bless them for the role in our lives" — "Receive our thanks in Jesus' name. Amen"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Natural affection** — The affection "just built in": what a woman should have for her child, even a father for a child, even children for their parents (cf. 2 Timothy 3:3, KJV "without natural affection" / "unloving"). Even the harlots of 1 Kings 3 possessed it. The speaker explicitly sets it aside: "for the rest of this message now, we will not be talking about natural affections… We're going to go beyond that."
 - **Spiritual mother** — A mother whose heart "has to be born again, changed": the Spirit of God has come in, the Word of God has become her food, Christ has become Lord — the result of standing at the foot of the cross. She has *spiritual* affections for her children, which "does not come natural" but must be learned.
@@ -139,7 +143,8 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - **Passing it on (doctrine)** — The chain of teaching: the apostle's revelation to Titus, "and you've got to pass it on to them, and they've got to pass it on to one another." Sound doctrine yields "things fitting for sound doctrine" in daily life; when that is not the pattern of a life, "the word of God is dishonored."
 - **The mother's sphere** — The home as "a sphere that God appointed": the keeper and guardian of the home, worker at home, watching over household affairs, caring for household affairs.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Every mother must first stand at the foot of the cross: her heart must be born again and changed; Christ must become Lord and the Word of God must become her food.
 - Do not kill children (abortion) and do not abandon children for the sake of lifestyle — a nicer car, house, standard of living, nails, hair. (Exception honored in the sermon: a mother who must work to put food on the table earns respect, not censure.)
@@ -151,13 +156,16 @@ Motherhood is a high and lofty calling from God: every mother has natural affect
 - Do not be idle: work, keep the home and children clean, be "on duty" in the home — her labor plants "seeds of happiness."
 - Children: rise up and bless your mothers.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Just because you begin badly doesn't mean you have to end up badly."
 - "Every mother to be a spiritual mother must stand at the foot of the cross."
 - "Spiritual love does not come natural. It's got to be learned."
 - "No one lives without soul nourishment… You can exist. You can't live."
 - "No idle mother is a spiritual mother."
+
+///
 
 
 ---

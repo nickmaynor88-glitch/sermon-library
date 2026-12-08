@@ -22,7 +22,8 @@ source_file: The Truth About Thanksgiving.md
 
 Transcript notes: the speaker is not named anywhere in the transcript, so the speaker field is a placeholder. The text is a verbatim auto-transcription (fragmented, one-phrase-per-line), but it runs from the opening greeting through the closing prayer and appears complete.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Luke 17:11-19** — the first text; the story of the ten lepers. Ten leprous men cry, "Jesus, Master, have mercy on us" (v.13); Jesus tells them to show themselves to the priest and they are cleansed as they go (v.14); one — a Samaritan — returns, glorifying God with a loud voice, falling at His feet and giving thanks (v.15); Jesus asks, "Were there not ten cleansed?… Where are the nine?" (v.17); to the one who returned, "Your faith has made you well" (v.19).
 - **Ephesians 5:20** — the second text and focal command of the sermon: "always giving thanks… for all things," placed "right in the middle of life."
@@ -41,7 +42,9 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - **Romans 10:13** — "Whosoever shall call upon the name of the Lord shall be saved"; the speaker's favorite verse and the text of his own conversion.
 - **Philippians 4:8** — "whatever is true, honorable, right, pure, lovely, of good repute… anything of excellence or worthy of praise, dwell on these things"; used as the call to get the mind right.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Thanksgiving is truth-based, not circumstance-based**
   - Emotions and happiness are "governed by the circumstances of our lives"; we pay our emotions more than we should
@@ -130,7 +133,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
     - Thankfulness for the cross and the gift of sins forgiven
     - Let the holiday season be one of thanksgiving: display it by sending gifts to one another, calling and inviting each other over, and doing good for a neighbor — perhaps someone down the road who is sick or has no family or friends
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Truth-based thanksgiving** — Thanksgiving that is not dependent upon the circumstances of life. Emotions and happiness are governed by circumstances, but thanksgiving rests on truth.
 - **The second blessing (Luke 17:19)** — The one returning leper received something the other nine did not: "Your faith has made you well." The speaker suggests this is the blessing of sins forgiven, beyond the physical cleansing the nine received ("They were cleansed from their leprosy… [but] they were not cleansed from their sins").
@@ -138,7 +142,8 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - **Unthankful = ungodly** — The speaker's equation: "You simply can't be godly and unthankful"; unthankful people are ungodly people. Ingratitude, joylessness, murmuring, discontent, and worry are ungodly dispositions coming out of an unthankful heart.
 - **Forgetting as the root problem** — We are not commanded to be thankful because we are thankful, but because we forget; thanksgiving is a call to remember.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Treat every breath, every meal, and every ordinary convenience (electricity, running water, coffee) as a reason to give thanks.
 - Make thanksgiving a disciplined habit rather than a holiday emotion: remember God at the coffee pot in the morning and at the light switch and faucet.
@@ -147,13 +152,16 @@ Transcript notes: the speaker is not named anywhere in the transcript, so the sp
 - Use the days before Thanksgiving Day to allow the Word of God to reshape your thinking, so that what you experience on Thanksgiving Day shapes your life for the next 365 days.
 - Display thanksgiving practically through the holiday season: sending gifts, calling and inviting one another, and doing good for a neighbor — especially the sick and those with no family or friends.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Thanksgiving is not, should not, be dependent upon the circumstances of my life. It's truth-based."
 - "They were cleansed from their leprosy. But could I suggest in verse 19? They were not cleansed from their sins."
 - "You simply can't be godly and unthankful… unthankful people are ungodly people. It's just that simple."
 - "We're not told to be thankful because we are; we are told to be thankful because we forget."
 - "The Lord has not dealt with me according to my sins… the Lord has never given me what I deserve."
+
+///
 
 
 ---

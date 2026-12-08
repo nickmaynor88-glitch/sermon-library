@@ -32,7 +32,8 @@ Notes on the transcript:
 - Two references point outside this transcript and are not contained in it: Kevin's story (a man who comes to an office) and the "sidewalk at the clinic" examples from earlier teaching.
 - The speaker is not named within the transcript itself; "David" comes from the filename.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 7:11** — The anchor text: "If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!" Used to frame the whole message — evil people can still give good gifts, so God's gracious vision for evil-capable people makes sense.
 - **John 8:44 (alluded, not named)** — The speaker contrasts Jesus' words to the religious leaders ("You're of your father the devil"; "He's been lying from the beginning") with His forward description of the crowds and disciples as "being evil."
@@ -46,7 +47,9 @@ Notes on the transcript:
 - **John 21:15–17** — Cited as John 21 verse 15: after breakfast, three times "Simon, son of John, do you love me?"; "Tend my lambs / Shepherd my sheep / Tend my sheep."
 - **Alluded imagery: wolves in sheep's clothing** — The speaker's metaphor ("this cloak… wolves and sheep's clothing") for evil covered by good works; no verse cited (cf. Matthew 7:15).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **I. Opening: Matthew 7:11 and the mystery of evil people doing good**
   - Context: Jesus speaking to massive crowds who want to be healed, sit, listen, and learn — among them the twelve who would become apostles.
@@ -108,7 +111,8 @@ Notes on the transcript:
   - The speaker's rendering of Jesus' words: "I kept My vision, My gracious vision. I prayed for you."
   - Closing: "May we pray for each other more so."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Gracious vision** — The sermon's central concept: seeing weak, failing people the way Jesus sees them — obedient, loving, appointed to bear fruit — and praying for them, rather than judging them by their failures.
 - **"Being evil" (Matthew 7:11)** — The speaker's anchor category: people who carry real evil within them yet can still give good gifts; the mystery of how evil people do good things.
@@ -118,7 +122,8 @@ Notes on the transcript:
 - **Learned evil / chains** — The speaker's phrasing for sin one lets linger, justifies, and learns, until "you are in chains."
 - **Anger and righteousness** — "The word of God says" anger "does not accomplish the righteousness of God" (alluded; the passage is not named in the transcript).
 
-## Practical Application
+/// details | Practical Application
+
 
 - When you sense someone's weakness or failure — at work, in the church — choose a gracious vision for them as Jesus had for His disciples, and pray for them (as Kevin practices for the man at the office).
 - Be tender and gracious with the young in the Lord, and with the older, more mature ones too.
@@ -127,13 +132,16 @@ Notes on the transcript:
 - In irritating moments — a coworker, a child who forgot again — remember "lo, I am with you always."
 - "May we pray for each other more so" — pray for one another more.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "How is it that in God's universe people who are evil can do good things?"
 - "I was reminded of… how patient the Lord has been with me. How slowly I have been growing."
 - "How did He put up with them, and we struggle to put up with each other?"
 - "I kept My vision, My gracious vision. I prayed for you." (the speaker's interpretive rendering of Jesus' charge to Peter)
 - "May we pray for each other more so."
+
+///
 
 
 ---

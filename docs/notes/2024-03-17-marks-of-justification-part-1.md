@@ -30,7 +30,8 @@ Notes on the transcript:
 - The transcript is an automatic transcription with fragmented lines and garbles; quotes below preserve the transcript's wording as spoken.
 - A man named Nathan is mentioned as putting the congregation's definition of justification "on the board."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Exodus 12:37-38** — 600,000 men on foot aside from children went out of Egypt; "a mixed multitude went up with them." Used as a picture of people who join with God's people outwardly without being true Israelites.
 - **John 8:31** — Alluded to ("you are truly my disciples"): the line between mere believers and true disciples/true believers.
@@ -62,7 +63,9 @@ Notes on the transcript:
 
 Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) and "When I Survey the Wondrous Cross" (lyrics garbled in transcript). John Wesley and the early Methodists are mentioned regarding the erroneous idea of sinless perfection.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction — the purpose of the series**
   - The question: "Is there the reality of salvation? Is there the possession of Christ or simply a profession of Christ?"
@@ -142,7 +145,8 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
   - Means: apply the Word, spend more time in the Word, lay lives on the altar, yield to the Spirit.
   - Closing prayer: for humble eyes to see sin to confess and forsake, putting off the old man, and for greater obedience to the Word of God.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Justification (the congregation's working definition)** — "For justification to happen, a sinner must hear the voice of God through the Word of God, having been convicted by the Spirit of God, to believe in the Son of God, and confess Jesus Christ as Lord." Called simple, not profound; built up from Hebrews 3:15, Romans 10:17, John 16:8, and Romans 10:9.
 - **Easy believism** — the view the series seeks to "refute and expose": that a simple profession of faith is all that is necessary for salvation.
@@ -157,7 +161,8 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
 - **Degrees of fruitfulness** — believers marked by 30, 60, 100 (alluding to the fruit-bearing parable); the marks vary in degree but must be present.
 - **Sinless perfection (rejected)** — attributed to John Wesley and the early Methodists as erroneous teaching: the idea one could reach a point of being sinless (though not sinning).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself first: "Is there the reality of salvation? Is there the possession of Christ or simply a profession of Christ?" Do the marks of justification appear etched upon your soul — and do others see them? Be "brutally ruthless" about the answer.
 - Take the pressure off yourself regarding others' salvation: "Salvation is of the Lord. Being born again is a work of the Spirit of God." Speak the Word to professed believers in love, so it stirs them to examine themselves — not "coming down hard upon them."
@@ -169,13 +174,16 @@ Hymns quoted (not Scripture): "And Can It Be" ( lyrics garbled in transcript) an
 - Ask for growth: refuse to be a "thirty believer"; bear more fruit; let the marks grow deeper — by spending more time in the Word, laying lives on the altar, and yielding to the Spirit.
 - Remember the stakes of disobedience: love for Christ is proved by obedience; walking disobediently means we are not in love with Jesus Christ.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Salvation is of the Lord. Being born again is a work of the Spirit of God. And only the Lord knows those that are His."
 - "In any and every church, there will always be a mixed multitude... those who are not true believers."
 - "No one gets saved in one piece... salvation begins in a heart that has come apart."
 - "Where there is no obedience to Jesus Christ, there is no salvation. It's just that simple. To believe is to obey."
 - "Do I see these marks of justification etched upon my soul? Do others see them? And I need to be ruthless about this, just brutally ruthless about this."
+
+///
 
 
 ---

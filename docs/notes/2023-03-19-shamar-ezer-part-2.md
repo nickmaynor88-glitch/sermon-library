@@ -31,7 +31,8 @@ source_file: Shamar & Ezer — Part 2.md
 
 *Transcript note:* this is an auto-generated transcript with many speech-to-text artifacts (e.g. "the word cheaper" for shamar, "teeter rise" for "the same way," garbled Timothy citation). Title, date, and speaker are taken from the filename; the transcript itself states no title, date, or speaker name. Completeness: the message runs from a review of Genesis 1–2 through a closing prayer and appears complete, though some passages are garbled.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Genesis 1:26-27** — "Let us make man in our image"; man created to bear God's image, male and female to reflect God's glory and likeness, together to rule over fish, birds, cattle, the earth, and every creeping thing.
 - **Genesis 1:22, 28 (alluded)** — "be fruitful multiply fill rule together" cited as the shared charge of man and woman.
@@ -54,7 +55,9 @@ source_file: Shamar & Ezer — Part 2.md
 - **Proverbs 31 (alluded)** — the Proverbs 31 woman listed among biblical women who are "all in relationship."
 - **Unreferenced verse quoted** — "my gentleness makes me great" (speaker says "I love this verse" but gives no reference; transcript does not identify it).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Genesis 1: equality before God**
   - Man and woman stand before God with "perfect equality," equally reflecting His image (Gen 1:26-27).
@@ -107,7 +110,8 @@ source_file: Shamar & Ezer — Part 2.md
   - Warning: forsake the role — "be a wimp, be a coward, step backwards, let your wife step forward… and you will sign the death warrant for your marriage, for your family."
   - Prayer: courage and strength to step forward as men; marriages and children different from the world "unless we learn to be shamars, keepers."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Shamar (Hebrew)** — "to cultivate… and to keep" (Gen 2:15); the keeper: keeper of the image, of the domain, of the oracles of God, of spiritual direction, of the household.
 - **Ezer (Hebrew)** — "helper suitable for him" (Gen 2:18); the god-given role of the woman, fulfilled in relationship to a man.
@@ -118,7 +122,8 @@ source_file: Shamar & Ezer — Part 2.md
 - **Suppressing the truth (Romans 1)** — rejecting God's design for masculinity and femininity leads to God's giving-over and wrath; "it all goes back to creation."
 - **Dependence vs. independence** — God envisions Adam dependent on "every word that proceeds from the mouth of God," not an independent life doing as he pleases; likewise the helper role is relational, not autonomous.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Every man should meet the qualifications of an elder: manage his own household well, keep his children in order with all dignity (1 Tim 3).
 - Men: know and study the oracles of God; set spiritual direction for wife and children; pass the oracles on — at home if never at a podium.
@@ -130,7 +135,8 @@ source_file: Shamar & Ezer — Part 2.md
 - Keepers protect the souls of wives, daughters, and sons; be sober and vigilant against spiritual danger (protection/provision treated as next steps).
 - Practice keeperhood deliberately: "let's practice and let's get good at it" — otherwise "you're never going to be able to be much profit in the church."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 *Quotes are from an auto-generated transcript; obvious transcription artifacts were minimally corrected, wording otherwise preserved.*
 
@@ -139,6 +145,8 @@ source_file: Shamar & Ezer — Part 2.md
 - "When a man is fulfilling his responsibility, she is lifted up… because of the nourishing and the cherishing that he gives her."
 - "What's one of the biggest problems with the church today? The pulpit is filled with men who know absolutely nothing about keeping their households."
 - "Let your wife step forward and deal with the difficulties of life, and you will sign the death warrant for your marriage, for your family."
+
+///
 
 
 ---

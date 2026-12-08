@@ -51,6 +51,20 @@ status: draft
 ---
 ```
 
+## Collapsible sections
+
+Every `##` section in a note is automatically wrapped in a collapsible
+block at build time (source notes are never modified). The title/theme
+summary above the first `##` heading stays visible; each section becomes
+a click-to-expand block named after its heading. A right-aligned
+"Expand all / Collapse all" button appears on notes with 2+ collapsible
+sections, and collapsed content opens automatically when printing.
+Search indexes everything, collapsed or not.
+
+To change which sections start expanded, edit `DEFAULT_OPEN_SECTIONS`
+at the top of `build_site.py` (section names, lowercase, e.g.
+`{"main outline", "practical application"}`).
+
 ## Metadata cleanup (done automatically at build time)
 
 - Speaker name variants (`Ron (name from filename…)`, `Ron Locklear`) are

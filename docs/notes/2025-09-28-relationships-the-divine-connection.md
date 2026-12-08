@@ -23,7 +23,8 @@ source_file: Relationships - The Divine Connection.md
 # Relationships: The Divine Connection
 A call to view relationships through the eyes of Christ—recognizing that our connections are not mere human interactions but divine purposes rooted in God's design, defining who we are and how we grow.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 - **Revelation 3:17** — The Laodicean church's self-deceived wealth; contrast between physical richness and spiritual poverty.
 - **Romans 7** — Paul's cry of the wretched man; recognizing our inability to bring anything to a right relationship with God.
 - **Luke 16** — The rich man and Lazarus; a representative picture of those in the church who are rich in this world but spiritually destitute.
@@ -31,7 +32,9 @@ A call to view relationships through the eyes of Christ—recognizing that our c
 - **1 Samuel 18:1** — Jonathan's soul knit to David's soul; an example of deep spiritual connection beyond physical or shared-interest bonds.
 - **1 Samuel 25** — Nabal and Abigail; a sad example of a broken relationship where Abigail had to take a different path to save her household.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 - **Relationships define who we are**
   - What we are is not seen in what we do but in our relationships
   - Our real self is reflected in the image of God through our connections with others
@@ -76,13 +79,15 @@ A call to view relationships through the eyes of Christ—recognizing that our c
   - We are to invest ourselves in others and love them as Christ loved us
   - Christ gives us eye salve to see, covering for our nakedness, and teaches us to bind hearts together
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 - **Relationship** — Not mere human interaction (which animals also have), but a divine, spiritual, moral, and purposeful connection rooted in God's design and Word.
 - **Spiritual connection** — A soul-level bond (like Jonathan and David) that transcends physical or circumstantial ties.
 - **The "even as" principle** — Love patterned after Christ's love for us; the standard and measure for all Christian relationships.
 - **Wealth-blindness** — The Laodicean condition of being materially rich while spiritually poor, blind, and naked.
 
-## Practical Application
+/// details | Practical Application
+
 - Examine your relationships through the lens of Christ's eyes—not as mere interactions but as divine purposes.
 - Ask: "Is my love for others reflecting Christ's love for me?" Let "even as I have loved you" be the covering and standard for every relationship.
 - Look in the mirror: what "junk" are you bringing into your relationships?
@@ -92,13 +97,16 @@ A call to view relationships through the eyes of Christ—recognizing that our c
 - If you are disillusioned by relationships, recognize it as ignorance of your own soul, not naivety about others.
 - Withdrawal from relationships (stopping calls, visits, invitations) reveals emptiness—address it.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 - "What we are is not seen in what we do. It's seen in relationship. That's where my heart is seen."
 - "They make us, or break us. They stretch us, or as a result of lack, we shrivel up."
 - "God is really asking, what's your relationship with me like? Are you broken? Are you humble?"
 - "No relationship should be abandoned."
 - "If we're surprised by all of this, we were naive at the best."
 - "We bring junk into every relationship."
+
+///
 
 
 ---

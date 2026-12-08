@@ -30,7 +30,8 @@ Context notes:
 - Speaker is "Ron" (surname not stated in the transcript). Church: Pembroke Family Fellowship (named in the opening).
 - The transcript appears complete from opening through closing prayer, with some garbled spots flagged in "Transcript Notes" at the end.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Isaiah 49:15** — "Can a woman forget her nursing child…?" The prophet's question implies it should never happen; "even these may forget" — it is possible for a mother to forget, but God answers, "I won't forget you."
 - **Psalm 27:9-10** — Cited by the speaker as "Psalm 27 verse 9" (his quotation extends into verse 10): "Don't hide your face from me… For my father and my mother have forsaken me, but the Lord will take me up." Used to picture a world where children are forsaken by parents, yet God never forsakes.
@@ -41,7 +42,9 @@ Context notes:
 - **Quoted but not named** — "Children, obey your mothers and your fathers… the first commandment with promise that it may be well with you and that you will live long on the earth" (words of the fifth commandment; cf. Ephesians 6:1-3).
 - **Alluded to, not named** — The wedding at Cana ("They've run out of wine, son"), where Jesus took his mother's request as an occasion to turn water into wine (cf. John 2).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — Mother's Day at Pembroke Family Fellowship
   - Mothers are asked to stand and are honored; "you are certainly the stars today"
@@ -88,7 +91,8 @@ Context notes:
   - Charge: think of your mothers every single day, not only one day a year; be "like Hannah," "like Mary," like "great mothers of old who have brought up great children for God"
   - Closing prayer: thanks for the day and for mothers; that mothers would think of each child's destiny every day and moment of the year; that children would do all they can to make the day special
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sacred calling of motherhood** — "A high and lofty and sacred calling" God has given every mother; a woman fulfills it by giving herself to motherhood, and forfeits its sacred character by abandoning her offspring to the entire care of others.
 - **Children as gift** — Not every woman receives a child; when God opens the womb and places a child there, that child is a gift of the Lord (from 1 Samuel 1).
@@ -100,7 +104,8 @@ Context notes:
 - **"A society of orphans"** — The speaker's phrase for a world where many children are forsaken by father and mother, yet "the Lord will take me up" — there is one who will never forsake.
 - **Provision** — Concrete arrangements made for the care of aging parents, following Jesus' example at the cross (entrusting his mother to the beloved disciple).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Mothers: hear "Take this child and nurse him for me" as God's personal word — bring the child up, train, protect, and shape the soul of the child for the Lord.
 - Mothers: do not abandon children to the care of others for the sake of more — a better house, a better car; the unnamed writer's indictment as read by the speaker.
@@ -111,7 +116,8 @@ Context notes:
 - Everyone: do not limit honor to Mother's Day — think about your mothers every single day of the year; mothers, think about your children's destiny every day and moment of the year.
 - Those whose mothers have died: the speaker's "too late" is a personal illustration meant to press present honor — not a doctrinal statement.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "What a high and lofty and sacred calling God has given you."
 - "A woman forfeits all claim to the sacred character of a mother if she abandons her offspring to the entire care of others." (quoting an unnamed writer — "someone wrote these words")
@@ -119,7 +125,8 @@ Context notes:
 - "Jesus saw his mother, and he thought about her."
 - "I wish I thought more about what my mother did for me and the great debt that I owed her before she was gone. Too late for me." (personal illustration; lightly reassembled from the transcript's fragmented lines)
 
-## Transcript Notes (fidelity flags)
+/// details | Transcript Notes (fidelity flags)
+
 
 - The transcript is an apparent automatic transcription and contains garbles that were NOT silently corrected:
   - 1 Samuel 1:10 is quoted with "and not forgive me" where the printed text reads "and will not forget me."
@@ -129,6 +136,8 @@ Context notes:
   - The speaker's rendering of Exodus 2:9 includes his own interpolation ("The hand of God is at work… the sovereign hand of God"), which is commentary, not Scripture text.
 - The writer quoted on the sacred character of motherhood ("A woman forfeits all claim…") is never attributed in the transcript; the speaker says only "someone wrote these words."
 - Ephesians 6:1-3 and John 2 (Cana) are quoted/alluded to by the speaker without naming the book or chapter; references above are marked accordingly.
+
+///
 
 
 ---

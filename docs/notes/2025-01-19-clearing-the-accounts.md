@@ -21,7 +21,8 @@ Core message: God's love clears the sinner's account — sins are blotted out an
 
 *Transcript notes:* The speaker's name ("Ron") comes from the filename; he is not named in the transcript itself. The date is inferred from the filename and his own references ("It's January the 19th," moving into 2025). The transcript appears machine-generated with heavy one-phrase-per-line fragmentation; a few passages are garbled (noted where relevant). Quotes below are stitched from consecutive transcript lines, with ellipses marking omitted repetition.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 13:5** — The anchor text (also cited generally as "1 Corinthians 13"; the congregation sang the message title from this verse). Love "does not take into account a wrong suffered." Speaker's survey of translations: NIV "keeps no record of wrongs"; Darby "does not impute evil"; RSV "is not irritable or resentful"; Authorized (KJV) "thinketh no evil." He also paraphrases it as "love covers a multitude of sins. Love clears the account."
 - **2 Samuel 12** — David's tragic fall as a "great story" of forgiveness; God dealt with it.
@@ -45,7 +46,9 @@ Alluded to (references not stated by the speaker):
 - **The Lord's Prayer (Luke 11:2–4 / Matthew 6:12)** — "Forgive me my sins as I forgive those who sin against me," quoted from the parable's application.
 - **The cup of the new covenant (Luke 22:20 / Matthew 26:28)** — "That cup of a new covenant… for the forgiveness of sins."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **I. The anchor text: 1 Corinthians 13:5 — love keeps no record of wrongs**
   - Translation survey: NIV "keeps no record of wrongs"; Darby "does not impute evil"; RSV "is not irritable or resentful"; KJV "thinketh no evil."
@@ -92,7 +95,8 @@ Alluded to (references not stated by the speaker):
     - Doing so, "we'll catch the meaning of the cross of Calvary, the shedding of the blood for the forgiveness of sins."
     - Closing prayer thanks God for the stories of forgiveness, asks to celebrate and "invite others to the feast," and echoes Paul's exhortation to be kind, tenderhearted, and forgiving as God for Christ's sake forgave us (Ephesians 4:32, alluded).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Clearing the account** — The sermon's title image, drawn from 1 Corinthians 13:5: love does not keep a record of wrongs. Upward, it is God blotting out the believer's sins ("I will remember no more"); outward, it is releasing the ledger of others' offenses against us.
 - **"The stuff of life"** — The speaker's phrase for the inescapable reality of sin in daily existence: "You can't move, you can't exist, you can't think… every time our mouths open," words laced with evil, impatience, or lack of grace come out and wound.
@@ -101,7 +105,8 @@ Alluded to (references not stated by the speaker):
 - **Justification (in the Luke 18 context)** — "I justified him. I cleared his account." The believer's sins — "not in part but the whole" — are nailed to the cross; God sees them no more, and the enemy's accusations are answered with "that account has been settled."
 - **A kingdom founded on forgiveness (Matthew 18)** — No standing before God except as a repentant sinner who is washed, cleansed, and forgiven; therefore an unforgiving heart disqualifies one from the kingdom ("not my kingdom").
 
-## Practical Application
+/// details | Practical Application
+
 
 - Write your sins down specifically, call them sin ("You've got to call it sin, because it is"), and lay the account before the Lord before the sun goes down — ask forgiveness and trust Him to blot it out.
 - Stop keeping the other person's ledger: don't carry 20-year (or 40-year) records of wrongs done to you; clear those accounts as God in Christ has cleared yours.
@@ -111,13 +116,16 @@ Alluded to (references not stated by the speaker):
 - Let every story of forgiveness end where Luke 7 ends: broken and undone at Jesus' feet, worshipping — "that's where every single one of these stories should take us."
 - Pray for those overcome by sin — that God would bring them to their senses before it's too late — holding it as "no promises" but still praying it.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "We're not good at keeping our own accounts. We don't write down what we've done nearly enough."
 - "You've got to call it sin. Because it is."
 - "Every place he was wounded by sin, in every place God was making him a man of God. All sin was trying to push him down, but God was picking him up."
 - "My sins — not in part but the whole — nailed to the cross. God sees them no more."
 - "Me broken, undone, falling at the feet of Jesus, tears running down my cheek and worshipping Him — that's where every single one of these stories should take us."
+
+///
 
 
 ---

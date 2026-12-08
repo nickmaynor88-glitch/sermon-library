@@ -25,7 +25,8 @@ From the Lord's Supper table (the loaf and cup left upon the table so the Word c
 
 Note on the source: this is a fragmented automatic transcription (many one- or two-word lines), and a few passages are garbled or ambiguous (e.g., a reference to "the letter to the Laodicean church" appears mid-stream during the Romans 3 section; the closing words "to God to may start with" are unclear). Where the transcript is unclear, it is flagged below rather than filled in.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Genesis 1:26** — "Let us make man in our image according to our likeness"; man's solemn responsibility of bearing the image of God; words that "should strike us and bewilder us."
 - **Genesis 1:27** — "God created man in his own image"; male and female distinctions, "still powerful in our lives, in our church, in our theology."
@@ -70,7 +71,9 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - **Words of institution (alluded to, at the table)** — "This is my body that is broken for you" (cf. Luke 22:19; 1 Corinthians 11:24).
 - **Broad road (alluded to, in the closing prayer)** — "A world chock-a-block full still of sinners on the broad road of destruction" (cf. Matthew 7:13).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: the Lord's Supper table
   - The loaf and cup are left upon the table "because we want to hear the word of God with those emblems pressing upon our hearts."
@@ -138,7 +141,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
   - Eyes opened to the "wonderful apparel" laid out for us — all the fruits of the Spirit, to be dressed in, to walk in, to live in.
   - For the glory of the Son and testimony in a world "chock-a-block full still of sinners on the broad road of destruction" — that they might see these things in us and glorify God in heaven. (Transcript's final words are garbled: "to God to may start with.")
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Shamar (Hebrew)** — "keeper" (Genesis 2:15); man's designed role as keeper of the garden — a vice-warrior who rules and exercises authority on behalf of God, vitally connected with keeping the word of God.
 - **Ezer (Hebrew)** — "helper" (Eve's role); the woman's design of submitting and placing herself under godly masculinity. (No verse citation given by the speaker.)
@@ -155,7 +159,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - **Unfolding beauty / the hidden person of the heart** — 1 Peter 3:3-4 (NIV); the wife's adornment is not external beauty but the imperishable inner quality that unfolds as a result of obedience to the word of God.
 - **Strength and beauty** — the two words the speaker "hung" on masculinity and femininity respectively.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Let the verses come to you "from the printed page afresh," and ponder your life in light of every word in the scriptures.
 - Nothing should interfere with your study of, imitation of, and knowledge of Christ — ask "Am I learning Christ? Am I hearing Christ?"
@@ -170,7 +175,8 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - Books and self-help help only insofar as they illuminate the powerful work of the word of God through the Spirit of God in your life.
 - Take the loaf and the cup seriously week after week — let them tenderize your hearts.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "All have sinned. That's me. That's my life. That's my nature."
 - "We've got solid roots in the word of God."
@@ -183,12 +189,15 @@ Note on the source: this is a fragmented automatic transcription (many one- or t
 - "He lavishes all of these graces. He lavishes them upon us."
 - "If this loaf and this cup does not tenderize our hearts week after week, there is no hope for us."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript is a fragmented auto-transcription (many lines of one or two words); wording above preserves the speaker's phrasing where quoted, with only punctuation and capitalization normalized.
 - No title, series name, or full speaker name is given; the file name supplies the date (10.22.23) and the speaker's first name (Ron). "Mel" appears once as an apparent address or transcription artifact, and "Scott" once ("I'll go with the NIV here Scott").
 - One passage is contextually garbled: "the letter to the Laodicean church" is introduced during the Romans 3 discussion (the speaker seems to be moving to a point about self-deception, cf. Revelation 3, but the transcript does not make the connection cleanly).
 - The transcript ends with the closing prayer followed by three unclear final lines ("to God to may start with"), suggesting the recording or transcription ends abruptly.
+
+///
 
 
 ---

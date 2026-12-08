@@ -22,7 +22,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 
 **Main theme:** From Titus 2:11–14, the grace of God appeared in the person of Jesus Christ to bring salvation, remains with His people as a teacher (through the Holy Spirit) training them to renounce ungodliness and live self-controlled, upright, and godly lives, and fixes their hope on the blessed appearing of Christ, who gave Himself to redeem and purify a people zealous for good works.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Titus 2:11** — The primary text, read and expounded: "For the grace of God has appeared, bringing salvation for all people." Basis for point 1 (grace brings salvation).
 - **Titus 2:12** — "training us to renounce ungodliness and worldly passions and to live self-controlled, upright and godly lives in the present age." Basis for point 2 (grace trains us).
@@ -35,7 +36,9 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - **The Law of Moses (Exodus through Deuteronomy)** — Alluded to as "the law" by which Israel, and all who joined Israel, were to live from the Exodus onward.
 - **The Lord's Supper ("the emblems," "the bread and the wine")** — Alluded to in the closing reflection; no institution passage cited.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### Introduction — Grace: "the greatest word in the scriptures"
 
@@ -102,7 +105,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
   - It ought also to invoke "a sense of our unworthiness" and the need to forsake the world and live self-controlled, upright, and godly lives, looking for Him to appear and to purify a people zealous for good works.
 - Close: "So I hope that's helpful. Start thinking about the subject of grace."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Grace** — "God's unmerited favor and supernatural enablement and empowerment for salvation and for daily sanctification" (modern Webster definition, quoted by the speaker). Unmerited: nothing earned; given out of the goodness of His heart and His vast favor.
 - **"Grace is love on display"** — quoted from another writer: grace is probably the greatest word in the scriptures, even greater than love, because God displays Himself and all that is in His heart in the word grace. Any human attempt to fully define grace falls short.
@@ -113,7 +117,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - **Self-controlled** — taking control of the impulses of the flesh.
 - **Spirit of Grace** — the speaker's designation for the Holy Spirit: the Helper promised in John 14 who teaches all things and empowers sanctification.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Learn to call your failures sin, and renounce them specifically: anger, jealousy, bitterness, pride, arrogance, foul language, unjust business practices, disobedience to parents, hatred.
 - Turn from worldly passions: the passion to become rich, to be beautiful/admired by the world, sexual desires outside of marriage, and building your own kingdom.
@@ -122,7 +127,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - Keep the blessed hope in view: the goal is to become like Christ; serve Him well so that when He calls you up it is "not with shame, but with joy."
 - Reflect on grace at the Lord's Supper: let the emblems invoke thanksgiving and wonder — and also a sense of unworthiness and a commitment to forsake the world and live godly while looking for His appearing.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Grace in simple terms is God's unmerited favor and supernatural enablement and empowerment for salvation and for daily sanctification."
 - "The grace of God is not satisfied with us remaining just as we are."
@@ -130,7 +136,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - "Our lives should be in contrast to this world. Not an imitation of this world."
 - "He's coming to call his own. We want to be like him. That should be the goal."
 
-## Transcript Notes & Gaps
+/// details | Transcript Notes & Gaps
+
 
 - No explicit title, speaker, or date is stated in the transcript. The title is inferred from the content (a message on grace centered on Titus 2:11–14); the speaker ("Brian") and date ("01.07.24," read as 2024-01-07) come from the filename. The remark "we've just celebrated" (Christmas time) is consistent with an early-January date.
 - The speaker cites "Galatians 3.20"; the quoted wording ("the law was our guardian until Christ came, in order that we might be justified by faith") matches Galatians 3:24 in common translations.
@@ -139,6 +146,8 @@ No explicit title, speaker, or date is stated in the transcript; the title above
 - The list of things to renounce includes "forgiveness" immediately after "hatred" — likely a transcription artifact (possibly "unforgiveness"); recorded as spoken rather than corrected.
 - The speaker references a prior message not included in this transcript: "consecration" was "the word given to us last week," and "expectation" was "the third point… shared with last week."
 - The transcript appears to be an auto-generated talk transcript with repetition and filler; some sentences are incomplete. It is nonetheless one continuous message and runs complete through the close.
+
+///
 
 
 ---

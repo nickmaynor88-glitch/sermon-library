@@ -42,7 +42,8 @@ No title was stated in the transcript; the speaker is identified only as "Ron" (
 
 *Transcript notes:* the transcript runs from the opening remarks through the closing prayer and appears complete; it ends with a long run of repeated "Thank you" lines (likely a transcription artifact of the closing moment). It appears to be auto-transcribed, with fragmented lines in places. The speaker's wife is named as Wendy, and his brother-in-law as Brian Maynard. The church location is not stated; he applies Isaiah 61's comfort to those who mourn "in Pembroke," and mentions mourners "from Canada, from...Taiwan, from England." Several passages are quoted without chapter-and-verse citations; standard references are supplied below and flagged as allusions so attribution stays honest.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by name in the sermon:
 
@@ -70,7 +71,9 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **Mark 8:35 / Matthew 16:25–26** — within the C.T. Studd poem he recites: "if you try to keep it, you'll lose it; if you give it to me, you'll save your life."
 - **Deuteronomy 31:6** (echo) — "Do not be afraid... don't be discouraged," quoted within his treatment of the Deuteronomy 31:8 text.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: a fleeting year, a fleeting life
   - The old year ends "in just less than 12 hours"; "these holidays come faster and faster and faster" — a reminder that life is so fleeting (Psalm 90:10 alluded)
@@ -128,7 +131,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
   - "For as often as you break this loaf and drink this cup, you proclaim the Lord's death until he comes" (1 Corinthians 11:26 alluded) — "that's what my life is all about... me being with him, me being changed into his likeness... until he does come"
   - Closing prayer: that God would call His children to remember "their failures, their sins, and what it cost you," to consecrate themselves anew, and to go into the future "with great expectations" — "first of all for your glory... for our blessing"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Consecration** — presenting "everything about you — your body, your soul, your mind, your heart... on the altar" to Christ; a biblical call to be repeated, not a one-time event ("I've done it before... and I need to do it again right now")
 - **Lamentation** — looking at the past "with a sense of sadness and sorrow," mindful that "we sin... ever so many ways": committed sins, neglected duties, and secret sins
@@ -139,7 +143,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - **The judgment seat of Christ** — the future account for "what we've done in the flesh... what we've spent our life on" (drawn from the *Schindler's List* illustration)
 - **God's plan vs. our plans** — "What I want to do is not... worth a hill of beans. It will end in disaster"; the desire for God's plan, found by consecration, replaces self-directed planning
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take an honest look at 2023 before setting new goals: resolutions, goals, aspirations — "how did we do?"
 - Choose a "New Year's text" to carry into the year (e.g., Deuteronomy 31:8)
@@ -151,7 +156,8 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - Consecrate your life afresh to Christ — "before this day is finished"
 - Live proclaiming the Lord's death until He comes, desiring "to be changed into his likeness"
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "What I want to do is not... worth a hill of beans. It will end in disaster... If you get what you want, you will be sorry for it. It will become bitter in your mouth."
 - "We're not weakened by waiting... We're strengthened by waiting on the Lord."
@@ -159,11 +165,14 @@ Alluded to or quoted without a citation given (text identified below; flagged so
 - "There's no way to come to the cross... and meet the Lord Jesus Christ as Lord and Savior and have our sins forgiven... and not come out different on the other side. No way."
 - "Only one life will soon be past; only what's done for Christ will last." (C.T. Studd, quoted by the speaker)
 
-## Source Notes
+/// details | Source Notes
+
 
 - The transcript contains no stated title; "Ron" is known only from the filename. The date (December 31, 2023) is established by the filename and the content ("as we say goodbye to 2023... say hello, Lord willing, to 2024"; "seven minutes past twelve on New Year's Eve 2023").
 - The speaker's location/church is not stated; Pembroke, Canada, Taiwan, and England are mentioned only as places where mourners (congregation members or readers) are located.
 - Quotations are reproduced as they appear in the (auto-transcribed) transcript, with ellipses marking elided filler or fragmented lines; no Scripture reference, definition, or application has been supplied that is not in the transcript, and all uncited passages are flagged as allusions above.
+
+///
 
 
 ---

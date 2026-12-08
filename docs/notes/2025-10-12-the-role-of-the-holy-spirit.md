@@ -20,7 +20,8 @@ Through Titus 3:4–6, the speaker presents salvation as "a divine encounter wit
 
 Notes on provenance: the transcript states no title, date, or speaker aloud. The title comes from the file name and the stated topic ("the role of the Holy Spirit in our lives"); the date comes from the file name (10.12.25); the speaker's name "Ron" is inferred from one line where he imagines the apostle Paul saying, "Ron, I've been watching you." The transcript appears complete (opening invitation through closing "amen"), though it is formatted as fragmented subtitle-style lines, becoming very fragmented in the second half.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Titus 3:5** — The primary passage. "He saved us… not on the basis of deeds which we have done in righteousness, but according to His mercy… by the washing of regeneration and renewing by the Holy Spirit." Salvation is by mercy, not works; the Spirit renews and regenerates.
 - **Titus 3:6** — "Whom He poured out upon us richly through Jesus Christ our Savior." The Spirit is poured out richly through the Son.
@@ -62,7 +63,9 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Bezalel and Ohaliab, the first people told of being filled with the Spirit — Exodus (Exodus 31:3 / 35:30), reference not stated.
 - Being kept from being thrown "into the lake of fire" — loose allusion to Revelation 20–21.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: the need for spiritual bread
   - "Man should not live by bread alone"; a life lived only on physical bread is "not a very good life." We need spiritual bread from heaven to feed our souls and teach us how to live.
@@ -131,7 +134,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Closing prayer
   - To be spiritual men, spiritual women, spiritual children reflecting that we have encountered the Lord Jesus Christ through the Spirit of the living God; being changed and transformed; glorifying the Savior; "richly blessed."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The forgotten member of the Trinity** — The speaker's phrase for the Holy Spirit: "We don't often speak of Him, but He's a member of the Trinity, just as God the Father, God the Son, and God the Holy Spirit."
 - **A divine encounter with the Holy Spirit** — The speaker's summary of Titus 3:4–6: the Spirit's work in taking the work of Christ and applying it to our lives and souls — convicting of sin, opening our eyes to our wretchedness, and drawing our eyes to Calvary.
@@ -149,7 +153,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - **Good vs. bad testimonies** — Testimonies rooted in the word of God (God's story of sin, forgiveness, repentance, and the finished work of Christ) are good; testimonies "that have nothing to do with the word of God" are bad.
 - **Second experience (rejected)** — The speaker's position that possession of the Spirit is not a second work of grace: "not a single verse in the Word of God to support any second experience with God."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Quiet your souls and pray, "Lord, I need to hear Your voice" — for sustaining the soul, keeping from sin, encouraging the heart, and helping you be a good father, husband, mother, or child.
 - Feed on spiritual bread, not only physical bread; come under the word of God, for "faith comes by hearing, hearing by the word of God."
@@ -165,7 +170,8 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - Expect fruit to grow over time — love, joy, peace, patience, kindness; it takes time, like a crop, not a 200-pound watermelon overnight.
 - Live so people recognize "why we've been with Jesus," glorifying the Savior and being richly blessed.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "You know, the Holy Spirit is known as that forgotten member of the Trinity. We don't often speak of him, but he's a member of the Trinity, just as God the Father, God the Son, and God the Holy Spirit."
 - "He's the one who does an incredible amount of work in taking the work of Christ and applying it to our lives, to our souls."
@@ -175,13 +181,16 @@ Quoted or alluded to without the reference stated aloud (identified here for con
 - "He wants us to become students. He's the great teacher… He's constantly going to be teaching us day by day."
 - "People begin to look at us and they begin to recognize why we've been with Jesus."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - Completeness: the transcript runs from the opening invitation ("And remember the Lord, have a time of fellowship…") through the closing prayer ending "amen," and appears complete. No sermon title, date, or speaker is stated aloud within it.
 - Title and date are taken from the file name; the speaker's name ("Ron") is inferred from a single line and should be confirmed.
 - The transcript is subtitle-style (one phrase per line) and becomes highly fragmented after roughly the midpoint; sentences above were reassembled from consecutive lines without adding content.
 - Two cited references appear to be slips ("1st John 4:24" and "2nd Timothy 2:9"); both are flagged where they occur rather than silently corrected.
 - Non-scriptural references kept out of the doctrine sections: the former church's preaching-to-the-gospel mandate, the "preaching to the goats" phrasing, Charlie Kirk's funeral (used as an illustration about true believers vs. being born again — the speaker's own application), the state-fair watermelon, the speaker's early days "in the mud," and the story of the speaker's earthly father.
+
+///
 
 
 ---

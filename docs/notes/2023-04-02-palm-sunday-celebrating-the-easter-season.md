@@ -28,7 +28,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 
 **Main theme:** Christmas and Easter are the greatest events in history, and believers must learn to celebrate them in ways that honor, worship, and exalt Christ — because the reality of these two holidays in the soul determines our eternity.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 14:5** — Cited on Christians who react to perverted holidays: one person regards one day above another, another regards every day alike; each must be fully convinced in his own mind, and whether eating or abstaining, it is done for the Lord. Used to ground respecting (not judging) those who don't treat Christmas/Easter as special days.
 - **Job 24:13** — Quoted at length on those who rebel against the light: the murderer rises at day's end, the adulterer/foricator watches for dusk, "they want nothing to do with the light," and "deep darkness is their morning."
@@ -56,7 +57,9 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - **Ephesians 1 (chapter only)** — Paul's prayer that we would know "the power of the resurrection"; no verse cited.
 - **"The light of the world"** — Applied to Jesus' life and person during the introduction; no reference given.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: Easter — the celebration upon us**
   - Spring imagery after a long winter "just seems to fit" resurrection.
@@ -146,7 +149,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
     - Next Sunday: more glorious music as they celebrate the season of Easter.
     - Scott will close in prayer.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Celebrating vs. feasting** — The speaker's distinction: "anybody can celebrate," but feasting is "a Christian thing… something that believers do." Feasting (like the feast of Jehovah in Deuteronomy 14) is done in the presence of the Lord and must be informed by His Word.
 - **"Godly people are feasting people"** — The speaker's repeated conviction: inability or unwillingness to feast with thanksgiving and joy among the brothers and sisters signals something wrong in the heart that needs to be made right.
@@ -157,7 +161,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - **The power of the resurrection** — The reality Paul prayed (Ephesians 1) believers would know; the speaker wants it to "throb in your souls."
 - **"Under the blood"** — The speaker's phrase for covered by Christ's work: "if it's not under the blood, it's going to be revealed" (Luke 12).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Celebrate everything — birthdays, family holidays, Christmas, Easter — "in a way that honors Christ… worships Christ… exalts Christ," less about us and more about Him.
 - Don't limit gift-giving to Christmas: commit to giving gifts every day — time, life, love, heart, money (modeled on his grandmother's example).
@@ -167,7 +172,8 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - If you cannot feast with thankfulness and joy with the brothers and sisters, treat it as a heart issue to get right.
 - Respond to the Passion Week: receive the emailed biblical readings, gather Friday night, and join the celebration of the resurrection.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "They're the greatest events in history, bar none."
 - "The world never has and never will know the real significance of Christmas or Easter."
@@ -175,12 +181,15 @@ source_file: Palm Sunday — Celebrating the Easter Season.md
 - "Godly people are feasting people."
 - "The eternity of my soul depends upon the reality of these two holidays."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - This is a rough, auto-generated transcript (one phrase per line, minimal punctuation). Some passages are garbled or incomplete — notably the speaker's dramatized rendering of John 3:16 and the closing minutes — and are reported here as faithfully as the text allows rather than filled in.
 - Title, date (2023-04-02, Palm Sunday), and speaker come from the filename; the transcript itself states no title or date. The speaker is given only as "Ron" (first name only).
 - The congregation is referred to only as "PFF" (full name not stated in the transcript).
 - Hymn details (Isaac Watts, 1719; Robert Lowry, 1874) and the attribution of "walk in the light" to the apostle Paul are reported exactly as the speaker stated them.
+
+///
 
 
 ---

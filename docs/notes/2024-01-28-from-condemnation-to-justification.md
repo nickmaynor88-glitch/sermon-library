@@ -36,7 +36,8 @@ The speaker takes up his stated subject — "from condemnation to justification"
 - Title, date, and speaker are not stated inside the transcript itself; the title is taken from the subject the speaker names aloud ("our subject from condemnation to justification"), and the date and speaker come from the source filename (01.28.24 - Ron).
 - Transcript completeness: the file is a fragmentary, word-by-word auto-transcription (often one to four words per line). The message is traceable end to end (opening, three main movements, application, closing prayer), but some wordings and verse references are garbled by the transcription and are flagged below where relevant.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 3:16** (alluded to, not cited) — Quoted at the opening during the breaking of bread: "God so loved the world that he gave us his only begotten son. He offered himself in our stead."
 - **Acts 2:42** — Cited ("Acts 242") as the pattern for the morning: coming to the throne of grace in prayer, then devoting ourselves to the apostles' doctrine.
@@ -70,7 +71,9 @@ The speaker takes up his stated subject — "from condemnation to justification"
 - **Colossians 1:13** (paraphrased, not cited) — "Taken out of the kingdom of darkness and placed into the kingdom of God's love," describing the total shift of justification.
 - **Romans 5:24** (mentioned in passing; transcript likely garbled) — During the personal illustration about working through Romans, the speaker says "I was not clear on Romans chapter 5 verse 24." Romans 5 has only 21 verses, so the reference as transcribed cannot be correct; the intended verse is not recoverable from the transcript and is not assumed here.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the Lord's Supper and the frame text**
   - Breaking bread and drinking the cup to remember that Christ "offered himself in our stead" and "wore our sins in his body" (allusion to John 3:16 and the Lord's Supper).
@@ -173,7 +176,8 @@ The speaker takes up his stated subject — "from condemnation to justification"
   - These truths should fill hearts with joy and cause worship, praise, and blessing of God's holy name.
   - Closing prayer: thanks for the truths; help to slow down and ponder them; certainty "beyond a shadow of a doubt" of peace with the holy God; for those still struggling, that they would have these divine encounters — "would you speak again... cause them to hear your voice afresh... that they will say yes"; blessing on the rest of the day, fellowship, refreshed hearts; in Jesus' name, amen.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Condemnation** — The state of those under God's wrath, based on four things as listed by the speaker: (1) sinners by birth (Adam's act, Romans 5:12, 5:18), (2) sinners by practice, (3) sinners by the rejection of Christ (John 3:36 — the wrath of God abides on him), and (4) suppressing/denying the truth of creation and defiling the conscience (Romans 1, Romans 2:14). Its consequence is standing before holy God, the books opened, and the lake of fire for those not written in the Lamb's book of life (Revelation 20).
 - **Justification** — Based on five scriptural things, none of which may be left out: by faith (Romans 5:1), by grace (Romans 3:24), by blood (Romans 5:9), by prayer (Luke 18:14), and by works (James 2). The speaker stresses all five are taught in scripture and warns against trimming any of them (e.g., removing references to the blood).
@@ -182,7 +186,8 @@ The speaker takes up his stated subject — "from condemnation to justification"
 - **Dead faith** — Faith with no works and no visible shift: "when God moves in the heart of a sinner, that sinner will move" — repentance and a total change of direction (kingdom of darkness to kingdom of God's love), without which faith is dead (James 2).
 - **Consequences of justification** — Three listed: peace with God (Romans 5:1; the fires of hell quenched), washed from the filth of sin (1 Corinthians 6: "such were some of you: but you were sanctified, you were justified"), and set free from the power of sin (Romans 8:1-2), with the believer to grow daily in this freedom.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine yourself against Matthew 7:13-14: "Am I one of those few? Am I on that broad road of destruction? Am I under the condemnation of God, or am I one of the justified?"
 - Know where you stand: have you made the transition from condemnation to justification — do you know "beyond a shadow of a doubt" that you have peace with the holy God?
@@ -195,13 +200,16 @@ The speaker takes up his stated subject — "from condemnation to justification"
 - Rest in the three consequences: peace, washed, set free — and remember the night you first received Christ.
 - Respond with joy and worship: praise and bless God's holy name for these truths.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Am I one of those few? Am I on that broad road of destruction? Am I under the condemnation of God, or am I one of the justified?"
 - "The main reason that so many are still under condemnation is because they've rejected Christ."
 - "Beloved, the blood is essential for justification."
 - "When God moves in the heart of a sinner, that sinner will move."
 - "Justification is dependent upon a divine encounter with God."
+
+///
 
 
 ---

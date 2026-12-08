@@ -25,7 +25,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 
 **Title not stated in the transcript** (date and speaker taken from the filename "10.26.25 - Gordon"). The message is a character study of Mephibosheth (2 Samuel 9; 16; 19; 21) presented as a vivid picture of divine grace: grace finds us where we are, lifts us to a place we don't deserve, and feeds us from a table we could never earn.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Samuel 4:4** — Quoted in full as background: Jonathan's son, crippled in his feet, was five years old when the report of Saul and Jonathan's deaths came from Jezreel; his nurse fled in the hurry, he fell and became lame, and his name was Mephibosheth.
 - **2 Samuel 8** — Alluded to (not quoted): David's campaign victories over the Philistines, Moab, Zobah, "the Armenians," Ammonites, and Amalekites, and his subduing of the Edomites — David at his highest point, needing nothing.
@@ -43,7 +44,9 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - **Ephesians 2:6** — Quoted: "And raised us up with him and seated us with him in the heavenly places."
 - **Unconfirmed allusion** — The closing prayer (garbled in the transcript) appears to allude to Proverbs ("the mind of man plans… the Lord directs"; committing the week to the Lord), but the wording is too degraded to confirm a specific reference.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening framing**
   - A song about "the finish line" carried to the table opens the message (reference not explained further in the transcript).
@@ -167,7 +170,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
   - Prayer for "those under the harm plan" and "those who bear arms" (wording unclear in transcript).
   - Committing the coming week to the Lord; "the mind of man plans… as we direct you from Lord to him" (apparent Proverbs allusion, not confirmable from the garbled text).
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Lodabar (Strong's H1697)** — "No pasture"; the barren, awful place where Mephibosheth lived in obscurity. Used typologically of the human condition apart from grace: "our low debar, our barren place, our heritage."
 - **Covenant kindness ("for Jonathan's sake")** — Kindness extended not on the basis of the recipient's merit, ability, or usefulness, but because of a covenant made with another. David's covenant with Jonathan is the pattern; God's covenant love in Christ is the fulfillment.
@@ -176,7 +180,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - **Correct humility** — Seeing ourselves in God's eyes as Mephibosheth saw himself: deserving nothing, with no ground to complain, and not demanding our rights even when slandered.
 - **Typology (David → Christ)** — David pictures Christ, the greater king, who seeks the helpless for his covenant love. The speaker explicitly flags the limit: in 2 Samuel 16, David is *not* a picture of Christ, because "God does not despair like David."
 
-## Practical Application
+/// details | Practical Application
+
 
 - When mistreated or slandered, respond with a correct view of yourself rather than demanding your rights — be gracious like Mephibosheth, giving thanks rather than seeking redress.
 - Consider where you are seated in Christ and the blessings you now have — it is not enough to think of where you came from.
@@ -184,7 +189,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - Self-examination: if this is not yet your story, recognize that you are spiritually crippled, in a barren place, a child of the enemy — salvation is by grace alone through faith, not by your own good works.
 - Imitate Mephibosheth's thankfulness — rejoice that the king (the Lord) has come safely home, even when you have been wronged.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Grace finds us where we are, lifts us to a place we don't deserve, and feeds us from a table we could never earn."
 - "David extended kindness to Mephibosheth, not because of what he could do, but because of an unattributable aspect. He was born to Jonathan. That's it."
@@ -192,7 +198,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - "Our condition, our person, and our heritage make us the least desirable for God's love. Therefore, it makes us the most indebted to God's grace."
 - "Once fallen, now found. Once lame, now lifted. Once far off, now seated at the table with Christ."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - No sermon title is stated in the transcript; speaker ("Gordon") and date (2025-10-26) are inferred from the filename "10.26.25 - Gordon .txt".
 - The transcript is a live rendering that includes slide-navigation cues ("slide," "next slide," "go ahead and slide"); it is substantially complete from opening through the closing prayer.
@@ -201,6 +208,8 @@ source_file: Mephibosheth — A Portrait of Grace.md
 - The opening song about "the finish line" carried to the table is never explained further in the transcript.
 - The Ephesians 2:1-9 quotation is a loose paraphrase that weaves in the speaker's own application language ("our low debar," "crippled, worthless selves"); it should not be treated as a verbatim Scripture quotation.
 - Transcript spellings differ from standard forms: "Isopheth" = Ish-bosheth, "Lodabar" = Lo-debar, "Amil" = Ammi, "Zeba" = Ziba, "Armenians" = Arameans.
+
+///
 
 
 ---

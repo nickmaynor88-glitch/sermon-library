@@ -24,7 +24,8 @@ No title is stated in the transcript. The announced subject is "relationships," 
 - Series: no series title is given. The speaker calls "they who live should no longer live for themselves, but for him" (played out in relationships) "the theme of this series," and references last week's message on "the Laodicean spirit."
 - Completeness: the transcript runs from the opening greeting through the closing prayer ("Amen") and appears substantially complete. It is an automatic transcription with fragmented, short lines; some sentences are broken across lines, and a block of repeated "Thank you" lines (during special music/prayer) appears to be a transcription artifact. Quotations below preserve the transcript's wording.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited in the message:
 
@@ -53,7 +54,9 @@ Alluded to or quoted without citation:
 - **Moses; Paul and Barnabas; Peter in relation to Jesus; Paul in relation to Timothy** — Named as notable relationships to study; no specific passages given.
 - **Revelation 3 (Laodicea)** — Referenced from the previous week's sermon ("the Laodicean spirit"): an appeal to the church about willingness to see how poor they are.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Announcements (church logistics; not doctrine)
   - Church anniversary begins October 29 — 31 years; a time of celebration and thanksgiving to the Lord.
@@ -143,7 +146,8 @@ Alluded to or quoted without citation:
   - Special music; benediction: "Live and move as the Spirit leads. As you go, go with God, go in peace."
   - Closing prayer themes: where there is divine exhortation there is divine enabling; marriages that need a second look at what is offered in relationship; parents, children, and fellow members of the church; broken relationships outside the church; consecrating themselves afresh; thanksgiving for "the death of your son, the cross, the blood" — without which none of this would be possible.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Acid test** — "One of the acid tests of our spiritual lives is what we offer in relationships." (The speaker notes someone once asked him what "acid test" means; he does not define it further in this message.)
 - **Covenant** — "The most intimate relationship on the face of the earth is held together by a covenant. And that's the relationship of marriage." Also applied to friendship: "it's important for people to know that we've made a covenant with them."
@@ -154,7 +158,8 @@ Alluded to or quoted without citation:
 - **Godly vs. good relationships** — "Good relationships can be far, far from godly relationships"; most believers lack godly models to imitate and must biblically learn, mostly for the first time, what godly relationships take.
 - **Open rebuke** — "Better is open rebuke than hidden love. Faithful are the wounds of a friend" — when our love is too weak to speak truth, the faithful wounds are missing; the exhortation is to speak the truth in love.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine your relationships in light of the Word, and especially in light of the love Christ displayed in bringing you into relationship with himself.
 - Ask the closing questions honestly: what's it like to be in relationship with me? What do I give? What do I take? What do I demand? Is it easy to be my friend?
@@ -169,13 +174,16 @@ Alluded to or quoted without citation:
 - Read Gene Edwards' book on Saul and David ("The Tell of Two Kings" as transcribed; copies available); study Ruth and Naomi.
 - (Church logistics) Attend the 3:00 planning session; volunteer for the team to shampoo the chairs before the wedding.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "One of the acid tests of our spiritual lives is what we offer in relationships."
 - "When we love, we give... don't let the simplicity of it undermine the profundity of it."
 - "The most intimate relationship on the face of the earth is held together by a covenant. And that's the relationship of marriage."
 - "They who live should no longer live for themselves. My life is not about me. But it's about him."
 - "Good relationships can be far, far from godly relationships."
+
+///
 
 
 ---

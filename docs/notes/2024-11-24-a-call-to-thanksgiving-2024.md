@@ -31,7 +31,8 @@ Context notes:
 - The order of service: after the exposition, Scott and Matt are asked to "give the Lord thanks on behalf of the church for his goodness to us in 2024" (Scott prays first, then Matt), followed by a closing song on God's faithfulness ("Great Is Thy Faithfulness").
 - The transcript is machine-generated; the final lines are garbled and incomplete (see Notes on the Transcript).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by the speaker:
 
@@ -59,7 +60,9 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - **John 14:26** — "I'm going to send you a helper… he will teach you all things" (the Holy Spirit as teacher).
 - **Ezekiel 18:4** — "the soul that sins must die" (quoted without citation; cf. Ezekiel 18:4) in the discussion of substitution.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: the call to thanksgiving
   - The service opens by echoing a song of God's faithfulness: "You have been faithful… all of my life, every day" (hymn lines, as transcribed)
@@ -141,7 +144,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
   - Service: Scott prays, then Matt; the congregation stands and sings "Great Is Thy Faithfulness"
   - The transcript breaks off here; the remaining lines are garbled and yield no further content (see Notes on the Transcript)
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Thanksgiving as divine calling** — God calls his people to thanksgiving every single day; the communion emblems (loaf and cup) call them every Sunday morning; the government's Thanksgiving day is received with thanks but is secondary to this standing call.
 - **The four marks of worship (Psalm 100)** — joyful worship ("shout joyfully to the Lord"), intelligent worship ("know that the Lord himself is God… he who made us"), thankful worship ("enter his gates with thanksgiving"), and eternal worship ("his lovingkindness is everlasting… his faithfulness to all generations").
@@ -153,7 +157,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - **Unthankfulness as sin** — not merely a temperament or bad habit but sin requiring confession and forgiveness — and simultaneously a "disease" (and "one of the most terrible diseases we can have") that Christ is able to heal.
 - **The benefits of Psalm 103:3-5** — pardoning of all iniquities (substitution: "one that took our place"); healing of all diseases (of the soul); redemption of life from the pit; crowning with lovingkindness and compassion (not dealing with us according to our sins); satisfying one's years with good things.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Confess unthankfulness as sin: "Will we humble ourselves and confess that we have grumbled and complained…?" and "ask the Lord to forgive us for it."
 - Heed the Word of God's call to enter his presence "with gladness and joyfulness" — enter his gates with thanksgiving and his courts with praise.
@@ -167,7 +172,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - The speaker's civic note: anything good in the world is lifted from the Word of God — laws consistent with it (e.g., "thou shalt not kill") are good; he contrasts this with legislation permitting abortion.
 - Trust him with the worst circumstances: as with Joseph and with the speaker's own testimony, "the very thing that I thought was going to kill me" has become "the greatest blessing I've ever known."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Nothing makes less sense than not being a joyful people."
 - "We've got to sanctify our memories, beloved, so that we remember what we should remember."
@@ -175,7 +181,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - "Stay in the book. Stay in prayer. And be thankful."
 - "Giving thanks will make us happy… it won't change our circumstances but it will change us."
 
-## Notes on the Transcript
+/// details | Notes on the Transcript
+
 
 - The transcript is machine-generated: short fragmented lines, heavy repetition, and one long stretch (the final application) transcribed at roughly one-to-three words per line. The final lines, after the closing announcement ("Great Is Thy Faithfulness"), are garbled and incomplete; no content is attributed to them.
 - No formal title is stated; the speaker's name ("Ron") and the date come from the filename. The congregation is called "PFF" (abbreviation only).
@@ -185,6 +192,8 @@ Alluded to (the speaker gives no citation; references identified from his wordin
 - "There are formal reasons for us to be happy than there are to be unhappy" — evidently "far more reasons"; the garbled wording is preserved where quoted.
 - Hymn and song lines quoted by the speaker ("Prone to wander, Lord, I feel it"; "My sins, not in part, but the whole, were nailed to the cross"; "all the love that drew salvation's plan"; "He's changing me… slowly, little by little"; the opening "You have been faithful… all of my life, every day") are recorded as hymn/song allusions, not as Scripture.
 - The speaker notes he preached on Psalm 100 in 2020 and on Psalm 103 during the church's anniversary; those earlier messages are referenced but not included here.
+
+///
 
 
 ---

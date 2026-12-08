@@ -28,14 +28,16 @@ source_file: Developing a Thirst for the Sacred.md
 - The speaker states the title explicitly and says this message lays a foundation for probably three or four more messages, with the bulk of the study to come in Romans 6, 7, and 8.
 - "Developing a thirst for the sacred" is equated with developing a thirst for God Himself; a hunger and thirst for righteousness is "a manifestation of the sacred."
 
-## Transcript Note
+/// details | Transcript Note
+
 
 - Source file: `7.21.24 Developing a Thirst for the Sacred - Ron .txt`. Date and speaker name are taken from the filename; no surname or church is given in the transcript.
 - The transcript begins mid-sentence during opening announcements and ends with the closing prayer, so the message itself is essentially complete.
 - The transcript is heavily fragmented (many single-word lines) with some garbled spots (e.g., "verse 23, 7, 8, and 8" where Romans 3:23 is meant; "loof" for "loaf"). Quotes below are reassembled from consecutive fragments of the speaker's own words; ellipses mark breaks in delivery.
 - A person referred to in the transcript as "little Wednesday" is mentioned as having said, during the break, "I want to be baptized."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Matthew 5:6 (alluded to; reference not stated)** — "Blessed are those who hunger and thirst for righteousness," quoted as the Lord's words; the foundation of the message's theme. A hunger/thirst for righteousness is called "a manifestation of the sacred."
 - **Psalm 42:2** — "My soul thirsts for God" — the psalmist's expression of thirst for God.
@@ -52,7 +54,9 @@ source_file: Developing a Thirst for the Sacred.md
 - **Hebrews 12 (as cited; the statement matches Hebrews 12:14)** — "without sanctification… no one will see the Lord."
 - **2 Samuel 11 (alluded to; reference not stated)** — David's passion for God displaced at one time by a passion for Bathsheba — used to show that thirst for God is not a constant state, yet it can grow.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: announcements and the aim of the message
   - Keep everyone in prayer; the speaker will be glad when all the traveling is done and the group is back together again (opening remark).
@@ -126,7 +130,8 @@ source_file: Developing a Thirst for the Sacred.md
   - "We were born again for the sacred. For holiness. That's our calling." The reason for going there is saved for the next message ("we'll burn up too much more than the clock").
   - Closing prayer: the Father opens our eyes to His glory and to the beauty of His Son — a glory we knew nothing of because we sinned and fell short; the emblems (loaf and cup) draw us to that beauty every week; the hymn line "more about Jesus… more of His likeness to others show"; the first fruits — that we have tasted, and that the taste may grow, consume us, and draw us more and more to the cross, where we feast our eyes upon Christ and are transformed into His likeness.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sacred / holy** — "Simply set apart": this room, this table, this loaf, this cup are sacred because this time, this place, and these emblems have been set apart to encounter God.
 - **Thirst for the sacred** — a thirst for God Himself; a hunger and thirst for righteousness is "a manifestation of the sacred" (founded on the Lord's words in the Beatitude allusion and the psalmists' thirst).
@@ -138,7 +143,8 @@ source_file: Developing a Thirst for the Sacred.md
 - **Holy discontent** — a discontent in the soul with where I am, a desire to be more like Jesus; the reality found in Romans 7.
 - **The enabling of the Spirit** — the power by which the sanctified walk; self-effort ("I see what I need to do" alone) ends in failure, and the fix is calling upon the name of the Lord for help.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Pursue growth: deliberately develop more taste, thirst, and hunger for the sacred — for God, for holiness, for righteousness.
 - Treat the weekly gathering as sacred ground: set apart this time, this place, and these emblems (the loaf and the cup) to encounter God; let the emblems mean more than a ritual.
@@ -154,7 +160,8 @@ source_file: Developing a Thirst for the Sacred.md
 - Examine yourself: is there justification in my life that I know? Is there a psalmist-like thirst for God? Is there a holy discontent — "I want to be more like Jesus"?
 - Aim for chapter 8: set your mind on victorious living in Christ — the fruits of the flesh diminishing, the fruits of the Spirit increasing.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 Note: the transcript is fragmented, so these are reassembled from consecutive lines of the speaker's own words.
 
@@ -163,6 +170,8 @@ Note: the transcript is fragmented, so these are reassembled from consecutive li
 - "By nature, we are profane, not sacred."
 - "I committed more sin than righteousness. That's where I started."
 - "We were born again for the sacred. For holiness. That's our calling."
+
+///
 
 
 ---

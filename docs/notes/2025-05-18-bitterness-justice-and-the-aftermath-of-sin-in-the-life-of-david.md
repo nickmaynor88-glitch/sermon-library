@@ -23,7 +23,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 
 > **Source notes:** Title, date (2025-05-18), and speaker ("Kevin") were taken from the filename; they are not stated aloud in the transcript. The transcript runs from the opening scripture reading through the closing prayer, but cuts off abruptly mid-sentence at the very end. One section (the reading of 2 Samuel 15–16) is fragmented because the speaker was reading word-by-word from notes on his phone; the content is recoverable.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **2 Samuel 11** — The main passage. David stays in Jerusalem "at the time when kings go out to battle" (11:1), sees Bathsheba bathing, takes her, and she conceives.
 - **2 Samuel 11:11 (Uriah's speech, quoted at length)** — Uriah refuses to go home to eat, drink, and lie with his wife while the ark, Israel, Judah, and Joab's men camp in shelters and open fields. Used to contrast Uriah's integrity with David's blindness.
@@ -45,7 +46,9 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - **2 Samuel 23** — David's craving for water from the well of Bethlehem; the three mighty men break through the Philistine camp to get it; David pours it out to the Lord — "Shall I drink the blood of the men who went in jeopardy of their lives?" Used as the great contrast to David's treatment of Uriah.
 - **Allusions:** Samson ("Just like Samson would say, I want that woman"); "a man after your own heart" (David, in the closing prayer); the loaf and the cup of communion ("that loaf and that cup that we sat around this morning").
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **David's weakened state: he stayed in Jerusalem (2 Samuel 11:1)**
   - "It happened in the spring… at the time when kings go out to battle… but David stayed in Jerusalem."
@@ -112,7 +115,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
   - Look at one another's sin "not forgetting our own — that's what these men forgot. They put themselves above David even after this man confessed his sin and asked for forgiveness."
   - Communion remembrance: the loaf and the cup shared that morning.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Bitterness** — "Bitterness is a violation of one's own justice system" (a definition someone gave, quoted by the speaker). It festers when we decide God's judgment — and another person's confession and repentance — are not enough.
 - **Sin blinds** — "Sin blinds us. And when we commit sin and then try to cover it, O, we're blinded even more." (David's failure to be convicted by Uriah's integrity, after the 2 Samuel 23 incident.)
@@ -121,7 +125,8 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - **A weakened state from a bad choice** — Putting ourselves somewhere God does not want us to be (David staying in Jerusalem when kings go out to battle) leaves us already weakened and open to temptation.
 - **God's justice vs. our own justice system** — God's justice system is perfect and not up to us to question; bringing in our own justice system is where bitterness takes root (Ahithophel and Absalom both took matters into their own hands).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Be where God wants you to be. Bad choices — staying in Jerusalem when kings go to battle — weaken us and open the door to sin.
 - Guard who you surround yourself with: "Do we have people that encourage us to continue in the things we're struggling in?" (Amnon and Jonadab.)
@@ -133,13 +138,16 @@ The devastating aftermath of David's sin in 2 Samuel 11–18 shows how bitternes
 - Pray that any root of bitterness will not take hold; bitterness ultimately costs everything (Ahithophel and Absalom both lost their lives).
 - Take these thoughts and ponder them through the coming week, remembering the loaf and the cup of communion.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The sin that he commits is almost like an earthquake near the ocean and the aftermath, a tsunami is getting ready to come."
 - "Sin blinds us. And when we commit sin and then try to cover it, O, we're blinded even more."
 - "Bitterness is a violation of one's own justice system."
 - "God's justice system is perfect and it's not up to us to question it."
 - "Let us look at each other's sin not forgetting our own — that's what these men forgot. They put themselves above David even after this man confessed his sin and asked for forgiveness."
+
+///
 
 
 ---

@@ -30,7 +30,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 
 *Transcript note:* the first speaker's portion is clean and complete. The second speaker's portion degrades into word-by-word line breaks partway through (likely automatic captioning), but the content is recoverable; a few phrases are garbled (e.g., "his yoke doesn't feel light" appears as "his bird doesn't feel light"). The second speaker is never named; he is introduced only as "another brother."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Jeremiah 27:1–8** — Read and quoted at length. God declares Nebuchadnezzar "my servant" and sends word (via Jeremiah's yoke-straps and a message to the surrounding kings — Judah, Edom, Moab, Ammon, Tyre, Sidon) for all nations to put their necks under his yoke. Refusal brings "the sword, with famine, and with pestilence" (v. 8). Used to establish that God is the one who places the yoke and that submission to His instrument is commanded.
 - **Jeremiah 27 (the yoke enactment and the lying prophets)** — Jeremiah to "make yourselves straps and yoke bars, and put them on your neck" as a physical impression of what it means to humble oneself under the hand of a mighty God; false prophets contradicted the message, saying it was a lie.
@@ -57,7 +58,9 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
   - "Set our minds on things above" (cf. Colossians 3:2) — closing exhortation.
   - Daniel, Shadrach, Meshach, and Abednego in Babylon — mentioned only as background context for Jeremiah 27 (cf. Daniel 1).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 ### Part 1 — David Scott: The Yoke Is the Word of God
 
@@ -132,7 +135,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
   - (Context: the song sung that day — "Be a refuge amidst the slaughter"; the speaker's gloss: "sin is slaughtering," experienced in our lives, our homes, all around us.)
   - Final word: "May the Lord confirm the work of our hands, and may we set our minds on things above and know the joy that we are doing what he has sent us to do."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The yoke (Scott)** — Not straps of leather and wood, but teaching: "The yoke is the truth of God… the word of God." To bear the yoke is to humble oneself under God's realm / the mighty hand of God — and it is for our good ("plans for welfare and not for evil").
 - **The three destinies of refusal (Jeremiah 27)** — The sword, famine, and pestilence/desolation destined for any nation that will not put its neck under the yoke.
@@ -144,7 +148,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 - **The purified bride** — The believer community as Christ's bride: the burden is "part of beautifying my bride… purifying my bride… burning off the dross."
 - **Purifying my bride** — God's stated purpose within trials: refining and beautifying His bride, with the sufferer invited to participate in what he cannot yet see.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Learn to bear the yoke young — humility under God's word in youth shapes a lifetime; "if you do [get out], you'll find a way to get back."
 - Live ordinarily under the yoke, the Jeremiah 29 pattern: build houses, plant gardens, marry, raise children, seek the welfare of the place you are planted, and pray for it.
@@ -156,7 +161,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 - Set your minds on things above and find joy in knowing you are doing what He sent you to do.
 - Be a refuge amidst the slaughter — the song's theme, applied: sin is slaughtering, in our lives, our homes, and around us.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "It's in the Word of God, it's for our benefit, and we seldom like it."
 - "The word that is from God is the yoke that we are supposed to be under."
@@ -164,6 +170,8 @@ Two portions of an open meeting sharing one thread: God's yoke is His word, and 
 - "Take my yoke. Don't take someone else's yoke."
 - "You haven't been praying my truth. You've been praying out of your emotions."
 - "May the Lord confirm the work of our hands, and may we set our minds on things above and know the joy that we are doing what he has sent us to do."
+
+///
 
 
 ---

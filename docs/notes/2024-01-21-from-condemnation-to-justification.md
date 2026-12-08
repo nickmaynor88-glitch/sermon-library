@@ -22,7 +22,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 
 *Transcript note: this is a fragmentary auto-transcription (January 21, 2024; speaker identified as Ron; church referenced once as "PFF"). Some words are garbled (e.g. "creatorial evidence" for creational evidence; a 12-year-old girl's name in the closing prayer is unclear). The message is intentionally left open-ended: "So that was the message for today, which is the message we'll do next time."*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 13:4-8** — The "point to ponder" opening: love is patient, kind, not jealous, not arrogant, not unbecomingly acting, not seeking its own, not provoked, not reckoning wrong, not rejoicing in unrighteousness but rejoicing with the truth; bears/believes/hopes/endures all things; love never fails.
 - **Romans 5:12** — The basis of condemnation: Adam's one sin opened the door ("Pandora's box" — speaker's metaphor); sin entered and death through sin spread, infecting every human soul.
@@ -43,7 +44,9 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - **Hebrews 13:4 (alluded to)** — "Fornication and adulterers God will judge" (speaker: "I know the scripture").
 - **Acts 9 (alluded to)** — The Apostle Paul on the Damascus Road, "where the scales dropped from my eyes," used as an image of the speaker's own conversion moment.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: getting back to the routine of the faith**
   - After the holidays: back to work, back to living according to the Word of God.
@@ -107,7 +110,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
   - Burdens for children, grandchildren, neighbors, coworkers; pleas to be sober-minded and ambassadors for Christ in a dark and sinful world.
   - Hymn lines offered as prayer: "Thank you, Jesus, for saving my soul; thank you, Jesus, for making me whole; thank you, Lord, for giving to me Thy great salvation so rich, so free."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Condemnation** — "God's declaration that all have sinned and have sent us to death, in the lake of fire" (the lake of fire being the result if one is never justified).
 - **Justification** — "The gracious act of God in declaring righteous the sinner who believes on Jesus Christ."
@@ -116,7 +120,8 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - **Terror of God** — A right fear of facing a holy God; the speaker treats its total disappearance from the soul as a dire spiritual state.
 - **"Love quotient"** — (personal illustration, not doctrine) A self-test imagining 1 Corinthians 13:4-8 as an exam with a passing score of 70.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take 1 Corinthians 13:4-8 as a "morsel to chew on" throughout the week; test yourself against it honestly.
 - Personalize love's traits: husband to wife, wife to husband, siblings to one another, friends — cherish and build up brother/sister relationships rather than letting friction strain them.
@@ -128,13 +133,16 @@ Core message: Every person stands either under Adam's condemnation or in Christ'
 - If you are unsaved and still feel the terror of God: flee the wrath to come today — do not wait.
 - Grow in appreciation of what Christ suffered for you and the treasures you have in Christ; study Romans 5:12 through 8 systematically ("slug through" the hard chapters).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Love enhances all that matters and diminishes all that doesn't."
 - "Adam's relationship with God was dependent on himself. Our relationship with God is dependent on Christ."
 - "Justification is the gracious act of God in declaring righteous the sinner who believes on Jesus Christ."
 - "Would you like to go back to that? Would you like to be standing on that thin ice, waiting for it to break? Oh, there's nothing like justification."
 - "What a terrible day it is when there's no terror of God left in our souls."
+
+///
 
 
 ---

@@ -22,7 +22,8 @@ source_file: The Shamar and the Ezer — Part 1.md
 
 Core message: the roles given back in Genesis 1–2 are God-given, good, and unchanging in design — but since the fall, men have failed to shamar and women have been distorted from the ezer role, and only the power of the cross (Ephesians 5:33) can restore them.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Genesis 1:26–28** — The creation charge given to Adam and Eve standing side by side: be fruitful, multiply, subdue the earth, rule over the fish (transcript garbles these words; sense recovered from context).
 - **Genesis 2:15** — "Then the Lord God took the man and put him into the garden of Eden to cultivate and keep it." The anchoring text for *shamar*; read as the first of four texts this morning.
@@ -39,7 +40,9 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - **1 Corinthians 11:3** — "Christ is the head of every man, the man is the head of the woman, and God is the head of Christ." Cited to show headship goes all the way back to creation.
 - **John 4 (allusion)** — The woman at the well: "the story of a woman in the well is every woman's story"; no citation given.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Setting: continuing through Genesis 1–3 ("the Book of Beginnings")**
   - The fall "shattered the masculinity of a man, shattered the femininity of a woman"
@@ -97,7 +100,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
   - Petition: "so that men can be men and women can be women"
   - "That all the men will become shamars and all the women ezer as you designed this to be"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Shamar (S-H-A-M-A-R)** — "To guard": to keep, observe, give heed; the watchman's role. Adam's unique charge in the garden (Genesis 2:15) — keeper of the garden, of the oracles, of the commandments of God; protector and defender; "the first one into the battle."
 - **Ezer (E-Z-E-R)** — "Helper" (Genesis 2:20); the one created to stand alongside the shamar. The speaker's joke: "not a razor … don't get confused here."
@@ -105,7 +109,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - **Worldly headship / perverted submission** — The post-fall distortion: headship becomes self-gratification, dominance, and inequality (Genesis 3:16, "he will rule over you"), and submission becomes perverted. Neither Hebrew term carries these connotations at creation.
 - **Sacrificial role** — In scripture both the shamar and ezer roles are sacrificial, and in light of the fall both require suffering; modeled by Christ, the great shamar, who gave himself up for his bride.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Men: understand and assume the God-given role of shamar, which "goes all the way back to creation" — keep and guard the oracles of God, protect your wife and family, and be "the first one into the battle."
 - Men: recognize that "the battle will always be lost in the home, in the marriage, when men are not shamar" — including understanding your God-given role rather than leaving it unknown.
@@ -115,7 +120,8 @@ Core message: the roles given back in Genesis 1–2 are God-given, good, and unc
 - Hope for the ruined: through the cross and divine enablement, a fallen man can love his own wife as himself (Ephesians 5:33) — "this is possible."
 - The closing vision: prayer that the image be restored "so that men can be men and women can be women," and that all men become shamar and all women ezer as designed.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 Quotes are taken from a rough auto-transcription; punctuation is lightly cleaned and garbled spellings ("shaman," "shaymar") normalized to the speaker's terms.
 
@@ -125,13 +131,16 @@ Quotes are taken from a rough auto-transcription; punctuation is lightly cleaned
 - "The role of shamar is sacrificial; the role of the ezer is sacrificial, and in light of the fall, both will require suffering."
 - "Christ loved the church — the great shamar, if you will, of our souls … he gave himself up for her."
 
-## Note on the Transcript
+/// details | Note on the Transcript
+
 
 - The source is a rough auto-transcription with many garbled phrases (e.g., "the scene form" for "the fall," "be truthful" for "be fruitful," "shaman/shaymar" for "shamar"). Meanings are recovered from context where plainly recoverable; unclear passages are flagged rather than filled in.
 - The speaker ("Ron") and date (2023-02-26) are taken from the filename; neither is stated in the transcript itself.
 - The message is explicitly "Part 1" of an ongoing run through the first three chapters of Genesis ("the Book of Beginnings"); the speaker references previous sessions on Genesis 3.
 - A few exchanges are unclear and left uninterpreted (references to "Michelle" and "maria," and the phrase "not a big fraction").
 - The transcript ends with the closing prayer ("in Jesus' name, amen"), though the final line is garbled.
+
+///
 
 
 ---

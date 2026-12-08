@@ -21,7 +21,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 
 > Source notes: No title is stated in the sermon; the descriptive title above is supplied from the message's central text and the speaker's repeated phrase ("we are in Acts 2:42 church"). Date (2025-07-05) and speaker ("Ron") are taken from the filename; note that July 5, 2025 fell on a **Saturday** while the filename says "Sunday" (July 6, 2025 was a Sunday), and the sermon references ongoing July 4th celebrations — the exact meeting date is uncertain. The speaker is Ron, 75 years old (self-stated), long rooted in the assembly / Plymouth Brethren movement; he identifies the Cox family as one of the roots of this assembly, and the church is referred to once as "PFF." This is an automatic transcription with fragmentary lines and several garbles ("cross of Calvin" for Calvary; "you knelt to a cross" for "nailed to a cross"; "lapstand" for lampstand; a repeated "Verse 47" run; a trailing string of "Amen"s), but the message itself appears complete — opening doxology, full exposition of Acts 2, and closing prayer.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Main text — the four fundamentals**
 - **Acts 2:42** — The main text and framework of the whole message: "They were continually devoting themselves to the apostles' teaching and to fellowship, to the breaking of bread, and to prayer." Two words stressed: "continually" ("very important word, specifically chosen… it never let up") and "devoting" ("There was a devotion in them"). The speaker says this assembly patterns itself after the verse — "we are in Acts 2:42 church" — four things held in balance, all equally important.
@@ -57,7 +58,9 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - **Revelation 2:4-5** — The church at Ephesus named explicitly: "you've left your first love" — the speaker's suggestion: you no longer love His people; "when you don't love my people, you don't love me."
 - **John 3; John 5:24; 2 Corinthians 5:17** — Alluded to in the speaker's testimony: born again, passed "out of death into life," became "a new creature."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening — doxology**
   - "To God be the glory for the great things that He has done… the greatest thing that He ever did, that our God ever did, was sending His Son and the Son of God, God Himself. Dying on the cross of Calvary for us."
@@ -165,7 +168,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
   - "Let's follow in their footsteps. Let's follow in their footsteps. May the Lord bless us mightily."
   - Closing prayer: thankfulness for the word of God, "so powerful in that early church… has lost none of its power" — still convicting men of sin, righteousness, and the judgment to come; still "changing lives, transforming lives"; "Teach us to value the good word of God and sweet fellowship with your people. To cling to the breaking of bread and to depend upon thee in prayer… that our testimony might have an impact in the sin-darkened world. In the Savior's precious name, Amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"Continually devoting"** — The two key words of Acts 2:42: "continually" is "specifically chosen" and "never let up"; "devoting" describes a real devotion in them. It became "habitual practice… the way they lived" — not a fad, not indifference, but "their life."
 - **The four fundamentals** — The apostles' teaching, fellowship, the breaking of bread, and prayer: "four phrases… so heavily laden with truth"; all four equally important, to be held in balance; when any becomes weak there are "problems… cracks… friction… a dimming of the light, a lessening of the love, the life."
@@ -178,7 +182,8 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - **The judgment-seat test** — Everything outside Acts 2:42 "has no future, none whatsoever"; it "won't pass through the fires at the judgment seat of Christ"; "If it doesn't fall under Acts 2:42… no, it won't" last.
 - **Born again / new creature** — "I passed out of death into life. I became a new creature" (the speaker's testimony; alluding to John 3, John 5:24, 2 Cor 5:17).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make the decision that the Bible is your life blood and direction: "this book is going to be my life blood… I'm going to read this book, study this book" — as the speaker did with his mother's Bible the night he was saved.
 - Ask "what am I devoting myself to?" and test every devotion against Acts 2:42; anything outside the four things won't survive the fires at the judgment seat of Christ.
@@ -193,13 +198,16 @@ Because the greatest thing God ever did was send His Son to die on the cross of 
 - Let your life be lifestyle evangelism — a good testimony outside the church that draws people, "and the Lord was adding to their number."
 - Follow in the footsteps of the early believers: the apostles' doctrine, the fellowship, the breaking of bread, and the prayer — "Let's follow in their footsteps."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "When these four things become weak in any assembly of the Lord's people, you'll begin to see cracks. There'll be friction. There'll be a dimming of the light, a lessening of the love, the life."
 - "Everything outside of this has no future, none whatsoever."
 - "More churches are destroyed for lack of fellowship than anything else."
 - "From this day forward, I'm going to live by that book."
 - "If ever there was a good formula for a group of believers, why, here it is. Acts 2:42. The apostle doctrine. The fellowship. The breaking of bread. And the prayer."
+
+///
 
 
 ---

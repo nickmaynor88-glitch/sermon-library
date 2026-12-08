@@ -22,7 +22,8 @@ Every person without exception has had a divine encounter with God — a story o
 
 *Provenance notes: the title and study name come from the sermon's opening ("let's continue this morning with our study, the story of divine enlightenment"); the speaker name "Ron" comes from the source filename (no surname is given in the transcript); the date 08.03.25 comes from the filename.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Read and expounded in this sermon:
 
@@ -58,7 +59,9 @@ Alluded to:
 - **Ecclesiastes 3:11** (alluded to without naming) — "God has said eternity in our hearts."
 - **Closing-prayer stories** — Moses and the burning bush, David and the lion, Elijah and the great prophets, the Son born in a manger, John the Baptist — all "pointing us to the one that is the star of it all, the Lord Jesus Christ."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction (informal, non-doctrinal)
   - Weather small talk; "the lion's share of summer has come and gone"; a joke about stoning a prophet if his forecast fails
@@ -98,7 +101,8 @@ Alluded to:
   - Thankfulness for revelation: creation, our consciences, the word of God, and the Old Testament stories (Moses, David, Elijah, the prophets, the manger, John the Baptist) — all pointing to Christ, "the star of it all."
   - Petition: to respond to the light "in a magnificent way, just as Abraham believed God and it was counted to him for righteousness"; that our stories of divine enlightenment "go on and on, and may they become greater and greater, that thy son might be glorified."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine revelation** — "God's act of making himself and his truth known to us — truths that could not be discovered by human reason alone." Objective: God's revelation of his nature, his laws, his person, his mind, and his heart. Given through creation, conscience, the fathers, the prophets, finally the Son (Hebrews 1:1-2), and now the written word (Deuteronomy 29:29 — the things revealed are tangible and understandable).
 - **Divine enlightenment** — Subjective: "an inward work of the Holy Spirit that enables us to see and comprehend revelation. It's the opening of our minds and our hearts and souls to see and understand what God has revealed." Governing maxim: "Divine enlightenment requires divine enablement."
@@ -107,7 +111,8 @@ Alluded to:
 - **Faith and obedience** — the two responses God demands wherever there is divine revelation and divine enlightenment; where both are present there is salvation, and without them there is no salvation.
 - **Important negatives** — divine revelation is not synonymous with salvation (Pharaoh rejected it to his eternal loss); divine enlightenment is not synonymous with salvation either (Hebrews 6 and John 8 — deferred to a future message).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make time for the word: "We've got to make room for time. We've got to give priority to time with the Lord Jesus Christ."
 - Pray Psalm 119:18 daily over your Bible reading — "Lord, open my eyes that I may behold wonderful things" — asking to see the person of the Son, what he accomplished on the cross, what he calls you to, the sin in your life that needs to be put away, the divine attributes and fruits of the Spirit, "so that my life will be shaped so that I look more like him."
@@ -118,7 +123,8 @@ Alluded to:
 - Do not suppress the enlightenment you have (the Romans 1 pattern); respond to it with faith and obedience instead.
 - Guard your listening: resist the pull of devices that carry your mind and heart away even during the reading and preaching of the word.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The Lord opened her heart to the story of divine enlightenment."
 - "All of us have a story of divine enlightenment. All of us. No exceptions."
@@ -126,12 +132,15 @@ Alluded to:
 - "Enlightenment is an inward work of the Holy Spirit that enables us to see and comprehend revelation. It's the opening of our minds and our hearts and souls to see and understand what God has revealed."
 - "My ministry, my preaching has one goal and that is to bring about the obedience of the faith."
 
-## Transcript Notes
+/// details | Transcript Notes
+
 
 - The transcript opens with informal remarks (temperature, Brian Maynard, a joke about stoning a prophet) — logged as introduction only, not treated as doctrine.
 - Hebrews 6 and John 8 are cited as future illustrations but are not expounded in this transcript; the speaker defers them to "a coming day."
 - The final stretch (from "No obedience…" through the closing prayer) is transcribed in short, fragmented lines — a pacing artifact of the transcript; the sense is continuous, and the sermon closes with a prayer, so it is complete.
 - Some references are loose in the transcript: Psalm 8 is quoted as "the sun, the moon, the stars" (the text reads "the moon and the stars"); Genesis 22 is paraphrased ("trust me / believe in me" where the text says "fear God"); and "Romans chapter 1" for the "obedience of the faith" is given without a verse number.
+
+///
 
 
 ---

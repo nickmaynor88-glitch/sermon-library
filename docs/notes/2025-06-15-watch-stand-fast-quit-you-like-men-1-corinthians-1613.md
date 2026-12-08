@@ -22,7 +22,8 @@ source_file: Watch, Stand Fast, Quit You Like Men (1 Corinthians 16 - 13).md
 
 **Main theme:** The four imperatives of 1 Corinthians 16:13 — be on the alert, stand firm in the faith, act like men, be strong — are "orders from headquarters" that husbands and fathers must obey; taking them seriously drives a man to his knees, to dependent prayer, and to leading his family by loving the mother of his children, setting a spiritual direction, and facing life's chaos in faith.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Cited by the speaker:
 
@@ -44,7 +45,9 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - "Those who honor me I will honor" — 1 Samuel 2:30, paired with the saying "God is no man's debtor" (a proverbial saying, not cited).
 - "The years that the locusts have eaten" — Joel 2:25, in the closing prayer for restoration.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening remark (occasion not explained in transcript)
   - Acknowledges fathers of children standing there; the joy such a sight brings (personal illustration)
@@ -131,7 +134,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
     - Petition for restoration: "the years that the locusts have eaten" (Joel 2:25 imagery); fathers and sons reconciled after many years; the hearts of sons restored to their fathers
     - "It's not one day a year when we are called upon to be fathers, but it's every day of the year"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"Orders from headquarters"** — The speaker's framing of the four imperatives of 1 Corinthians 16:13: divine commands that "ought to be heard and carried out."
 - **Be on the alert / watch** — Military guard-duty language: the order given to someone on guard duty to stay awake; applied to the husband's and father's vigilance over his family.
@@ -142,7 +146,8 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - **Headship** — The husband is head of his wife and his family: "protector and guardian, provider for his children"; every husband is the "head master" of his home's curriculum.
 - **Covenant** — Vows made before God (marriage); the weight of such covenants exposes a man's inadequacy and drives him to desperate dependence on God for help.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Ask God to speak as you read His word: "Lord, would you please speak to me… make me a better husband, a better father, a better mother, a better wife…"
 - Self-examination for husbands and fathers: Have you fallen asleep on duty? Left your post? Are the things of God foremost in your thinking? Where are your feet planted — at work, or at home with your family acknowledging God? Do you have eyes to see what is going on in your wife and children? Do you know the enemy's wiles?
@@ -152,13 +157,16 @@ Alluded to (no reference given in the sermon; sources identified here for comple
 - Lead the home spiritually: minister the word of God in the home; teach your children the word of God yourself — the one part of the curriculum a father "cannot commit to another."
 - Reassess daily, not only on Father's Day: when you deviate (by 10 o'clock, by noon), make corrections; "now's a good time to repent" and recommit to what God calls men, husbands, and fathers to be.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Four orders from headquarters that ought to be heard and carried out."
 - "If you don't stand firm in the faith, I can tell you, you're just falling for anything."
 - "Masculinity is not defined by what you do when you know what to do… masculinity is defined by what you do when you don't know what to do."
 - "One of the greatest gifts that you can ever give your children… love their mother."
 - "We've gone off duty when we are not to have been off duty." (closing prayer)
+
+///
 
 
 ---

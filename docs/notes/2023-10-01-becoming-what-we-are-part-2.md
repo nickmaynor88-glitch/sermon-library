@@ -21,7 +21,8 @@ Because believers are positionally new creations "in Christ" (2 Corinthians 5:17
 
 *Transcript note: the message concludes with roughly three minutes still unpreached and a closing prayer; the speaker defers the remainder of the section to a planned "part 3." A few passages of the transcript are garbled or unclear (flagged in place below). The date is taken from the source filename (10.1.23); the speaker is identified as Ron from the filename and the in-message reference "Ron said that. And he speaks truth."*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 Stated in the message:
 
@@ -39,7 +40,9 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - **Psalm 139:2** (alluded to) — Closing prayer: "You know our thoughts from afar" echoes Psalm 139; no reference stated.
 - **Galatians 2:20 / Ephesians 5:25** (alluded to) — Closing prayer: "who loved us and gave himself for us"; no reference stated.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Opening: devotion as a way of life (Acts 2:42)
   - Apostles' doctrine, fellowship, breaking of bread, prayer — "continually devoted themselves"
@@ -131,7 +134,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
     - Do not grieve the Spirit; avail ourselves of "the tremendous power that is at work" in our hearts to put off the old man and put on the new
     - Praying in the name of the Lord Jesus Christ, "who loved us and gave himself for us"
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **In Christ** — The key phrase of 2 Corinthians 5:17; the sphere of new creation and the ground of firm assurance "based upon the word of God, the work of Christ."
 - **Positional truth vs. practiced truth** — Being a new creation is positional; but "positional truths aren't worth a hill of beans until they're put into practice" — they must become realities in daily life, not intellectual assent.
@@ -146,7 +150,8 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - **Life verse** — A Scripture that governs a believer's life; the speaker hopes each believer holds several (2–5) that constantly speak into their life.
 - **Forgiveness structured through the Lord's Supper** — God's design: weekly breaking of bread and drinking of the cup as a divinely orchestrated reminder of Christ's substitutionary suffering and forgiveness, governing how believers forgive one another.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make devotion to the apostles' doctrine, fellowship, breaking of bread, and prayer a daily way of life, not merely a weekly habit (Acts 2:42).
 - Know without doubt that you are in Christ — assurance grounded in God's word and Christ's work.
@@ -166,13 +171,16 @@ Alluded to without a stated reference (identified here for completeness; the spe
 - Cultivate life verses — two to three (or more) Scriptures that govern your life and constantly speak into it.
 - When you "can't," remember "I can do all things through Christ who strengthens me," and avail yourself of the Spirit's power to put off the old man and put on the new.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Positional truths aren't worth a hill of beans until they're put into practice."
 - "They promise self-enhancement, but they don't deliver."
 - "It is better never to have known the way of righteousness than to know it and not obey it, not practice it, not live it."
 - "Don't make him sad. Don't make a tear roll down his cheek by the way you live your life."
 - "You can't shake Jesus."
+
+///
 
 
 ---

@@ -24,7 +24,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 
 *Transcript notes:* No formal title, speaker name, or date is stated in the transcript itself. The speaker is identified as "Gordon" from the filename and from being addressed by name within the sermon ("Gordon, we care about you..."). The date is inferred from the filename "03.10.24," read as March 10, 2024 (MM.DD.YY); the transcript states no date. The transcript appears complete (opening welcome through the closing amen of the meal prayer) but is a word-by-word capture with heavy line fragmentation, and a few phrases are garbled (e.g., "Ephesians 3 2," "Simon the leper... not Simon the brave"). Where the transcript is unclear, that is noted rather than filled in.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Leviticus 13** — The primary passage. The speaker reads the "highlights" of the long, repetitive chapter: a man with a swelling, scab, or bright spot that becomes an infection of leprosy is brought to Aaron the priest; the priest examines the mark (white hair, infection deeper than the skin) and diagnoses leprosy, not-leprosy, or waits seven days. Leprosy is treated as "almost exclusively used to talk about sin."
 - **Leviticus 13:45** — Quoted directly: the leper's clothes are torn, the head uncovered, the mustache covered, crying "Unclean, Unclean"; he remains unclean and lives alone, his dwelling outside the camp.
@@ -40,7 +41,9 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - **"Simon the leper"** — A man the speaker says Jesus changed; "the check to sin came and Jesus provided the cleansing blood" (cf. the Simon the leper of Matthew 26:6; the speaker's wording is loose).
 - **2 Peter 3:18-type language** — "Grow in grace and truth... day by day, week by week, month by month."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: marks of justification
   - Stated topic: "justification and marks — specifically marks of justification" — "the things that you can see that will tell you I'm justified or I'm not justified."
@@ -115,7 +118,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
   - Growth: "grow in grace and truth... day by day, week by week, month by month... grow into a holy temple," putting away "every defilement of the flesh" and growing in the understanding of sin and the putting away of it.
   - Prayer for the Lord's Day, the privileges thus far, standing before the throne of grace, the meal and fellowship, and the rest of the day's activities — "in Jesus' name, amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Marks of justification** — "the things that you can see that will tell you I'm justified or I'm not justified" (e.g., the love of Jesus in the heart).
 - **Leprosy (as analogy)** — "almost exclusively used to talk about sin"; its signature: "if it's leprosy, that means death is present and it's working" (a quote the speaker borrows from "Ron").
@@ -125,7 +129,8 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - **Unconfessed sin ("unconfessed leprosy")** — destructive not only to the individual but "for wives, our children, the testimony of Christ, in the church."
 - **Growth** — "growing in grace and truth" into "a holy temple," putting away every defilement of the flesh.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Come to the table again and again, confess the sin you know is there, and ask Jesus — "the one who cleaned the lepers" — to clean the leprosy of your heart.
 - If you see marks of sin in a brother, go to him privately first (Matthew 18:15) — it does not have to be a sin against you.
@@ -136,13 +141,16 @@ Using Leviticus 13's leprosy laws as an analogy, the sermon teaches that sin is 
 - Examine yourself under the scrutiny of the Holy Spirit and pray, "Search me, O God, and see if there's some leprous spot in me."
 - Work to win your brother back — from sin, from destroying his life, and from destroying the community.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "If it's leprosy, that means death is present and it's working." (The speaker notes he is stealing this quote from "Ron.")
 - "The community needs to be proactive."
 - "It's going to stop between me and Christ — that's where I want my sin to stop."
 - "Just like the leprosy of old, sin too can be cleansed by the blood of Jesus Christ."
 - "Search me, O God, and see if there's some leprous spot in me."
+
+///
 
 
 ---

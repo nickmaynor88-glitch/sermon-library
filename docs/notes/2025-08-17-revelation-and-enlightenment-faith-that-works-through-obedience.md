@@ -21,7 +21,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 
 **Transcript note:** This is a fragmentary auto-transcript (very short segments, with repetitions and apparent transcription artifacts — e.g., a long run of repeated "Why?" near the opening, and unclear phrasing such as "immediately after disobedience"). Where the transcript is unclear, that is stated rather than filled in. A baptism (a child, Wensley/Wesley, who said "because I wanted to be saved") is planned for the end of the meeting. The speaker also mentions "Scott" reading from Jude and the warning from 1 Corinthians 11 that morning.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **John 20:24-31** — Primary passage (the story of Thomas). Thomas refused to believe the other disciples until he saw the nail prints; the risen Jesus comes, says "Peace be with you," and invites Thomas: "do not be unbelieving, but believing." Thomas answers, "My Lord and my God!" Jesus: "Because you have seen me, have you believed? Blessed are they who have not seen, and yet believed." Verses 30-31: these things are written so that you may believe… and believing, may have life in His name.
 - **John 20:29** — "Blessed are they who have not seen and yet believed" (within the primary passage).
@@ -58,7 +59,9 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **1 Corinthians 3:15** *(alluded to)* — "Saved as by fire," his life "totally burned up… nothing for Christ, only what's done for Christ will last."
 - **Romans 12:1-2** — "The only reasonable response" to divine revelation and enlightenment: put your life on the altar for Jesus Christ; be transformed, be not conformed.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: God's sovereignty and a baptism**
   - The God who created the heavens and upholds all by the strength of His might: if He does not change our circumstances, He uses those circumstances to glorify Himself and bring blessing upon us ("the wonderful truth that we can rest in"). The speaker hedges: "I don't think He does very often. Or maybe He does it all the time. I don't know."
@@ -118,7 +121,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
   - Closing prayer: thanks for His word, its power and story; for Savior-stories that have thrilled their hearts; "revelation, enlightenment — let us respond appropriately."
   - The meeting ends moving to the baptism.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Divine revelation** — God making Himself known: through creation, conscience, and the written Word "handed down to us" (the speaker's picture: God handing the Word of God down). Our revelation is complete in His Word; we do not demand signs or claim new special revelation.
 - **Divine enlightenment** — the Holy Spirit opening our minds and hearts to see and understand what God requires (1 Corinthians 2); "divine thoughts" God puts in our minds. The speaker's own conversion-era nights of conviction ("what will happen to me if I die in my sin without a Savior?") are cited as an example.
@@ -129,7 +133,8 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **The seared / clear conscience** — the "little monitor" inside the heart that sounds alarm at disobedience; Paul's striving to live with a clear conscience is the model.
 - **Believer's discipline** (1 Corinthians 11) — unworthy participation in the Lord's Table can bring weakness, sickness, even death ("a number sleep"); God chastises His children so they will not be condemned with the world; the disciplined believer is raised but "saved as by fire."
 
-## Practical Application
+/// details | Practical Application
+
 
 - **Examine yourself today (John 12:35):** Has the Lord impressed upon your heart, through His Word, a sin to forsake or a righteousness to pursue? Are you hearing His voice *today*? "Walk while you have the light."
 - **Don't think lightly of God's kindness (Romans 2:4):** His kindness, tolerance, and patience are meant to lead you to repentance — not to be disregarded.
@@ -142,13 +147,16 @@ Title not stated in the transcript (marked "Unknown"); date taken from the filen
 - **The goal of all enlightenment:** Put your life on the altar — "Lord, here I am; do with me what You will; send me where You would have me to go; my life belongs to You." Nothing short of that.
 - **For the unbelieving child / young believer (the baptism example):** A simple faith — "because I wanted to be saved" — is a wonderful thing to see; don't put off the obedience of baptism.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "You can't separate faith from obedience."
 - "The faith that saves us works… it diminishes sin, it grows righteousness."
 - "Darkness never goes anywhere good."
 - "Either we obey, or we are on our way to a lost eternity."
 - "The only reasonable response is to put my life on the altar for Jesus Christ… Lord, here I am; do with me what You will; send me where You would have me to go; my life belongs to You."
+
+///
 
 
 ---

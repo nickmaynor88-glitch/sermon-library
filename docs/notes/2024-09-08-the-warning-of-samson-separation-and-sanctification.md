@@ -23,7 +23,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
 - Theme: The life of Samson (Judges 13–16) as a warning — his failure to pursue separation and sanctification shows how sin destroys the lives of God's children, while his inclusion in Hebrews 11 and the Old Testament's lesser light (no indwelling Holy Spirit) forbid us from writing him off.
 - Note on completeness: the transcript ends with the closing prayer and covers background, the Nazarite vow, and application; the speaker deliberately did not narrate Samson's story itself ("most of us are familiar with how the story plays out… perhaps we'll have another opportunity to look at it again"). Some conversational exchanges (children's answers) were not captured in the transcript.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Romans 15:4** (cited as "Romans 15") — Old Testament writings were written for our instruction, that through endurance and the encouragement of the Scriptures we might have hope.
 - **Hebrews 12:14** — the church's recent teaching on sanctification: "holiness, without which none will see God."
@@ -50,7 +51,9 @@ source_file: The Warning of Samson - Separation and Sanctification.md
   - **Saved "as it were, by fire" (1 Corinthians 3:15)** — referenced in the closing prayer ("when we don't take heed to ourselves… saved… as it were, by fire").
   - **The Lord's Supper** — referenced in the closing prayer: "We broke the bread this morning, we drank the cup, we pondered the beauty of the Lord."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Old Testament stories are for our instruction
   - The church has been spending time in Romans: doctrine and how God's people ought to conduct themselves.
@@ -117,7 +120,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
   - Allusion: "saved… as it were, by fire" (1 Corinthians 3:15, not cited by name) — that every aspect of our lives not be burned up.
   - Reference to the Lord's Supper just observed: bread broken, cup drunk, pondering the beauty of the Lord; request that our lives not be burned up or slain as Samson's.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Nazarite** — "separated or devoted to God" (speaker's definition, from Numbers 6); one who makes a vow of separation, marked outwardly by uncut hair.
 - **Sanctification / holiness** — the calling of God's people to be separated from the world; the recent focus of the church's teaching through Romans and Hebrews 12:14 ("without which none will see God").
@@ -127,7 +131,8 @@ source_file: The Warning of Samson - Separation and Sanctification.md
 - **Types of Israel's story** — Egypt = the world/kingdom of the devil; Passover lamb = Jesus; Moses = a picture of Christ; Red Sea = escape from death; Canaan/promised land = the church; Philistines = the world infiltrating God's people; nations not driven out = entangling sin left in the life.
 - **Vow** — a promise of devotion to God, often for a set period; in Scripture, individuals took them for a time of heightened devotion; today vows (wedding, military, immigration) bring accountability because they are made before witnesses.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Examine your life against Samson's warning: where are you intimate with the world, at peace with God's enemies, following the example of Samson rather than your call to separation and holiness?
 - Be ruthless in putting away entangling sin — "drive out the nations"; do not leave snares in the land of your life (Judges 1:28-31 parallel).
@@ -138,13 +143,16 @@ source_file: The Warning of Samson - Separation and Sanctification.md
 - Parents: teach your children the things of the Bible (speaker's aside to the congregation).
 - Do not judge Old Testament saints as harshly as we judge ourselves — we have the indwelling Spirit and the full gospel, and "to whom much is given, much is expected."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "He's not an example that we look at… he's a warning to us. Because he failed to pursue separation. He failed to pursue sanctification."
 - "Samson is a good example to us of how failure to obey God's calling in our lives, God's calling to holiness in our lives, how it leaves our lives in tatters."
 - "We look at Samson and we see, oh man, what a miserable failure in so many ways. But God's looking at him and God speaks of his faith."
 - "Someone devoted to the Lord is going to sacrifice the pleasures of this world in order to be consciously devoted to God."
 - "He should have stood out physically, not because of his great physique, but because of his separation, because of his holiness."
+
+///
 
 
 ---

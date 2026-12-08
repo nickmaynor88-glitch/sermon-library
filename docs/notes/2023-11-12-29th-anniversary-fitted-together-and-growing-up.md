@@ -26,7 +26,8 @@ A message for the congregation's 29th anniversary at PFF in Pembroke, calling ea
 
 *Transcript state: the source transcript is heavily fragmented (one phrase per line) and some passages are garbled or skipped (e.g., the name "David Stifler," a reference to "Sands," and the closing words). The notes below preserve the speaker's wording where clear and flag gaps rather than filling them. The speaker's name appears only in the filename.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Ephesians 2:19-22** — Read at the start: believers are no longer strangers and aliens but fellow citizens with the saints and God's household, built on the foundation of the apostles and prophets, Christ Jesus himself being the cornerstone; v21 — the whole building fitted together, growing into a holy temple in the Lord; v22 — built together into a dwelling of God.
 - **Ephesians 4:16** — Quoted twice: the whole body fitted together and held together by what every joint supplies, according to the proper working of each part, for the building up of the body in love; used as evidence that a church where members are fitted together is growing.
@@ -53,7 +54,9 @@ Alluded to (no citation given in the transcript):
 - **Ephesians 5:21** — "Submit yourselves one to another."
 - **1 Peter 2:5** — Believers as "living stones" built into a holy temple.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **1. Opening: 29 years of the journey (anniversary context)**
   - Started meeting in a living room, then at Pine Lake Park, then asked the Lord for land and a building; the Lord fulfilled that request
@@ -109,7 +112,8 @@ Alluded to (no citation given in the transcript):
   - Growing in love — men, women, young people, children, marriages, and families all need to grow up
   - Closing: 29 wonderful years; thanking God for the little gathering at PFF; the transcript's closing words are garbled ("God to God. Thank God.")
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Sophron ("sensibly," Titus 2:12)** — The Greek word literally means to be sane, to have a healthy mind; the speaker defines "insane" as anything not in accordance with, agreement with, or compliance with the word of God.
 - **Ungodliness** — "Everything that's not like God"; denied together with worldliness and worldly desires through instruction in the word.
@@ -120,7 +124,8 @@ Alluded to (no citation given in the transcript):
 - **Righteousness vs. godliness** — Obedience has to do with what is outward (feet); godliness has to do with what is inward (what we are); the elder son had outward righteousness with an ungodly heart.
 - **The chief shepherd and shepherds** — Christ does not leave the flock alone; he places shepherds over us who keep watch over our souls (Hebrews 13:17; cf. Hebrews 13:20, 1 Peter 5:4).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Look for the evidence that God has placed you where he wants you: the word constantly administered, fellowship, breaking of bread, prayer, fathers and mothers, and shepherds who keep watch over your souls.
 - Obey your leaders and submit to them; receive their watch-care rather than living as "a sheep without a shepherd."
@@ -133,7 +138,8 @@ Alluded to (no citation given in the transcript):
 - Ask for grace daily — be oiled against friction, anger, and resentment.
 - Pray "Lord, grow me… here I am, I'm putting my life on the altar for you"; aim to be like Christ on your deathbed, not still an infant in Christ.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 Quotes are reconstructed from the fragmented transcript by joining the speaker's lines; the wording is preserved.
 
@@ -142,6 +148,8 @@ Quotes are reconstructed from the fragmented transcript by joining the speaker's
 - "What's happening with the church? That's what history is about."
 - "God takes unholy men, women, children, makes them holy, places them back in an unholy world to learn to live sensibly, righteously, and godly."
 - "I don't want to be like me when I'm on my deathbed. Oh, God, deliver me from that."
+
+///
 
 
 ---

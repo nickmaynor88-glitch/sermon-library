@@ -23,7 +23,8 @@ source_file: The Superlative Riches of Christ.md
 
 *Transcript notes: speaker ("Ron") and date (12.03.23) are taken from the filename; the "season of lights" reference is consistent with early December. The transcript is essentially complete (opening prayer → body → closing prayer/amen), with some garbled trailing lines at the very end that appear to be transcription noise.*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Ephesians 3:20** — The sermon's anchor "superlative": God is "able to do far more abundantly beyond all that we ask or think, according to the power that works within us." Cited as an example of Paul's superlative language.
 - **Ephesians 3:8** — "To me, the very least of all saints, this grace was given"; the speaker says the title comes from here — "the unfathomable (unsearchable) riches of Christ."
@@ -52,7 +53,9 @@ source_file: The Superlative Riches of Christ.md
 - **2 Corinthians 8:9** (alluded in the closing prayer, not cited) — "He who was rich, for your sake became poor, so that you by His poverty might become rich." The speaker echoes this: Christ made poor so we might be made rich.
 - **"Third heaven"** (allusion to Paul's catch-up, cf. 2 Corinthians 12:2–4) — used metaphorically for being caught up in worship to behold Christ's riches.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening & the idea of the "superlative"**
   - Call to praise: "there are no exceptions here… we have so much to praise the Lord for."
@@ -134,7 +137,8 @@ source_file: The Superlative Riches of Christ.md
   - Closing prayer: "You made Him poor so that You could make us rich… what can we say except thank You, Lord Jesus."
   - Doxology / amen. (Transcript ends with some garbled trailing lines — likely transcription noise.)
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Superlative** — "A word that takes something to a higher level… to the highest level. Above and beyond normal." Many end in "-est" (greatest, fastest, most beautiful). Used to describe the riches we have in Christ.
 - **The unfathomable / unsearchable riches of Christ** (Ephesians 3:8) — riches that cannot be fully explored or exhausted; "you can't get to the bottom of them."
@@ -146,7 +150,8 @@ source_file: The Superlative Riches of Christ.md
 - **Growing in grace** — not by accumulation but by giving grace away ("give grace to someone else that's poor").
 - **The third heaven** (allusion) — used metaphorically for being caught up in worship to behold Christ's riches (cf. Paul's catch-up, 2 Corinthians 12).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Remember how poor you were without Christ, so you appreciate what you are in Him.
 - Grow in grace by giving it away — extend grace to someone who is poor.
@@ -157,13 +162,16 @@ source_file: The Superlative Riches of Christ.md
 - Forgive one another as Christ forgave you — "make your forgiveness overflow."
 - If you are still dead in trespasses, you are poor because you don't have Christ — believe in Him (John 3:16).
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "A superlative is a word that takes something to a higher level. Not just to a higher level, but to the highest level. Above and beyond normal."
 - "[Paul] becomes a poet in motion… grasping for superlatives."
 - "When we forget what we were, we won't appreciate what we are in Christ."
 - "You can't get to the bottom of the riches of Christ… you just can't do it."
 - "You made Him poor so that You could make us rich." (closing prayer)
+
+///
 
 
 ---

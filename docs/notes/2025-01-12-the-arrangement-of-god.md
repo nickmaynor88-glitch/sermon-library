@@ -42,7 +42,8 @@ Transcript notes:
 - In the intro he says "I didn't know who Ron was" amid describing his ignorance of the brethren, yet later says he met Ron and Wendy during that same season — the reference is ambiguous as transcribed.
 - Several references are alluded to without explicit citation (listed in Key Scripture References below).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Corinthians 12:18** — The main text: "but as it is, God arranged the members in the body" — "God arranged them, not you and I." The chapter is also surveyed broadly: the head of the body is Christ, and the body is made up of different parts (the big-toe/ankle imagery).
 - **2 Corinthians 10:4–5** — Read early as a window into Scott's early walk: "we destroy arguments and every lofty opinion raised against the knowledge of God" and "take every thought captive and make it obedient to Christ." (His reading of v4 is garbled in the transcript; v5 quoted accurately.)
@@ -63,7 +64,9 @@ Transcript notes:
 - **Ephesians 2 (alluded to, from prior teaching)** — "We've talked about how God made the two men one… He did it in Christ through the gospel" (cf. Ephesians 2:14–16).
 - **Acts 13 (mentioned, not read)** — Named as the passage showing "a way for people to leave a local body and move to something else"; Scott says, "we won't get there… but you'll have to look at that."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction — Scott's journey to a biblical church (personal illustration)
   - When he got saved he was teaching Sunday school at a Baptist church where "everyone in that church thought I was a godly man"; getting really saved meant realizing "I wasn't saved before."
@@ -146,7 +149,8 @@ Transcript notes:
   - Acknowledgment: God has made His Son the head; "we are all arranged parts in the body, your bride."
   - Petition: to grow "a little bit closer in knowing you" and in "knowing what our part is to play in your glorious church."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The arrangement of God (1 Corinthians 12:18)** — God Himself arranges the members in the body: "God arranged them, not you and I." Salvation is not self-placement; the saved are put into the body by God's sovereign arrangement.
 - **Partakers of the promise (Ephesians 3:6)** — The mystery: Gentiles are "fellow heirs, members of the same body, and partakers of the promise in Christ Jesus through the gospel." The promise came from the Old Testament — from God to the Jews — and Gentiles partake of it through the gospel.
@@ -157,7 +161,8 @@ Transcript notes:
 - **Perfected by a single offering (Hebrews 10:14)** — "For by a single offering he has perfected for all time those who are being sanctified" — the basis on which Gentiles become partakers of the promise; the new covenant writes God's laws on hearts and minds and remembers sins no more.
 - **The body of sin** — The present condition in which every member of the body lives, making submission to the head difficult: "it will be difficult because we all live in the body of sin. None of us have arrived."
 
-## Practical Application
+/// details | Practical Application
+
 
 - See yourself the way God sees you — in His arrangement, not your own estimate ("the way that God sees you… you're a sheep").
 - Don't move from church to church over preaching, classes, or music; God placed you in His body, and "that is not the picture that we get from the word of God."
@@ -171,13 +176,16 @@ Transcript notes:
 - Younger ones especially: learn your place — "starting at your toe is a good place to start."
 - Keep searching the unsearchable riches of Christ together — expect new thoughts about Christ around the table.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "I got so saved that I knew that I wasn't saved before."
 - "God arranged them, not you and I."
 - "There is no being saved by the Lord Jesus Christ that leaves you and I as useless."
 - "We have been arranged by a sovereign God."
 - "God is greater than our heart. God is greater than what you and I are feeling inside."
+
+///
 
 
 ---

@@ -22,7 +22,8 @@ Deviating from the congregation's regular series, the message takes its title an
 - The speaker states mid-sermon, "I'm going to have to cut the message short here" (around the ravens/lilies teaching, vv. 22–31), so that portion of the sermon appears abbreviated in the transcript.
 - Title and date come from the message itself and the filename (07.16.23); the speaker's full name is not given in the transcript ("Ron" per the filename; he calls out names — "Ron, Brian, David, Scott" — during the message).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Luke 12:13–34** — The main passage, read aloud in full; the source of every key word and maxim in the message.
 - **Luke 12:15** — "Beware and be on your guard against every form of greed, for not even when one has an abundance does his life consist of his possessions." Source of the key words *beware*, *greed*, and *possessions*.
@@ -42,7 +43,9 @@ Deviating from the congregation's regular series, the message takes its title an
 - **The Tenth Commandment, "thou shalt not covet"** — The sin under discussion; the speaker identifies it as one of the Ten Commandments but gives no book/chapter citation.
 - **The emblems (the Lord's Supper)** — Alluded to, not quoted: the Sunday emblems "speak to us… reminding us, you are not your own; you've been bought with a price."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: the insidious sin**
   - "Insidious" defined: working harm "in a slow and subtle way, like an insidious disease" — sly, treacherous, trapping; more dangerous than it appears.
@@ -104,7 +107,8 @@ Deviating from the congregation's regular series, the message takes its title an
   - "Steve Jobs never carried anything over on the other side. And you and I won't either. Life presents us with the opportunity to send it over — to invest in the eternal future."
 - **Closing prayer** — "Help us to be on guard for this most insidious sin of greed… the things of this world have a way of distracting us and possessing us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Insidious** — "to work harm in a slow and subtle way, like an insidious disease"; sly and treacherous; something that traps us and slowly does us harm, more dangerous than it appears.
 - **Greed (covetousness)** — the sister word for "covet" in the Greek of the Tenth Commandment; an insidious, universal sin ("every single one of us are prone to it") that, untreated, "will choke us… it'll kill us."
@@ -116,7 +120,8 @@ Deviating from the congregation's regular series, the message takes its title an
 - **Money-belts which do not wear out / unfailing treasure in heaven** — the Lord's closing advice: sell possessions, give to charity, invest with Him; treasure safe "not just for time, but… for all eternity."
 - **Stewardship** — "if you'll be my stewards… you're rich": holding riches loosely, doing business for God, using money for legitimate needs and the mission.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Take heed: "beware and be on your guard against every form of greed" — greed comes "in ever so many ways," and there are no exceptions.
 - Examine your treasure and therefore your heart: "Where your treasure is, that's where you'll find your heart… where's my heart this morning?"
@@ -130,13 +135,16 @@ Deviating from the congregation's regular series, the message takes its title an
 - Remember interruptions: death, sickness, and markets do not wait; "Steve Jobs never carried anything over on the other side. And you and I won't either."
 - Be a steward: "do business for me… and you'll have an eternal future."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Insidious means to, in most cases, to work harm in a slow and subtle way, like an insidious disease… it's something that's more dangerous than it might appear."
 - "Possessions have a way of possessing. That's the danger with possessions."
 - "A fool is someone who makes plans that don't include God… a fool is someone who makes no plans beyond the grave."
 - "Don't get caught up with possessions… it will strangle you. It will make a fool out of you."
 - "Where your treasure is, that's where you'll find your heart."
+
+///
 
 
 ---

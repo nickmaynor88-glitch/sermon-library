@@ -20,7 +20,8 @@ source_file: Peter's Parallel.md
 
 > Transcript note: title, speaker, and date are not stated inside the transcript itself; they are inferred from the filename ("02.5.23 Gordon Peter's Parallel"). The opening of the transcript contains repeated "1st Peter" lines (likely a transcription artifact), and the closing prayer section is partially garbled in places. Ron (Deuteronomy message earlier that morning) and Kevin (prayer) are mentioned as other participants.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Peter 1:9-25** — Read aloud at the start of the sermon (ESV): the prophets' careful search into Christ's sufferings and glories; prepare your minds for action; "be holy, for I am holy"; redeemed not with perishable things but with the precious blood of Christ; born again through the living and enduring word of God.
 - **1 Peter 1:18-19** — Explicitly cited: "knowing that you were not redeemed with perishable things like silver or gold... but with precious blood, as of a lamb unblemished and spotless, the blood of Christ." Used to ground the redemption parallel.
@@ -45,7 +46,9 @@ source_file: Peter's Parallel.md
 - **2 Corinthians 3:18** — Alluded to in the prayer: "being changed from glory to glory" (not cited).
 - **1 John 3:2** — Alluded to in the prayer: "one day being exactly like your Son" (not cited).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Introduction: picking up the 1 Peter study**
   - The speaker is comfortable with 1 Peter and continues the study begun a while ago.
@@ -131,7 +134,8 @@ source_file: Peter's Parallel.md
   - Israel's redemption ended in failure; ours is being changed from glory to glory (allusion), with the eternal hope of one day being exactly like His Son and being in a garden again — free at last from the messages [bonds?] of sin.
   - Requests: faithfulness, love and unity among the brethren, walking in the Spirit, sweet times with husbands/families, fellowship, displaying Christ in the workplace (e.g., at Walmart), prayer for the sick and kind acts for neighbors.
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Aliens (sojourners)** — "Not the ones that form outer space, but aliens who are not residents, non-residents. We don't belong here." Peter's audience, and us: not residents of this world.
 - **Tropes** — "Stories and themes and topics that come up again and again"; the device by which Peter places readers into a timeline parallel to Israel's story.
@@ -141,7 +145,8 @@ source_file: Peter's Parallel.md
 - **The kindness of the Lord (1 Peter 2:3)** — "His salvation from the slavery of sin... His power to change who we were into who He wants us to be." Tasting it is the caveat attached to the command to grow.
 - **Pure milk of the word (1 Peter 2:2)** — The word of God, longed for by newborn babies, by which believers "grow in respect to salvation."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Put aside all malice, deceit, hypocrisy, envy, and slander (1 Peter 2:1) — concretely: let go of anger when wronged, and lying, cheating, and stealing; "that's the old you, that's the Egyptian slave you, don't do that anymore."
 - Long for the pure milk of the word like newborn babies, so that by it you grow in respect to salvation.
@@ -152,7 +157,8 @@ source_file: Peter's Parallel.md
 - For those who have not tasted the Lord's kindness: God still offers redemption, salvation, and heavenly hope — "do not delay, for today is the day of salvation."
 - Live it out daily (from the closing prayer): love and be one with one another, display Christ at work and in ordinary errands, pray for the sick, perform kind acts and deeds for neighbors, and enjoy fellowship.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "God did not love us for any of these reasons. God chose to love Israel, and He chooses to love us, even though we were... evil, dead in our trespasses and sins... the chief of sinners, nothing but ashes to show for our life."
 - "We were purchased. We were redeemed. We used to be part of this world. We used to be the slaves of sin. And now God has redeemed us. What claim does sin have on us anymore?"
@@ -160,6 +166,8 @@ source_file: Peter's Parallel.md
 - "I was saved at a young age... then why do we still act like the Egyptians?"
 - "We are trudging through a desert, but hoping for a promised land, not of this earth."
 - "It is for the better price that we are redeemed, and it is for a better promised land that we are aiming."
+
+///
 
 
 ---

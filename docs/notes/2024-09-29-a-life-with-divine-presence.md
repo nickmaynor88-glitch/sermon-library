@@ -21,7 +21,8 @@ source_file: A Life with Divine Presence.md
 
 The sermon is threaded together by a song (learned from Claire that morning) whose refrain — "Your ways are higher than mine" — the speaker uses as his thematic frame. The quoted lines are song lyrics, not Scripture, and are kept distinct below.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 **Cited by the speaker (chapter/verse given):**
 
@@ -62,7 +63,9 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - **Joseph's name meaning** — "Jehovah has added" (referenced without citation).
 - **Moses** — Cited as the slave-becomes-prince pattern repeated "just 400 years later" (Exodus narrative, alluded to).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Framing theme: God's plans and higher ways**
   - Opens with Jeremiah's "plans I have for you" and Joseph's story (pit, sold into slavery, dungeon, reunion).
@@ -112,7 +115,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
   - A life lived in God's hands: "We should humble ourselves so that God can use our lives in His great plan."
   - Ends where it began: "God's ways are higher than ours."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **A life with divine presence** — Living each day in the knowledge of "the abiding presence of God"; "he knew that his life was in God's hands." (Title concept.)
 - **"The Lord was with Joseph"** — The recurring refrain (Genesis 39, four times in the chapter) that the speaker treats as the explanation for Joseph's prosperity in every circumstance.
@@ -124,7 +128,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - **Working heartily as unto the Lord (Colossians)** — Doing whatever the hand finds to do "as unto the Lord, to please God rather than man," in every station (house, jail, palace).
 - **Legacy of divine revelation** — The speaker counts God's appearances/speech: Abraham eight times, Isaac two times, Jacob seven times; Joseph received revelation through dreams (his own, the cupbearer's and baker's, and Pharaoh's). *The transcript's enumeration of Joseph's dream-count is somewhat unclear as recorded.*
 
-## Practical Application
+/// details | Practical Application
+
 
 - Emulate Joseph's character — humble, patient, a man of faith — as qualities "learned from his heavenly Father."
 - Do everything "heartily as unto the Lord," regardless of the task's stature (ditch-digging to serving a king), to please God rather than man.
@@ -138,7 +143,8 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - Read the Joseph story again and watch for the repeating things ("the Lord was with Joseph," rise-to-charge in every place).
 - Remember you have far more light than Joseph, yet his character in both adversity and prosperity is the pattern.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "If success inflates you, failure will crush you."
 - "Rejection did not crush him. Success did not inflate him. Sin did not embitter him. Power did not corrupt him. Revenge did not poison him."
@@ -146,13 +152,16 @@ The sermon is threaded together by a song (learned from Claire that morning) who
 - "We always want to exalt ourselves, and it's always the improper time. But if we just humbled ourselves under God's hand, he will exalt us in his time."
 - "There's no better author on the face of the earth or in heaven above than God."
 
-## Transcript Notes (fidelity flags)
+/// details | Transcript Notes (fidelity flags)
+
 
 - The transcript is a single continuous message and appears complete from opening to closing.
 - Some passages are garbled or ambiguous as recorded and are flagged above rather than smoothed over: the family/relative wording around the stolen idols ("his mother lied to his grandfather"), the dream-count enumeration, and the "Ephraim means double ash heap / I shall be doubly fruitful" line.
 - Proper nouns are rendered as spoken (e.g., "Lahrenburg," likely Laurinburg; "Zephanath Penia," likely Zaphnath-Paaneah) and are not corrected here.
 - The song lyrics quoted throughout are from a song the speaker learned from "Claire" that morning; they are used as a thematic frame and are not treated as Scripture.
 - Several statements are the speaker's personal convictions or illustrations (the hunting story with his father, the congregation's origins, "I believe he did that," "no one would have survived the famine. I believe that") and are marked or kept distinct from doctrine.
+
+///
 
 
 ---

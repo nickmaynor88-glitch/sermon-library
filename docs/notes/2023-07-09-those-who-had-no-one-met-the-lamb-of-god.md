@@ -22,7 +22,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - This is an open-meeting talk (not a pulpit sermon), given while the speaker has been focusing on Hebrews 12 for many weeks.
 - Main theme: two people who "had no one" — the invalid at Bethesda (John 5) and the woman caught in adultery (John 8) — met the Lamb of God; now believers "have someone" (Christ), so at the end of the rope Romans 8:1 settles it: there is now no condemnation for those in Christ Jesus.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Hebrews 12:3** — The verse read as the anchor of the talk (speaker's rendering): "consider him who endured from sinners such hostility against himself so that you will not grow weary and faint hearted." The speaker has been focusing on Hebrews 12 for many weeks.
 - **Luke 7 (the centurion)** — Referenced as a story the speaker loves; no specific verse cited. Point: even the most "grit-filled" man lacked real grit until he met Jesus.
@@ -41,7 +42,9 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - **Romans 8:1** — "There is now no condemnation for those who are in Christ Jesus" — the closing anchor of the talk.
 - **"Lamb of God" / "King of kings and Lord of lords"** — Titles used repeatedly by the speaker; no specific reference cited.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction: Hebrews 12:3 as a rock for the soul
   - The verse has rotated in his mind like the digital signs at Madison Square Garden — "the same message, it goes around and around and around" (personal illustration).
@@ -82,7 +85,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
   - "There is now no condemnation for those who are in Christ Jesus" (Romans 8:1).
   - "You and I have the only someone that we need for our eternal problems, our eternal issues. And thank God He's been provided for us."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Invalid** — The speaker's discussion: the modern image is someone who can't do for themselves (bed or wheelchair), but the biblical gamut is broader — John 5:3 calls them "blind, lame, and paralyzed." He admits blindness or lameness would make him "feel like an invalid" even if it weren't the full definition.
 - **Grit** — Real grit does not come from human resolve; "the only way you're going to get it is by meeting Jesus" — even the grittiest man (the Luke 7 centurion) lacked it without Christ.
@@ -90,7 +94,8 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - **"I have no one"** — The honest recognition that no human can help (no one to pick you up and put you in the water); the speaker says every saved person has said these truest words.
 - **No condemnation (Romans 8:1)** — The settling word for the believer at the end of the rope: "there is now no condemnation for those who are in Christ Jesus."
 
-## Practical Application
+/// details | Practical Application
+
 
 - Be willing to listen — the two stories teach that "all you and I have to do is to be willing to listen."
 - When remedies and people fail (the speaker's GSE example), stop looking at the water — the wrong direction, the wrong person — and turn to Christ.
@@ -99,13 +104,16 @@ source_file: Those Who Had No One Met the Lamb of God.md
 - Let affliction remind you of your sin and drive you to mercy, not condemnation — "if I didn't have Him, if you didn't have Him, that's where you'd be in life."
 - Rest in the provision: the only someone needed for eternal problems "has been provided for us."
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "There's only one person that can give a man any grit… The only way you're going to get it is by meeting Jesus."
 - "And this man said the truest words that ever a man ever said… Sir, I have no one."
 - "There are men sitting there, bouncing rocks in their hands, just waiting. Just waiting for the first person to throw."
 - "Two powerful stories of a man and a woman that had no one. They didn't have the right one. And He entered their lives."
 - "You and I have the only someone that we need for our eternal problems, our eternal issues. And thank God He's been provided for us."
+
+///
 
 
 ---

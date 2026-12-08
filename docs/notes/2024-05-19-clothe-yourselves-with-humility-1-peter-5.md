@@ -22,7 +22,8 @@ source_file: Clothe Yourselves with Humility (1 Peter 5).md
 
 The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great Bible memory verse: "Clothe yourselves with humility toward one another, for God is opposed to the proud, but gives grace to the humble."
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **1 Peter 5:1–14** — The primary text; the full chapter is read at the opening (vv. 1–11, then the closing greetings vv. 12–14: Silvanus, "she who is in Babylon," Mark, the kiss of love, peace to all in Christ).
 - **1 Peter 5:5** — Named the crux verse of the chapter and a recommended memory verse: humility toward one another; God opposes the proud, gives grace to the humble.
@@ -39,7 +40,9 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - **Sparrow teaching (alluded, not cited)** — Opened by referencing a previous message: "two sparrows sold for a cent, and God knows when they fall… you're more valuable than a sparrow" (the speaker gives no citation; cf. Matthew 10:29–30; Luke 12:6–7).
 - **Hannah (alluded, not cited)** — In the praying duke illustration: "just like Hannah… his lips were moving, but he wasn't saying anything" (cf. 1 Samuel 1; no citation given).
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - Introduction
   - (personal illustration) Asked while in Texas (he first says Florida, corrects to Texas) why he preaches on a given subject, he answered that he simply started studying 1 Peter — "the least spiritual reason ever" — and resolved to get through the whole book.
@@ -95,7 +98,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
   - The speaker's closing irony: Peter — the man who once argued he was the greatest (Matthew 16:23) — was taught by Jesus, and now teaches us.
   - The charge: not to be the greatest, but to make it your ambition to elevate those around you and take the lower place, clothing yourselves with humility toward all whom you see. "Let's learn this lesson from Peter."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Humility** — Not simply deference to elders, but "a constant and open preference to one another's interests"; something believers are commanded to *clothe themselves with*.
 - **The three steps on the path to humility** — (1) treat others as more important than yourself (outward); (2) consider others' interests more important than your own (inward); (3) believe others deserve to be treated better than yourself (impossible in the flesh; the work of the Holy Spirit).
@@ -108,7 +112,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - **The unfading crown of glory** — The reward promised to under-shepherds who tend the flock faithfully when the chief Shepherd appears.
 - **Active listening** — A term the speaker learned (he calls it "a buzzword"): asking substantive questions that elicit people to think, share, and be heard.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Be humble by example: demonstrate the path by treating others as more important than yourself; if you need to learn, look at the church's example (Ron) and emulate it.
 - Don't talk the entire time: show others their interests matter by asking real, substantive questions — e.g., "What was the most wonderful thing that happened to you this week? What was your best day?" — using superlatives that make people think, then listen.
@@ -119,7 +124,8 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - Watch whose interests you are setting your mind on: man's interests align you with the prowling lion; God's interests mean placing others first.
 - Resist the devil, firm in faith, knowing the same sufferings are being accomplished by brethren in the world — and trust the God of all grace to perfect, confirm, strengthen, and establish you.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 *Quotes are stitched from the line-by-line transcript fragments; wording is preserved as spoken.*
 
@@ -129,12 +135,15 @@ The speaker identifies 1 Peter 5:5 as the crux of the whole chapter and a great 
 - "The one who prays little, trusts little in God. If you pray often, your humility will increase."
 - "Not to be the greatest, but to make it your ambition to elevate those around you, and take the lower place by clothing yourselves with humility toward all those that you see around you."
 
-## Books & Other References Mentioned
+/// details | Books & Other References Mentioned
+
 
 - *Humility* by Andrew Murray — given to the speaker by Ron, with the "100 ways I am proud" assignment; "highly recommend it."
 - *With Christ in the School of Prayer* — described as reading almost like a devotional, with short chapters; source of the praying-duke illustration (the speaker does not name the author).
 - Quote attributed by the speaker to Mary Crowley: "Every evening I turn my worries over to God. He's going to be up all night anyways."
 - The church elder "Ron" — the running personal example of a humble leader throughout the sermon.
+
+///
 
 
 ---

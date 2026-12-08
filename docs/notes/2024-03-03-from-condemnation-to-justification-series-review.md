@@ -23,7 +23,8 @@ A review message summarizing the series on moving **from condemnation to justifi
 
 The transcript appears complete (it opens with an introduction and closes with a closing prayer and "amen"), but it is a verbatim transcription with many fragments, repetitions, and at least a few apparent citation slips (flagged at the end).
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 ### Cited explicitly by the speaker
 
@@ -71,7 +72,9 @@ The transcript appears complete (it opens with an introduction and closes with a
 - **Mark 12:30–31 (concept)** — Loving God with heart, soul, mind, strength and loving neighbor (inside the Ryle passage).
 - **Psalm 39:6 (as cited)** — Called "one of my favorite verses," with the phrase "In thy light we see light" quoted. *Note: that phrase appears in Psalm 36:9; the citation is garbled in the transcript and cannot be resolved with certainty.*
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Purpose: a review of the series**
   - The speaker is passionate about the series and wants everyone "on the same page, the same mind."
@@ -172,7 +175,8 @@ The transcript appears complete (it opens with an introduction and closes with a
   - "That's where we'll start next time: the marks of justification."
   - Closing prayer: thanks for these searching truths; it took "the death of Your Son" to move a sinner from the bonds of fallen Adam into the glorious light of the gospel; the Spirit is still at work; prayer that the truths search the congregation, burn afresh on their souls, create new zeal in the justified, and bow the unsaved "in submission at the foot of the cross." "In Jesus' name, amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **Believing (John 3:36)** — Not "simple acquiescence," not "agreeing to some facts about the Lord Jesus Christ"; deeper than mental agreement, and inseparable from obedience to the Son.
 - **Condemnation (speaker's working definition)** — "The righteous declaration of a holy God that all have sinned, that if you die in your sins, you will be sentenced to death and the lake of fire for all eternity." He notes it is not exhaustive, "a good working definition."
@@ -185,7 +189,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - **Strive / agonize (Luke 13:24)** — "Strive" to enter the narrow door; the speaker derives "agonize" from the Greek behind it: entry into the kingdom involves agony, effort, cost-counting.
 - **The regenerate man (via J.C. Ryle)** — The one born again, moved from condemnation to justification, evidenced by: a reality of holiness, a new interest in God's will, love for righteousness despite stumbling, continual looking to Christ as Savior and friend, humility over sin, and renewed assurance through Word and table.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Do not leave uncertain about your standing: "I think so, maybe, I hope so" is rejected. Know exactly where you stand before a holy God.
 - "Test yourselves" (2 Corinthians 13:5): is your relationship with God based on divine realities — encounter with God, with the Spirit, through the Word, with Christ Himself?
@@ -198,7 +203,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - For the justified: stay on the altar — "staying on that altar is the most difficult thing that we'll ever do"; expect agony, expect stumbling, yet look to Christ, feed on Word and table, and watch for the marks of justification on your soul (next message).
 - Lives shaped by the Word "day by day, moment by moment, more and more like Jesus" — the song's petition, taken as the goal of the Christian life.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "The whole Word of God from beginning to the end is meant to call us to the cross."
 - "These are professors, not possessors."
@@ -206,7 +212,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - "A sinner must hear the voice of God through the word of God, having been convicted by the Spirit of God, to believe in the Son of God and confess Jesus Christ as Lord."
 - "I'm not what I ought to be… but I'm not what I used to be. By the grace of God I am what I am."
 
-## Transcript Notes & Flags
+/// details | Transcript Notes & Flags
+
 
 - **No title, speaker surname, or date stated in the transcript itself.** Title above is descriptive; speaker "Ron" and date 2024-03-03 come from the filename. A "Nathan" is referenced as running the slides ("Do we have that slide, Nathan?").
 - **Apparent citation slips in the transcript** (quoted text recorded as the speaker said it, with the discrepancy noted):
@@ -217,6 +224,8 @@ The transcript appears complete (it opens with an introduction and closes with a
 - **"Justified by works" fragment** — recorded but not developed; see the outline note. Do not read it as a doctrine taught here.
 - **Illustrations vs. doctrine** — the cousin's death, the speaker's own "Not now" conversion memory, the "ton of bricks" realization, Clarence English and the hymn, and the ship image are personal illustrations/testimony, not doctrinal statements. The J.C. Ryle material is quoted/paraphrased by the speaker, not his own wording.
 - **Transcript quality** — verbatim transcription with heavy fragmentation (many one- or two-word lines); meaning was reconstructed from context where the fragments were dense. The recording appears to run to completion (closing prayer, "amen").
+
+///
 
 
 ---

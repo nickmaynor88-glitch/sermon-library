@@ -23,7 +23,8 @@ source_file: Easter Sunday Sermon.md
 
 **Easter Sunday — The Risen Christ in Glory.** A concise summary of the core message: The risen, ascended, glorified Christ is the promised Seed who crushed Satan's head, the suffering Servant predicted by the prophets, the Lord who testified to His own death and resurrection, and the living Savior whose resurrection power now delivers His people from fear, confusion, doubt, and failure — and who will one day raise them bodily.
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 *Explicitly cited by the speaker:*
 - **Revelation 1:4-8** — The opening reading: grace and peace from the risen Lord; Christ as faithful witness, firstborn of the dead, ruler of the kings of the earth; "to him who loves us and released us from our sins by his blood"; made us a kingdom, priests to God; "behold, he comes with the clouds"; every eye will see him; "I am the Alpha and the Omega."
@@ -60,7 +61,9 @@ source_file: Easter Sunday Sermon.md
 - **The Lord's Supper** — "We were able to break this loaf and drink this cup" (alludes to the ordinance, 1 Corinthians 11 / Luke 22; no citation given).
 - **Revelation 11:15** — The closing hymn: "The kingdom of this world is become the kingdom of the Lord and of His Christ... King of kings."
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **Opening: the last glimpse and the coming glory**
   - After the resurrection Christ was on the earth 40 days, appeared to the disciples and to 500 at once; then "a cloud received him out of their sight" — the last glimpse until God gives a glimpse of the Lord in glory (Acts 1 / Luke 24 alluded to).
@@ -131,7 +134,8 @@ source_file: Easter Sunday Sermon.md
   - The salvation call — "confess with my mouth Jesus as Lord and believe in your heart that God raised him from the dead; thou shalt be saved" (Romans 10:9 alluded to).
   - Closing hymns — "Low in the grave he lay... he arose a victor"; "I serve a risen Savior"; "Alleluia, the kingdom of this world is become the kingdom of the Lord and of His Christ... King of kings." Ends "Alleluia. Amen."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **The keys of death and Hades** — Christ holds the keys (Revelation 1:18); "one day I'll open death and Hades." Death "could not keep its prey."
 - **Lamb and Lion** — "He was the lamb on the cross, but he's the lion of Judah now" (the humbled sacrifice is now the reigning glorified Christ).
@@ -141,7 +145,8 @@ source_file: Easter Sunday Sermon.md
 - **Resurrection victory** — The risen Christ appears to remove specific human states: despair (Mary Magdalene), confusion (Emmaus), fear (the locked room), doubt (Thomas), and failure (Peter).
 - **The bodily resurrection** — A future perfect resurrected body in which present scars are gone (1 Thessalonians 4; 1 Corinthians 15).
 
-## Practical Application
+/// details | Practical Application
+
 
 - Look to the cross of Calvary to know the love of Christ — "no one here can doubt the love of Christ."
 - To be released from sins, "put our faith in him... go to that cross, bow our knees, and call upon him."
@@ -152,13 +157,16 @@ source_file: Easter Sunday Sermon.md
 - Be saved: "confess with my mouth Jesus as Lord and believe in your heart that God raised him from the dead."
 - End where John ended — falling at his feet.
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "Behold, death could not keep its prey... that will never happen again."
 - "He was the lamb on the cross. But he's the lion of Judah now."
 - "Nothing gets us into more confusion than our own thoughts about anything."
 - "Your failures are not final. I'm greater than your failures."
 - "I serve a risen Savior, he's in the world today."
+
+///
 
 
 ---

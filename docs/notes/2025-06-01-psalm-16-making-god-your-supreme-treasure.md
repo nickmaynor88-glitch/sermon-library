@@ -26,7 +26,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 
 *Main theme in the preacher's words: "Psalm 16 is how we can get everlasting pleasures. David learned it, and David is sharing it with us."*
 
-## Key Scripture References
+/// details | Key Scripture References
+
 
 - **Psalm 16:1–6** — Read in full at the opening. The first section of the psalm: how we make the Lord our supreme treasure (the means of supreme joy).
 - **Psalm 16:3** — "the majestic ones in whom is all my delight" — used to teach that choosing Christ produces friendship and fellowship with believers.
@@ -46,7 +47,9 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - **Cities of refuge** (alluded to, no reference given) — Israel's cities where one who killed accidentally could flee; used as a type of Christ, our refuge.
 - **Paul's conversion** (alluded to, no reference given) — "Lord… I am Jesus whom you are persecuting"; used to contrast knowing *about* Christ with *knowing* Christ.
 
-## Main Outline
+/// details | Main Outline
+    open: true
+
 
 - **The world's search for pleasure fails**
   - David had everything the world offers: many wives, magnificent palaces, horses, an army, conquered countries, money, success — yet learned "that's not sufficient."
@@ -103,7 +106,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
   - "My acquaintance will be with Your children, my brethren. I will be satisfied in this world."
   - Closing prayer: to understand His word and live according to it in obedience, "so that we will have joy in our life."
 
-## Key Definitions / Theological Concepts
+/// details | Key Definitions / Theological Concepts
+
 
 - **"God" (Elohim, Ps 16:1)** — explained by the speaker as "infinite strength"; the confession of our need: "I do not have strength… the enemy is much stronger than me."
 - **"Lord" (Yahweh)** — the personal covenant Lord, the almighty God, without beginning or end; the God who revealed Himself as "I AM WHO I AM" to Moses.
@@ -115,7 +119,8 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - **Supreme treasure / the choice** — making the Almighty God the supreme treasure brings everything needed and full satisfaction; it is the means to "supreme joy, pleasure."
 - **The life apart from Christ** — described via James 4 as "the lust of life": sadness, helplessness, fear, uncertainties, calamities — a mist that vanishes.
 
-## Practical Application
+/// details | Practical Application
+
 
 - Make the choice personal and explicit: tell God, "You are my God, my Lord" — He is the ruler, you are His servant ("Tell me what to do. I will do it").
 - Decide what to let go: whatever you are holding or thinking is important must be released to gain eternal joy (the speaker intentionally leaves the list unspoken — "you know what they are").
@@ -126,13 +131,16 @@ source_file: Psalm 16 - Making God Your Supreme Treasure.md
 - Pursue intimate knowledge of Christ, not just knowledge about Him — Paul's standard: count everything loss for the surpassing value of knowing Christ.
 - When problems "kill our joy," take refuge in God rather than yourself (v. 1: "Preserve me… for in You I take refuge").
 
-## Memorable Quotes
+/// details | Memorable Quotes
+
 
 - "When we make the Almighty God our supreme treasure, we will have all that we need, and we will be satisfied."
 - "Later he found that in your presence there is fullness of joy, and at your hand are pleasures for evermore." (quoting Psalm 16:11)
 - "To almighty God, he is telling, God, almighty God, the ruler of everything, I am your servant."
 - "He gave up all things in view of the surpassing value of knowing Christ Jesus, my Lord."
 - "It's a personal choice… Don't say that God didn't give it. God has given to us. It is our choice."
+
+///
 
 
 ---
