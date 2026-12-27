@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Build the Sermon Library static site from markdown notes.
+"""Build the Sermon Library site from markdown notes.
 
 Source of truth: the notes folder (default: C:\\Users\\Admin\\Desktop\\TempNotes).
-Everything under docs/ and mkdocs.yml is GENERATED on each run.
+Everything under docs/ is GENERATED on each run; v2/build.py then turns it into site/.
 
 Usage:
-    python build_site.py [--source PATH] [--no-build]
+    python build_site.py [--source PATH] [--from-repo] [--no-build]
 
 After adding/editing notes in the source folder, just re-run this script.
 """
@@ -15,7 +15,7 @@ import shutil
 import subprocess
 import sys
 import unicodedata
-from collections import Counter, defaultdict
+from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
 
@@ -29,7 +29,6 @@ DEFAULT_SOURCE = r"C:\Users\Admin\Desktop\TempNotes"
 SITE_NAME = "Sermon Library"
 SITE_DESCRIPTION = "A searchable library of sermon and meeting notes."
 SITE_URL = "https://nickmaynor88-glitch.github.io/sermon-library"
-REPO_URL = "https://github.com/nickmaynor88-glitch/sermon-library"
 
 # Editorial merges for series names (keys are lowercase, parentheses stripped).
 # Adjust or add entries here if two series should be one.
@@ -51,78 +50,11 @@ SPEAKER_MERGES = {
 FIM = re.compile(r"^---\s*\n(.*?)\n---", re.S)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
-# Simple cross favicon (SVG) — regenerated into docs/ on every build.
-FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#3f51b5"/><path d="M16 7v18M10 13h12" stroke="#fff" stroke-width="3.2" stroke-linecap="round" fill="none"/></svg>"""
-
 # Sections that stay expanded by default (normalized: lowercase, alphanumerics only).
 # Everything else in a note renders as a collapsible block; the title/theme
 # summary above the first ## heading is always visible.
 DEFAULT_OPEN_SECTIONS = {"main outline"}
 
-# Expand-all/collapse-all toolbar + print handling, regenerated into docs/ each build.
-EXPAND_ALL_JS = """(function () {
-  function init() {
-    var article = document.querySelector(".md-content article");
-    if (!article) return;
-    if (article.querySelectorAll("details").length < 2) return;
-    var bar = document.createElement("div");
-    bar.className = "expand-all-bar";
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "expand-all-btn";
-    btn.textContent = "Expand all";
-    bar.appendChild(btn);
-    article.insertBefore(bar, article.firstChild);
-    btn.addEventListener("click", function () {
-      var all = article.querySelectorAll("details");
-      var anyClosed = Array.prototype.some.call(all, function (d) { return !d.open; });
-      Array.prototype.forEach.call(all, function (d) { d.open = anyClosed; });
-      btn.textContent = anyClosed ? "Collapse all" : "Expand all";
-    });
-    window.addEventListener("beforeprint", function () {
-      Array.prototype.forEach.call(article.querySelectorAll("details"), function (d) {
-        d.setAttribute("data-prev-open", d.open ? "1" : "0");
-        d.open = true;
-      });
-    });
-    window.addEventListener("afterprint", function () {
-      Array.prototype.forEach.call(article.querySelectorAll("details[data-prev-open]"), function (d) {
-        d.open = d.getAttribute("data-prev-open") === "1";
-        d.removeAttribute("data-prev-open");
-      });
-    });
-  }
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
-})();
-"""
-
-EXPAND_ALL_CSS = """.expand-all-bar {
-  margin: 0 0 1em;
-  text-align: right;
-}
-.expand-all-btn {
-  font: inherit;
-  font-size: .68rem;
-  padding: .4em .9em;
-  border: 1px solid rgba(0, 0, 0, .26);
-  border-radius: .1rem;
-  background: transparent;
-  color: var(--md-default-fg-color--light, #555);
-  cursor: pointer;
-  transition: color .125s, border-color .125s;
-}
-.expand-all-btn:hover {
-  color: var(--md-accent-fg-color, #4051b5);
-  border-color: var(--md-accent-fg-color, #4051b5);
-}
-@media print {
-  .expand-all-bar { display: none; }
-}
-"""
 PART_RE = re.compile(
     r"\s*[\u2014\u2013\-]?\s*\(?\s*(?:part|pt\.?|message|msg\.?|#)\s*\d+\s*\)?\s*$",
     re.I,
@@ -371,247 +303,34 @@ def write_note(rec, used_slugs) -> str:
     return slug
 
 
-def md_link(rec, prefix="../notes/") -> str:
-    # Links MUST target .md files, not directory URLs: MkDocs rewrites .md
-    # links to correct relative URLs (relativedelta), but leaves directory-
-    # style links as-is, which 404 on pages one directory deep.
-    return f"[{rec['nav_title']}]({prefix}{rec['slug']}.md)"
-
-
-def sort_key(r):
-    return (r["iso"] or "0000-00-00",)
-
-
-def write_browse_pages(records):
-    by_speaker = defaultdict(list)
-    by_series = defaultdict(list)
-    by_year = defaultdict(list)
-    by_book = defaultdict(list)
-    for r in sorted(records, key=sort_key, reverse=True):
-        by_speaker[r["speaker"]].append(r)
-        if r["series"]:
-            by_series[r["series"]].append(r)
-        if r["year"]:
-            by_year[r["year"]].append(r)
-        for ref in r["scripture"]:
-            ref_s = str(ref)
-            ref_clean = re.sub(r"\s*\([^)]*\)\s*", " ", ref_s).strip(" .,;:-")
-            m = re.match(r"^((?:[1-3IVX]+\s+)?[A-Za-z]+(?:\s+[A-Za-z]+)*?)\s*(?=[\d:])", ref_clean)
-            book = (m.group(1) if m else ref_clean).strip() or ref_s
-            by_book[book].append((ref_s, r))
-
-    # speakers
-    parts = ["# Browse by Speaker\n"]
-    for name in sorted(by_speaker, key=lambda n: (-len(by_speaker[n]), n)):
-        rs = by_speaker[name]
-        parts.append(f"## {name} ({len(rs)})\n")
-        for r in sorted(rs, key=sort_key, reverse=True):
-            d = f" — {pretty_date(r['iso'])}" if r["iso"] else ""
-            parts.append(f"- {md_link(r)}{d}")
-        parts.append("")
-    (DOCS / "browse" / "speakers.md").write_text("\n".join(parts), encoding="utf-8")
-
-    # series
-    parts = ["# Browse by Series\n"]
-    for name in sorted(by_series, key=lambda n: (-len(by_series[n]), n)):
-        rs = by_series[name]
-        parts.append(f"## {name} ({len(rs)})\n")
-        for r in sorted(rs, key=sort_key):
-            d = f" — {pretty_date(r['iso'])}" if r["iso"] else ""
-            parts.append(f"- {md_link(r)}{d}")
-        parts.append("")
-    (DOCS / "browse" / "series.md").write_text("\n".join(parts), encoding="utf-8")
-
-    # scripture
-    parts = ["# Browse by Scripture\n", "Messages grouped by the book of the Bible referenced in each note.\n"]
-    for book in sorted(by_book, key=str.lower):
-        entries = by_book[book]
-        parts.append(f"## {book} ({len(entries)} references)\n")
-        seen = set()
-        for ref, r in sorted(entries, key=lambda x: x[1]["iso"] or "", reverse=True):
-            if r["slug"] in seen:
-                continue
-            seen.add(r["slug"])
-            d = f" — {pretty_date(r['iso'])}" if r["iso"] else ""
-            parts.append(f"- **{ref}** — {md_link(r)}{d}")
-        parts.append("")
-    (DOCS / "browse" / "scripture.md").write_text("\n".join(parts), encoding="utf-8")
-
-    # chronology
-    parts = ["# Chronology\n", "Newest first.\n"]
-    for year in sorted(by_year, reverse=True):
-        rs = by_year[year]
-        parts.append(f"## {year} ({len(rs)})\n")
-        for r in sorted(rs, key=sort_key, reverse=True):
-            d = pretty_date(r["iso"]) if r["iso"] else "Undated"
-            sp = f" — {r['speaker']}" if r["speaker"] and r["speaker"] != "Unknown" else ""
-            parts.append(f"- **{d}**{sp} — {md_link(r)}")
-        parts.append("")
-    undated = [r for r in records if not r["year"]]
-    if undated:
-        parts.append(f"## Undated ({len(undated)})\n")
-        for r in sorted(undated, key=sort_key):
-            parts.append(f"- {md_link(r)}")
-        parts.append("")
-    (DOCS / "browse" / "chronology.md").write_text("\n".join(parts), encoding="utf-8")
-
-    # tags index (generated here; Material's tags plugin was removed — its
-    # chips are decorative and it no longer generates linked tag pages)
-    by_tag = defaultdict(list)
-    for r in records:
-        for t in r["tags"]:
-            by_tag[str(t)].append(r)
-    parts = ["# Browse by Topic\n", "Every topic tag used across the library.\n"]
-    for tag in sorted(by_tag, key=lambda t: (-len(by_tag[t]), t.lower())):
-        rs = by_tag[tag]
-        parts.append(f"## {tag} ({len(rs)}) {{#{slugify(tag)}}}\n")
-        for r in sorted(rs, key=sort_key, reverse=True):
-            d = f" — {pretty_date(r['iso'])}" if r["iso"] else ""
-            parts.append(f"- {md_link(r)}{d}")
-        parts.append("")
-    (DOCS / "browse" / "tags.md").write_text("\n".join(parts), encoding="utf-8")
-    return by_year
-
-
-def write_home(records, by_year):
-    dates = [r["iso"] for r in records if r["iso"]]
-    speakers = {r["speaker"] for r in records}
-    series = {r["series"] for r in records if r["series"]}
-    latest = sorted(records, key=sort_key, reverse=True)[:12]
-    parts = [
-        f"# {SITE_NAME}\n",
-        f"**{len(records)} messages** from **{min(dates)[:4] if dates else '?'}–{max(dates)[:4] if dates else '?'}**"
-        f" by **{len(speakers)} speakers**, in **{len(series)} series**.\n",
-        "Use the **search box** (top right, or press `/`) to search every message full-text.",
-        "Or browse:\n",
-        "- [By speaker](browse/speakers.md)",
-        "- [By series](browse/series.md)",
-        "- [By scripture](browse/scripture.md)",
-        "- [Chronologically](browse/chronology.md)",
-        "- [By topic tag](browse/tags.md)\n",
-        "## Latest messages\n",
-    ]
-    for r in latest:
-        d = pretty_date(r["iso"]) if r["iso"] else "Undated"
-        sp = f" · {r['speaker']}" if r["speaker"] and r["speaker"] != "Unknown" else ""
-        parts.append(f"- **{d}**{sp} — {md_link(r, prefix='notes/')}")
-    parts.append("")
-    (DOCS / "index.md").write_text("\n".join(parts), encoding="utf-8")
-
-
-def write_mkdocs(records, by_year):
-    notes_nav = []
-    for year in sorted(by_year, reverse=True):
-        rs = sorted(by_year[year], key=sort_key, reverse=True)
-        notes_nav.append({f"{year} ({len(rs)})": [{r["nav_title"]: f"notes/{r['slug']}.md"} for r in rs]})
-    undated = [r for r in records if not r["year"]]
-    if undated:
-        notes_nav.append({f"Undated ({len(undated)})": [{r["nav_title"]: f"notes/{r['slug']}.md"} for r in sorted(undated, key=sort_key)]})
-
-    cfg = {
-        "site_name": SITE_NAME,
-        "site_description": SITE_DESCRIPTION,
-        "theme": {
-            "name": "material",
-            "language": "en",
-            "favicon": "favicon.svg",
-            "features": [
-                "navigation.sections",
-                "navigation.top",
-                "search.suggest",
-                "search.highlight",
-                "search.share",
-                "toc.follow",
-            ],
-            "palette": [
-                {"scheme": "default", "toggle": {"icon": "material/lightbulb-auto", "name": "Switch theme"}},
-                {"scheme": "slate", "toggle": {"icon": "material/lightbulb-auto", "name": "Switch theme"}},
-            ],
-        },
-        "markdown_extensions": [
-            {"toc": {"permalink": True}},
-            "admonition",
-            "attr_list",
-            "pymdownx.blocks.details",
-        ],
-        "extra_javascript": ["assets/expand-all.js"],
-        "extra_css": ["assets/expand-all.css"],
-        "plugins": [
-            "search",
-        ],
-        "nav": [
-            {"Home": "index.md"},
-            {
-                "Browse": [
-                    {"Speakers": "browse/speakers.md"},
-                    {"Series": "browse/series.md"},
-                    {"Scripture": "browse/scripture.md"},
-                    {"Chronology": "browse/chronology.md"},
-                    {"Tags": "browse/tags.md"},
-                ]
-            },
-            {"Messages": notes_nav},
-        ],
-    }
-    if SITE_URL:
-        cfg["site_url"] = SITE_URL
-    if REPO_URL:
-        cfg["repo_url"] = REPO_URL
-    header = (
-        "# GENERATED by build_site.py — edit the source notes instead.\n"
-        f"# Source folder: {DEFAULT_SOURCE}\n"
-    )
-    (PROJECT / "mkdocs.yml").write_text(header + yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True, width=10000), encoding="utf-8")
-
-
 # ----------------------------------------------------------------- main -----
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--source", default=DEFAULT_SOURCE)
-    ap.add_argument("--no-build", action="store_true", help="generate docs only, skip mkdocs build")
+    ap.add_argument("--from-repo", action="store_true",
+                    help="build from the notes already in docs/notes instead of the source folder")
+    ap.add_argument("--no-build", action="store_true", help="refresh docs/notes only, skip building the site")
     args = ap.parse_args()
-    source = Path(args.source)
-    if not source.is_dir():
-        sys.exit(f"Source folder not found: {source}")
 
-    records = load_records(source)
-    if not records:
-        sys.exit(f"No .md files found in {source}")
-
-    if DOCS.exists():
-        shutil.rmtree(DOCS)
-    (DOCS / "notes").mkdir(parents=True)
-    (DOCS / "browse").mkdir(parents=True)
-    (DOCS / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
-    (DOCS / "assets").mkdir(exist_ok=True)
-    (DOCS / "assets" / "expand-all.js").write_text(EXPAND_ALL_JS, encoding="utf-8")
-    (DOCS / "assets" / "expand-all.css").write_text(EXPAND_ALL_CSS, encoding="utf-8")
-
-    used_slugs = set()
-    for rec in records:
-        write_note(rec, used_slugs)
-    by_year = write_browse_pages(records)
-    write_home(records, by_year)
-    write_mkdocs(records, by_year)
-
-    n_series = len({r["series"] for r in records if r["series"]})
-    print(f"Generated docs for {len(records)} notes ({n_series} series, "
-          f"{len({r['speaker'] for r in records})} speakers).")
+    if not args.from_repo:
+        source = Path(args.source)
+        if not source.is_dir():
+            sys.exit(f"Source folder not found: {source}")
+        records = load_records(source)
+        if not records:
+            sys.exit(f"No .md files found in {source}")
+        if DOCS.exists():
+            shutil.rmtree(DOCS)
+        (DOCS / "notes").mkdir(parents=True)
+        used_slugs = set()
+        for rec in records:
+            write_note(rec, used_slugs)
+        print(f"Refreshed docs/notes with {len(records)} notes.")
 
     if args.no_build:
         return
-    result = subprocess.run(
-        [sys.executable, "-m", "mkdocs", "build", "-f", str(PROJECT / "mkdocs.yml")],
-        cwd=PROJECT, capture_output=True, text=True,
-    )
-    out = (result.stdout or "") + (result.stderr or "")
-    for line in out.splitlines():
-        if "WARNING" in line or "ERROR" in line or "Aborted" in line or "Doc build" in line or "build finished" in line.lower():
-            print(line)
-    if result.returncode != 0:
-        print(out)
-        sys.exit(result.returncode)
-    print(f"\nSite built into: {PROJECT / 'site'}")
+    sys.exit(subprocess.run([sys.executable, str(PROJECT / "v2" / "build.py"),
+                             "--out", str(PROJECT / "site")], cwd=PROJECT).returncode)
 
 
 if __name__ == "__main__":

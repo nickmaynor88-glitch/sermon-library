@@ -547,6 +547,7 @@ class Site:
 {self.shelf(root)}</div>"""
         new = recs[0]
         quotes = [[q, r["speakers"][0] if r["speakers"] else "", r["title"], r["slug"]] for r in recs for q in r["quotes"][:1]]
+        quotes_json = json.dumps(quotes, ensure_ascii=False).replace("</", "<\\/")
         multi = [(k, v) for k, v in self.series.items() if len(v) > 1 and k not in UNNUMBERED_SERIES][:8]
         ser = "".join(f'<li><a href="{self.url(root, "browse/series", slug(k))}"><strong>{esc(k)}</strong><span>{len(v)} messages, {self.span(v)}</span></a></li>' for k, v in multi)
         top = len(self.by_speaker[self.speakers[0]])
@@ -558,7 +559,7 @@ class Site:
 <section class="said"><div class="wrap"><blockquote id="quote"></blockquote><button id="another">Another quote</button></div></section>
 <section class="wrap two"><div><h2>Series</h2><ul class="tiles">{ser}</ul><p><a class="btn quiet" href="{self.url(root, 'browse/series')}">All series</a></p></div>
 <div><h2>Speakers</h2><ul class="bars">{spk}</ul></div></section>
-<script type="application/json" id="quotes">{json.dumps(quotes, ensure_ascii=False).replace("</", "<\\/")}</script>"""
+<script type="application/json" id="quotes">{quotes_json}</script>"""
         self.page("", SITE_NAME, body, f"{len(recs)} sermon and meeting notes, searchable by word, passage, series and speaker.", band, "home")
 
     def build(self):
@@ -590,7 +591,7 @@ def main():
     a = ap.parse_args()
     recs = load(a.source)
     if a.out.exists():
-        if any(a.out.iterdir()) and not (a.out / ".nojekyll").exists():
+        if any(a.out.iterdir()) and not any((a.out / f).exists() for f in (".nojekyll", "search/search_index.json")):  # ours, or the old MkDocs build
             sys.exit(f"{a.out} holds something this script did not build; choose another --out")
         shutil.rmtree(a.out)
     a.out.mkdir(parents=True)

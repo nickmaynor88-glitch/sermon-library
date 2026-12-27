@@ -5,18 +5,22 @@ A searchable, shareable website built from the sermon/meeting notes in
 
 ## How it works
 
-The notes folder is the **single source of truth**. This project contains no
-hand-edited content:
+The notes folder is the **single source of truth**. The repository holds no
+hand-edited notes:
 
 - `build_site.py` reads every `.md` file from the source folder, cleans up the
-  metadata (speaker names, series names, titles), generates browse pages
-  (speakers / series / scripture / chronology / topics), and builds the static
-  site with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
-- `docs/` and `mkdocs.yml` are **generated** — never edit them; your edits will
-  be overwritten on the next build.
-- `site/` is the built website (what gets published).
+  metadata (speaker names, series names, titles), and writes the result to `docs/notes`.
+- It then runs `v2/build.py`, which turns those notes into the website in `site/`.
+  The design lives in `v2/assets/`.
+- `docs/` and `site/` are **generated**. Never edit them; the next build overwrites them.
 
 ## Rebuilding after adding or editing notes
+
+One-time setup:
+
+```
+pip install pyyaml markdown-it-py ghp-import
+```
 
 Drop new `.md` files into the TempNotes folder (same frontmatter format), then:
 
@@ -24,12 +28,13 @@ Drop new `.md` files into the TempNotes folder (same frontmatter format), then:
 python build_site.py
 ```
 
-Or double-click **Rebuild-Sermon-Site.bat** on the Desktop.
+Or double-click **Rebuild-Sermon-Site.bat** on the Desktop. Without the TempNotes
+folder, `python build_site.py --from-repo` builds from `docs/notes`.
 
-To preview locally before publishing:
+To preview before publishing:
 
 ```
-python -m mkdocs serve
+python -m http.server -d site 8000
 ```
 
 then open http://127.0.0.1:8000
@@ -51,19 +56,12 @@ status: draft
 ---
 ```
 
-## Collapsible sections
+## Sections on a message page
 
-Every `##` section in a note is automatically wrapped in a collapsible
-block at build time (source notes are never modified). The title/theme
-summary above the first `##` heading stays visible; each section becomes
-a click-to-expand block named after its heading. A right-aligned
-"Expand all / Collapse all" button appears on notes with 2+ collapsible
-sections, and collapsed content opens automatically when printing.
-Search indexes everything, collapsed or not.
-
-To change which sections start expanded, edit `DEFAULT_OPEN_SECTIONS`
-at the top of `build_site.py` (section names, lowercase, e.g.
-`{"main outline", "practical application"}`).
+Every `##` section in a note becomes a section that opens and closes. The theme is
+always visible, and **Main outline** starts open; to change which start open, edit
+`OPEN_SECTIONS` at the top of `v2/build.py`. If a reader opens or closes a section,
+their browser remembers it for the next message. Everything opens when printing.
 
 ## Metadata cleanup (done automatically at build time)
 
@@ -71,9 +69,11 @@ at the top of `build_site.py` (section names, lowercase, e.g.
   normalized; merges are configured in `SPEAKER_MERGES` at the top of
   `build_site.py` — edit that dict to change or add merges.
 - Series names are normalized (parentheticals stripped) and missing series are
-  derived from part-numbered titles. Aliases live in `SERIES_ALIASES`.
+  derived from part-numbered titles. Aliases live in `SERIES_ALIASES`, and series that
+  belong together are merged in `SERIES_MERGES` at the top of `v2/build.py`.
 - Notes with "Unknown"/"Untitled" placeholder titles are shown as
-  "Message of <date>" and get clean date-based URLs.
+  "Message of <date>", or by the title in the file name if it has one, and get clean
+  date-based URLs.
 - **To fix metadata permanently**, edit the source note in TempNotes — the
   build always re-reads from there.
 
@@ -82,18 +82,12 @@ at the top of `build_site.py` (section names, lowercase, e.g.
 **Live site:** https://nickmaynor88-glitch.github.io/sermon-library/
 **Repository:** https://github.com/nickmaynor88-glitch/sermon-library (public)
 
-The site is served by GitHub Pages from the `gh-pages` branch. To republish
-after rebuilding:
+The site is served by GitHub Pages from the `gh-pages` branch. After rebuilding,
+check the links and publish:
 
 ```
-python build_site.py
+python audit_links.py
+python -m ghp_import -n -p -m "Update site" site
 ```
 
-then push `site/` to the `gh-pages` branch. In this environment,
-`mkdocs gh-deploy` fails (the sandboxed Python cannot spawn `git`), so the
-working procedure is a manual git push of the `site/` contents to `gh-pages`
-— ask the Hermes agent to do it, or run these steps from a normal shell:
-
-```
-mkdocs gh-deploy   # works on a normal machine; pushes site/ to gh-pages
-```
+Do not use `mkdocs gh-deploy`: the site no longer uses MkDocs.
