@@ -25,7 +25,7 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .band a{color:#fff}
 .bar{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;padding-block:12px}
 .brand{font:700 1.2rem/1 var(--serif);text-decoration:none;display:flex;align-items:center;gap:10px;min-height:44px;margin-right:auto}
-.brand svg{width:13px;fill:#e2435a;stroke:none;align-self:flex-start;height:26px}
+.brand svg{width:31px;height:28px;stroke:none}
 .bar nav{display:flex;gap:2px;flex-wrap:wrap}
 .bar nav a{text-decoration:none;padding:10px 11px;border-radius:4px;color:#eadfea}
 .bar nav a:hover{background:#ffffff1c;color:#fff}
