@@ -17,6 +17,7 @@ import sys
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 import yaml
 from markdown_it import MarkdownIt
@@ -250,7 +251,8 @@ def order_series(recs):
 
 # ------------------------------------------------------------- rendering ---
 class Site:
-    def __init__(self, recs, out, flat):
+    def __init__(self, recs, out, flat, audio):
+        self.audio = audio  # {"base": web address of the recordings, "files": {slug: file name}}
         self.recs, self.out, self.tail = recs, out, "index.html" if flat else ""
         self.by_book = defaultdict(list)
         for r in recs:
@@ -454,7 +456,15 @@ class Site:
         older = self.recs[i + 1] if i + 1 < len(self.recs) else None
         newer = self.recs[i - 1] if i else None
         pn = "".join(f'<a class="{c}" href="{self.note(root, o)}"><span>{t}</span>{esc(o["title"])}</a>' for o, c, t in [(older, "older", "Earlier"), (newer, "newer", "Later")] if o)
-        body = f"""<div class="wrap read">
+        name = self.audio.get("files", {}).get(r["slug"])
+        player = ""
+        if name:
+            src = esc(self.audio["base"].rstrip("/") + "/" + quote(name.replace("\\", "/")))
+            speeds = "".join(f'<option value="{x}"{" selected" if x == 1 else ""}>{x}×</option>' for x in (0.75, 1, 1.25, 1.5, 1.75, 2))
+            player = (f'<div class="listen"><div class="wrap"><h2>Listen</h2><audio controls preload="none" src="{src}" data-slug="{r["slug"]}"></audio>'
+                      f'<div class="play-tools"><button data-skip="-15">Back 15s</button><button data-skip="30">Ahead 30s</button>'
+                      f'<label>Speed <select data-speed>{speeds}</select></label></div><p role="status" hidden></p></div></div>')
+        body = f"""{player}<div class="wrap read">
 <aside class="rail"><nav aria-label="On this page"><ul>{nav}</ul></nav>
 <div class="tools"><button data-expand>Open all</button><button data-size="-1" aria-label="Smaller text">A−</button><button data-size="1" aria-label="Larger text">A+</button><button data-copy>Copy link</button><button data-print>Print</button></div></aside>
 <article>{lead}
@@ -589,14 +599,19 @@ def main():
     ap.add_argument("--source", type=Path, default=ROOT / "docs" / "notes")
     ap.add_argument("--out", type=Path, default=HERE / "site")
     ap.add_argument("--flat", action="store_true")
+    ap.add_argument("--audio", type=Path, default=ROOT / "audio.json", help="which recording belongs to which message")
     a = ap.parse_args()
     recs = load(a.source)
+    audio = json.loads(a.audio.read_text(encoding="utf-8")) if a.audio.exists() else {}
+    if audio.get("files") and not audio.get("base"):
+        print("audio.json has no web address for the recordings (\"base\") yet, so no players were added")
+        audio = {}
     if a.out.exists():
         if any(a.out.iterdir()) and not any((a.out / f).exists() for f in (".nojekyll", "search/search_index.json")):  # ours, or the old MkDocs build
             sys.exit(f"{a.out} holds something this script did not build; choose another --out")
         shutil.rmtree(a.out)
     a.out.mkdir(parents=True)
-    site = Site(recs, a.out, a.flat)
+    site = Site(recs, a.out, a.flat, audio)
     site.build()
     print(f"Built {len(recs)} messages, {len(site.series)} series, {len(site.speakers)} speakers into {a.out}")
     for r in recs:
