@@ -29,6 +29,13 @@ def words(s):
     return {w for w in re.findall(r"[a-z]+", s.lower().replace("'", "").replace("’", "")) if len(w) > 2 and w not in STOP}
 
 
+def clean(path):
+    """The name alone: no folder, extension or [video id], and plain characters for the look-alikes downloads use."""
+    stem = re.sub(r"\.\w+$", "", re.split(r"[\\/]", path)[-1])
+    stem = re.sub(r"\s*\[[\w-]{11}\]$", "", stem)
+    return stem.translate(str.maketrans({"⧸": "/", "：": ":", "＂": '"', "？": "?"}))
+
+
 def find_date(stem):
     """(date, rest of the name), reading US order: month, day, year."""
     tries = [
@@ -127,7 +134,11 @@ def match(files, notes):
             continue
         # a rival is another free message for this file, or another free file for this message
         rival = max([p[0] for p in pairs if (p[1] == i) != (p[2] == j) and p[1] not in used_f and p[2] not in used_n] or [0])
-        if rival and c - rival < 25:
+        twins = [f["name"] for k, f in enumerate(files) if k != i and k not in used_f and f["date"]
+                 and (f["date"], f["words"], f["who"]) == (files[i]["date"], files[i]["words"], files[i]["who"]) and files[i]["words"]]
+        if twins:
+            why += ", saved twice under the same date and title"
+        elif rival and c - rival < 15:
             c = max(5, min(c, 50 + 2 * (c - rival)))
             why += ", but another match is nearly as good" if rival < c or c > 50 else ", but another match is equally good"
         used_f.add(i)
@@ -152,8 +163,8 @@ def main():
             sys.exit(f"Folder not found: {a.folder}")
         paths = [p.relative_to(a.folder).as_posix() for p in sorted(a.folder.rglob("*")) if p.is_file()]
     else:
-        paths = [x.strip() for x in a.names.read_text(encoding="utf-8-sig").splitlines() if x.strip()]
-    files = [dict(name=p, stem=re.sub(r"\.\w+$", "", re.split(r"[\\/]", p)[-1])) for p in paths if Path(p).suffix.lower() in AUDIO]
+        paths = [x.split("\t")[0].strip() for x in a.names.read_text(encoding="utf-8-sig").splitlines() if x.strip()]
+    files = [dict(name=p, stem=clean(p)) for p in paths if Path(p).suffix.lower() in AUDIO]
     rows, extra, missing = match(files, load_notes())
     for r in rows:
         print(f"{r['confidence']:3}%  {r['file']}  ->  {r['note_date'] or 'undated'} {r['title']} ({r['speaker']})\n      {r['reason']}")
