@@ -606,6 +606,8 @@ def main():
     if audio.get("files") and not audio.get("base"):
         print("audio.json has no web address for the recordings (\"base\") yet, so no players were added")
         audio = {}
+    for slug in sorted(set(audio.get("files", {})) - {r["slug"] for r in recs}):
+        print(f"audio.json lists a recording for a page that does not exist: {slug}")
     if a.out.exists():
         if any(a.out.iterdir()) and not any((a.out / f).exists() for f in (".nojekyll", "search/search_index.json")):  # ours, or the old MkDocs build
             sys.exit(f"{a.out} holds something this script did not build; choose another --out")

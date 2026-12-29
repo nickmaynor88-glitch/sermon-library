@@ -63,6 +63,25 @@ always visible, and **Main outline** starts open; to change which start open, ed
 `OPEN_SECTIONS` at the top of `v2/build.py`. If a reader opens or closes a section,
 their browser remembers it for the next message. Everything opens when printing.
 
+## Recordings
+
+The recordings are stored in a Cloudflare R2 bucket, not in this repository. `audio.json`
+holds the bucket's public address (`base`) and which file belongs to which message.
+Pages without an entry simply have no player.
+
+To add a recording for a new message:
+
+1. Rebuild, and note the last part of the message's page address, such as `2025-11-02-the-church`.
+2. Name the MP3 the same (`2025-11-02-the-church.mp3`) and upload it to the bucket.
+3. Add a line to `files` in `audio.json`: `"2025-11-02-the-church": "2025-11-02-the-church.mp3"`.
+4. Rebuild and publish.
+
+If a message's date or title changes, its page address changes too: update the name on the
+left in `audio.json`. The build prints a warning if one no longer matches a page.
+
+`python match_audio.py --folder PATH` compares a folder of recordings with the messages and
+reports how sure each match is, without changing anything.
+
 ## Metadata cleanup (done automatically at build time)
 
 - Speaker name variants (`Ron (name from filename…)`, `Ron Locklear`) are
