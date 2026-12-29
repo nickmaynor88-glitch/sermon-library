@@ -199,6 +199,29 @@
     });
   }
 
+  /* ------------------------------------------------------------- listen */
+  const audio = $(".listen audio");
+  if (audio) {
+    const key = "sl-at-" + audio.dataset.slug, note = $(".listen p"), speed = $("[data-speed]");
+    const clock = t => { const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60, s = String(Math.floor(t % 60)).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${s}` : `${m}:${s}`; };
+    const say = t => { note.textContent = t; note.hidden = !t; };
+    let at = +store.get(key, 0) || 0, last = 0;
+    if (at) say(`Play picks up where you stopped, at ${clock(at)}.`);
+    // the file loads only on play, so the place is restored once its length is known
+    audio.addEventListener("loadedmetadata", () => { if (at && at < audio.duration - 5) audio.currentTime = at; at = 0; audio.playbackRate = +speed.value; });
+    audio.addEventListener("playing", () => say(""));
+    const keep = () => { if (audio.currentTime > 10 && !audio.ended) store.set(key, Math.floor(audio.currentTime)); };
+    audio.addEventListener("timeupdate", () => { if (Math.abs(audio.currentTime - last) > 5) { last = audio.currentTime; keep(); } });
+    audio.addEventListener("pause", keep);
+    audio.addEventListener("ended", () => store.set(key, 0));
+    audio.addEventListener("error", () => say("The recording did not load. Check your connection, then reload the page."));
+    const saved = String(store.get("sl-speed", 1));
+    if ([...speed.options].some(o => o.value === saved)) speed.value = saved;
+    speed.onchange = () => { audio.playbackRate = +speed.value; store.set("sl-speed", +speed.value); };
+    $$("[data-skip]").forEach(b => (b.onclick = () => { if (audio.readyState) audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + +b.dataset.skip)); }));
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: ribbon.dataset.title, artist: ribbon.dataset.meta, album: "Sermon Library" });
+  }
+
   /* --------------------------------------------------------------- home */
   const yours = $("#yours");
   if (yours) {
