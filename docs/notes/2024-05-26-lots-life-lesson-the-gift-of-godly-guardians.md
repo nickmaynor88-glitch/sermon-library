@@ -1,7 +1,7 @@
 ---
 title: Lot's Life Lesson / The Gift of Godly Guardians
 date: '2024-05-26'
-speaker: Unknown
+speaker: Brian Maunsell
 series: ''
 scripture:
 - Genesis 11:27–31
@@ -34,7 +34,7 @@ source_file: Lot's Life Lesson - The Gift of Godly Guardians.md
 
 *Source notes:*
 - Date is inferred from the filename (5.26.24); the transcript does not state it. The closing prayer says "this morning," suggesting a morning service.
-- Speaker is not identified in the transcript. The filename says "Brian," but the speaker refers to "Brian" in the third person, so the speaker is likely not Brian.
+- Speaker is not identified in the transcript. The filename says "Brian"; the "Brian" he mentions is someone else in the congregation.
 - Completeness: the sermon body runs from introduction through closing appeal and is complete. The closing prayer (final ~25 lines of the transcript) is garbled with transcription artifacts (including non-English fragments) and is unusable.
 - The speaker corrects two misreads aloud: a person/place mix-up involving Haran (Genesis 11), and a citation of "Genesis 6, verse 13, verse 5," corrected to Genesis 13:5.
 - The speaker says Abram rescued Lot "with his 300 men"; Genesis 14:14 gives 318.

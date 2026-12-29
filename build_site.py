@@ -60,6 +60,11 @@ CORRECTIONS = {
         "text": [('so it may be a typo for 03.26.23; the filename is preserved as given',
                   'so it is treated here as a typo for 03.26.23, a Sunday')],
     },
+    "Lot's Life Lesson - The Gift of Godly Guardians.md": {
+        "speaker": "Brian Maunsell",
+        "text": [('- Speaker is not identified in the transcript. The filename says "Brian," but the speaker refers to "Brian" in the third person, so the speaker is likely not Brian.',
+                  '- Speaker is not identified in the transcript. The filename says "Brian"; the "Brian" he mentions is someone else in the congregation.')],
+    },
 }
 
 FIM = re.compile(r"^---\s*\n(.*?)\n---", re.S)
