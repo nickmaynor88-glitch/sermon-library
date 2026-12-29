@@ -47,6 +47,21 @@ SPEAKER_MERGES = {
     "Kevin Scott": "Kevin",
 }
 
+# Corrections to single notes, by source file name. They are applied on every build,
+# so the source notes can stay as they are. "text" replaces wording in the note itself.
+CORRECTIONS = {
+    'Ordinary People Living Extraordinary Lives — Bearing Fruit for God (Part 2).md': {
+        "date": "2025-05-04",
+        "text": [('the filename prefix "05425" does not yield a reliable date, so the date field is left as "Unknown."',
+                  'the date (May 4, 2025) is taken from the name of the recording.')],
+    },
+    'Shamar & Ezer — Part 3.md': {
+        "date": "2023-03-26",
+        "text": [('so it may be a typo for 03.26.23; the filename is preserved as given',
+                  'so it is treated here as a typo for 03.26.23, a Sunday')],
+    },
+}
+
 FIM = re.compile(r"^---\s*\n(.*?)\n---", re.S)
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
@@ -162,6 +177,10 @@ def load_records(source: Path):
     records = []
     for path in sorted(source.glob("*.md")):
         fm, body = parse_note(path)
+        fix = CORRECTIONS.get(path.name, {})
+        fm = {**fm, **{k: v for k, v in fix.items() if k != "text"}}
+        for old, new in fix.get("text", []):
+            body = body.replace(old, new)
         iso = clean_date(fm.get("date"))
         rec = {
             "path": path,

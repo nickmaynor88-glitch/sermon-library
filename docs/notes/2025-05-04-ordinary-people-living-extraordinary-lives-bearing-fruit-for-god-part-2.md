@@ -1,6 +1,6 @@
 ---
 title: Ordinary People Living Extraordinary Lives — Bearing Fruit for God (Part 2)
-date: Unknown
+date: '2025-05-04'
 speaker: Ron
 series: Ordinary People Living Extraordinary Lives — Part 2
 scripture:
@@ -213,7 +213,7 @@ source_file: Ordinary People Living Extraordinary Lives — Bearing Fruit for Go
 
 
 - The transcript is complete end-to-end (opening through closing prayer) but is an automatic-speech-recording capture of uneven quality: long stretches (especially the Ephesians 4–5 section) are broken into one-fragment-per-line; several words are garbled — e.g., "untrueful" (context strongly indicates "fruitless"), "divine ablement" ("divine enablement"), "Lumson" (a place/church name that cannot be recovered), and one expletive line near Ephesians 5 that appears to be an artifact and is not quoted in these notes.
-- **Date:** none stated anywhere in the transcript; the filename prefix "05425" does not yield a reliable date, so the date field is left as "Unknown."
+- **Date:** none stated anywhere in the transcript; the date (May 4, 2025) is taken from the name of the recording.
 - **Speaker:** "Ron" is taken from the filename; the transcript itself names no speaker (it mentions "Brian" and, in the prayer, "Steve," in the Lord's-table context).
 - **Citation discrepancies recorded as spoken, not corrected:** the sanctify/cleanse quotation is cited as Ephesians 4:25–26 but the words match Ephesians 5:25–27; Lot being called righteous is cited to Hebrews 11 without a verse.
 - The speaker notes this is Part 2 of the series; Part 1 covered the same passage (John 15) the previous week, and a Part 3 was "not planned" but expected.

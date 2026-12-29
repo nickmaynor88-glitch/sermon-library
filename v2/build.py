@@ -30,6 +30,12 @@ import build_site as legacy  # noqa: E402  (shared speaker/series/title clean-up
 # ---------------------------------------------------------------- config ---
 SITE_NAME = "Sermon Library"
 SITE_URL = legacy.SITE_URL
+# Old page address -> new one, so links already shared keep working.
+MOVED = {
+    "undated-ordinary-people-living-extraordinary-lives-bearing-fruit-for-god-part-2": "2025-05-04-ordinary-people-living-extraordinary-lives-bearing-fruit-for-god-part-2",
+    "2022-03-26-shamar-ezer-part-3": "2023-03-26-shamar-ezer-part-3",
+}
+
 BIBLE_VERSION = "NASB1995"  # translation opened by scripture links
 
 # Series label -> the series it belongs to ("" = not a series).
@@ -478,6 +484,7 @@ class Site:
         return f'<div class="wrap head"><h1>{title}</h1><p class="sub">{sub}</p>{extra}</div>'
 
     def browse(self):
+        undated = "" if all(r["iso"] for r in self.recs) else '<option value="undated">Undated</option>'
         root = "../../"
         recs = self.recs
         # messages
@@ -493,7 +500,7 @@ class Site:
         body = f"""<div class="filters"><div class="wrap"><form id="filters">
 <label>Title<input type="search" id="f-title" placeholder="Any word" autocomplete="off"></label>
 <label>Speaker<select id="f-speaker"><option value="">Anyone</option>{opts(speakers)}</select></label>
-<label>Year<select id="f-year"><option value="">Any year</option>{opts((y, y) for y in years)}<option value="undated">Undated</option></select></label>
+<label>Year<select id="f-year"><option value="">Any year</option>{opts((y, y) for y in years)}{undated}</select></label>
 <label>Book<select id="f-book"><option value="">Any book</option>{opts((slug(b), b) for b in BOOKS if self.by_book[b])}</select></label>
 <button type="reset">Clear</button></form></div></div>
 <div class="wrap months"><p id="count" role="status">{len(recs)} messages, newest first</p>{lists}<p class="empty" hidden>No message matches all of these. Clear a filter, or <button data-search>search the full text</button>.</p></div>"""
@@ -583,6 +590,15 @@ class Site:
                       p=[[slug(x["book"]), x["ch"], x["last"], x["v"], x["label"]] for x in r["refs"]], x=r["index"]) for r in self.recs]
         books = {n: slug(b) for n, b in NAMES.items()}
         (self.out / "assets" / "search.json").write_text(json.dumps(dict(books=books, notes=index), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        # pages whose address changed: send old links on to the new address
+        for old, new in MOVED.items():
+            if new in {r["slug"] for r in self.recs}:
+                to = f"../{new}/{self.tail}"
+                (self.out / "notes" / old).mkdir()
+                (self.out / "notes" / old / "index.html").write_text(
+                    f'<!DOCTYPE html>\n<html lang="en"><meta charset="utf-8"><title>This message has moved</title>\n'
+                    f'<link rel="canonical" href="{SITE_URL}/notes/{new}/"><meta http-equiv="refresh" content="0; url={to}">\n'
+                    f'<p>This message has moved. <a href="{to}">Go to the message</a></p></html>\n', encoding="utf-8")
         self.page("404", "Page not found", '<div class="wrap"><p class="lead">That address does not match a message. <button data-search>Search the library</button></p></div>', band=self.simple_band("Page not found", ""))
         # GitHub Pages serves /404.html at any depth, so it needs full addresses
         nf = (self.out / "404" / "index.html").read_text(encoding="utf-8").replace('="../', f'="{SITE_URL}/')

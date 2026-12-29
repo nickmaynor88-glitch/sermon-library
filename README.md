@@ -63,6 +63,13 @@ always visible, and **Main outline** starts open; to change which start open, ed
 `OPEN_SECTIONS` at the top of `v2/build.py`. If a reader opens or closes a section,
 their browser remembers it for the next message. Everything opens when printing.
 
+## Correcting a note
+
+Correct the original note in the notes folder and rebuild. To fix one without touching the
+original, add it to `CORRECTIONS` in `build_site.py`; it is applied on every build. If the
+date or title changes, also update the name in `audio.json`, and add the old and new
+addresses to `MOVED` in `v2/build.py` so that old links still work.
+
 ## Recordings
 
 The recordings are stored in a Cloudflare R2 bucket, not in this repository. `audio.json`

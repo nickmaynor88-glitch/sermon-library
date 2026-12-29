@@ -1,6 +1,6 @@
 ---
 title: Shamar & Ezer — Part 3
-date: '2022-03-26'
+date: '2023-03-26'
 speaker: Ron
 series: Shamar & Ezer
 scripture:
@@ -27,7 +27,7 @@ source_file: Shamar & Ezer — Part 3.md
 
 **Shamar & Ezer — Part 3**: The raging battle of our culture is the destruction of gender — the erasure of the male and female God created in His image — and the role of a woman must therefore be shaped by Scripture, not by culture. From Genesis onward, the woman's role is that of *ezer* (helper) beside the man as *shamar* (keeper), the one entrusted with the oracles of God; the story of Abigail (1 Samuel 25) shows what this looks like in practice: not mindless submission, not independence from men, but a willing recognition of and submission to the spiritual direction God has provided.
 
-*Transcript notes:* this is an auto-generated transcript with heavily fragmented lines and several speech-to-text artifacts (e.g. "shamer"/"azer" for shamar/ezer; "We got princes there" near 1 Timothy 5:14; the speaker first misspeaks "1 Peter chapter 5, verse 9" for 1 Timothy 5:9-10, then corrects himself). Title, date, and speaker are taken from the filename; the transcript itself states the title ("the shamar and the azer") but no date or speaker name. The speaker's wife is named Wendy; the church abbreviation "PFF" appears but is never expanded. The opening sentence — "The keeper and the helper are two sessions on the role of a man" — is garbled; the likely sense is that the prior two sessions covered the man's role (keeper) and this session turns to the woman's role (helper). Note also that the filename date (03.26.22) predates the existing Part 1 (02.26.23) and Part 2 (03.19.23) notes in the same folder, so it may be a typo for 03.26.23; the filename is preserved as given. Completeness: the message runs from an introduction through a closing prayer and appears complete, though several passages are fragmentary.
+*Transcript notes:* this is an auto-generated transcript with heavily fragmented lines and several speech-to-text artifacts (e.g. "shamer"/"azer" for shamar/ezer; "We got princes there" near 1 Timothy 5:14; the speaker first misspeaks "1 Peter chapter 5, verse 9" for 1 Timothy 5:9-10, then corrects himself). Title, date, and speaker are taken from the filename; the transcript itself states the title ("the shamar and the azer") but no date or speaker name. The speaker's wife is named Wendy; the church abbreviation "PFF" appears but is never expanded. The opening sentence — "The keeper and the helper are two sessions on the role of a man" — is garbled; the likely sense is that the prior two sessions covered the man's role (keeper) and this session turns to the woman's role (helper). Note also that the filename date (03.26.22) predates the existing Part 1 (02.26.23) and Part 2 (03.19.23) notes in the same folder, so it is treated here as a typo for 03.26.23, a Sunday. Completeness: the message runs from an introduction through a closing prayer and appears complete, though several passages are fragmentary.
 
 /// details | Key Scripture References
 
